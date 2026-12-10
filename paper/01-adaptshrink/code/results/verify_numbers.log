@@ -1,0 +1,283 @@
+OK       Table 2. DL + HKSJ bias: text 0.133 vs file 0.1332
+OK       Table 2. DL + HKSJ rmse: text 0.193 vs file 0.1930
+OK       Table 2. DL + HKSJ cov%: text 60.1 vs file 60.1479
+OK       Table 2. DL + HKSJ width: text 0.361 vs file 0.3608
+OK       Table 2. DL + HKSJ score: text 1.91 vs file 1.9095
+OK       Table 2. DL + HKSJ usable%: text 100.0 vs file 100.0000
+OK       Table 2. REML + HKSJ bias: text 0.133 vs file 0.1333
+OK       Table 2. REML + HKSJ rmse: text 0.193 vs file 0.1931
+OK       Table 2. REML + HKSJ cov%: text 59.6 vs file 59.6292
+OK       Table 2. REML + HKSJ width: text 0.354 vs file 0.3542
+OK       Table 2. REML + HKSJ score: text 1.93 vs file 1.9330
+OK       Table 2. REML + HKSJ usable%: text 100.0 vs file 100.0000
+OK       Table 2. Trim and fill bias: text 0.081 vs file 0.0813
+OK       Table 2. Trim and fill rmse: text 0.185 vs file 0.1846
+OK       Table 2. Trim and fill cov%: text 37.7 vs file 37.7115
+OK       Table 2. Trim and fill width: text 0.17 vs file 0.1696
+OK       Table 2. Trim and fill score: text 3.13 vs file 3.1346
+OK       Table 2. Trim and fill usable%: text 100.0 vs file 100.0000
+OK       Table 2. PET-PEESE bias: text 0.036 vs file 0.0361
+OK       Table 2. PET-PEESE rmse: text 0.311 vs file 0.3114
+OK       Table 2. PET-PEESE cov%: text 81.9 vs file 81.8885
+OK       Table 2. PET-PEESE width: text 0.959 vs file 0.9586
+OK       Table 2. PET-PEESE score: text 1.79 vs file 1.7877
+OK       Table 2. PET-PEESE usable%: text 100.0 vs file 100.0000
+OK       Table 2. Henmi-Copas bias: text 0.121 vs file 0.1208
+OK       Table 2. Henmi-Copas rmse: text 0.19 vs file 0.1898
+OK       Table 2. Henmi-Copas cov%: text 63.2 vs file 63.2323
+OK       Table 2. Henmi-Copas width: text 0.39 vs file 0.3903
+OK       Table 2. Henmi-Copas score: text 1.8 vs file 1.7980
+OK       Table 2. Henmi-Copas usable%: text 100.0 vs file 100.0000
+OK       Table 2. Step selection model bias: text 0.065 vs file 0.0653
+OK       Table 2. Step selection model rmse: text 0.505 vs file 0.5045
+OK       Table 2. Step selection model cov%: text 77.5 vs file 77.4915
+OK       Table 2. Step selection model width: text 0.571 vs file 0.5714
+OK       Table 2. Step selection model score: text 1.26 vs file 1.2629
+OK       Table 2. Step selection model usable%: text 96.9 vs file 96.9125
+OK       Table 2. p-curve bias: text 0.236 vs file 0.2364
+OK       Table 2. p-curve rmse: text 0.318 vs file 0.3184
+OK       Table 2. p-curve cov%: text 55.2 vs file 55.2026
+OK       Table 2. p-curve width: text 0.671 vs file 0.6707
+OK       Table 2. p-curve score: text 3.64 vs file 3.6358
+OK       Table 2. p-curve usable%: text 80.6 vs file 80.5521
+OK       Table 2. p-uniform*-type bias: text -0.39 vs file -0.3904
+OK       Table 2. p-uniform*-type rmse: text 12.96 vs file 12.9601
+OK       Table 2. p-uniform*-type cov%: text 80.4 vs file 80.3542
+OK       Table 2. p-uniform*-type width: text 1.413 vs file 1.4129
+OK       Table 2. p-uniform*-type score: text 22.07 vs file 22.0744
+OK       Table 2. p-uniform*-type usable%: text 82.5 vs file 82.4542
+OK       Table 2. UBCMA bias: text 0.098 vs file 0.0981
+OK       Table 2. UBCMA rmse: text 0.218 vs file 0.2179
+OK       Table 2. UBCMA cov%: text 72.1 vs file 72.0669
+OK       Table 2. UBCMA width: text 0.458 vs file 0.4583
+OK       Table 2. UBCMA score: text 1.85 vs file 1.8549
+OK       Table 2. UBCMA usable%: text 91.7 vs file 91.6917
+OK       Table 2. AS-solo bias: text 0.076 vs file 0.0764
+OK       Table 2. AS-solo rmse: text 0.262 vs file 0.2616
+OK       Table 2. AS-solo cov%: text 81.9 vs file 81.8781
+OK       Table 2. AS-solo width: text 1.006 vs file 1.0060
+OK       Table 2. AS-solo score: text 1.75 vs file 1.7534
+OK       Table 2. AS-solo usable%: text 100.0 vs file 100.0000
+OK       Table 2. AS-ensemble bias: text 0.08 vs file 0.0797
+OK       Table 2. AS-ensemble rmse: text 0.187 vs file 0.1870
+OK       Table 2. AS-ensemble cov%: text 78.9 vs file 78.9094
+OK       Table 2. AS-ensemble width: text 0.557 vs file 0.5573
+OK       Table 2. AS-ensemble score: text 1.45 vs file 1.4506
+OK       Table 2. AS-ensemble usable%: text 100.0 vs file 100.0000
+OK       Table 2. AS-fast bias: text 0.07 vs file 0.0697
+OK       Table 2. AS-fast rmse: text 0.336 vs file 0.3362
+OK       Table 2. AS-fast cov%: text 94.9 vs file 94.9000
+OK       Table 2. AS-fast width: text 1.528 vs file 1.5279
+OK       Table 2. AS-fast score: text 1.67 vs file 1.6685
+OK       Table 2. AS-fast usable%: text 100.0 vs file 100.0000
+OK       Table 2. AS-calibrated bias: text 0.08 vs file 0.0797
+OK       Table 2. AS-calibrated rmse: text 0.187 vs file 0.1870
+OK       Table 2. AS-calibrated cov%: text 85.5 vs file 85.5438
+OK       Table 2. AS-calibrated width: text 0.702 vs file 0.7019
+OK       Table 2. AS-calibrated score: text 1.3 vs file 1.2989
+OK       Table 2. AS-calibrated usable%: text 100.0 vs file 100.0000
+OK       Table 2. AS-gated bias: text 0.113 vs file 0.1130
+OK       Table 2. AS-gated rmse: text 0.184 vs file 0.1841
+OK       Table 2. AS-gated cov%: text 72.3 vs file 72.2792
+OK       Table 2. AS-gated width: text 0.453 vs file 0.4529
+OK       Table 2. AS-gated score: text 1.48 vs file 1.4834
+OK       Table 2. AS-gated usable%: text 100.0 vs file 100.0000
+OK       Table 2. AS-auto bias: text 0.1 vs file 0.1002
+OK       Table 2. AS-auto rmse: text 0.179 vs file 0.1790
+OK       Table 2. AS-auto cov%: text 83.9 vs file 83.9250
+OK       Table 2. AS-auto width: text 0.604 vs file 0.6039
+OK       Table 2. AS-auto score: text 1.25 vs file 1.2542
+OK       Table 2. AS-auto usable%: text 100.0 vs file 100.0000
+OK       Table 2. REML, width-matched (scenario) bias: text 0.133 vs file 0.1333
+OK       Table 2. REML, width-matched (scenario) rmse: text 0.193 vs file 0.1931
+OK       Table 2. REML, width-matched (scenario) cov%: text 84.4 vs file 84.3854
+OK       Table 2. REML, width-matched (scenario) width: text 0.604 vs file 0.6039
+OK       Table 2. REML, width-matched (scenario) score: text 1.25 vs file 1.2539
+OK       Table 2. REML centre, AS-auto width (same data set) bias: text 0.133 vs file 0.1333
+OK       Table 2. REML centre, AS-auto width (same data set) rmse: text 0.193 vs file 0.1931
+OK       Table 2. REML centre, AS-auto width (same data set) cov%: text 81.1 vs file 81.0521
+OK       Table 2. REML centre, AS-auto width (same data set) width: text 0.604 vs file 0.6039
+OK       Table 2. REML centre, AS-auto width (same data set) score: text 1.37 vs file 1.3715
+OK       Table 2. REML, one width factor bias: text 0.133 vs file 0.1333
+OK       Table 2. REML, one width factor rmse: text 0.193 vs file 0.1931
+OK       Table 2. REML, one width factor cov%: text 81.8 vs file 81.8479
+OK       Table 2. REML, one width factor width: text 0.604 vs file 0.6039
+OK       Table 2. REML, one width factor score: text 1.14 vs file 1.1428
+OK       Table 6. REML + HKSJ bias: text 0.122 vs file 0.1221
+OK       Table 6. REML + HKSJ rmse: text 0.189 vs file 0.1892
+OK       Table 6. REML + HKSJ cov%: text 70.2 vs file 70.2156
+OK       Table 6. REML + HKSJ width: text 0.413 vs file 0.4132
+OK       Table 6. REML + HKSJ score: text 1.4 vs file 1.4012
+OK       Table 6. REML + HKSJ usable%: text 100.0 vs file 100.0000
+OK       Table 6. REML, width-matched (scenario) bias: text 0.122 vs file 0.1221
+OK       Table 6. REML, width-matched (scenario) rmse: text 0.189 vs file 0.1892
+OK       Table 6. REML, width-matched (scenario) cov%: text 89.9 vs file 89.9125
+OK       Table 6. REML, width-matched (scenario) width: text 0.675 vs file 0.6745
+OK       Table 6. REML, width-matched (scenario) score: text 1.07 vs file 1.0702
+OK       Table 6. Trim and fill bias: text 0.073 vs file 0.0732
+OK       Table 6. Trim and fill rmse: text 0.186 vs file 0.1857
+OK       Table 6. Trim and fill cov%: text 43.7 vs file 43.6875
+OK       Table 6. Trim and fill width: text 0.195 vs file 0.1945
+OK       Table 6. Trim and fill score: text 2.83 vs file 2.8328
+OK       Table 6. Trim and fill usable%: text 100.0 vs file 100.0000
+OK       Table 6. PET-PEESE bias: text 0.026 vs file 0.0255
+OK       Table 6. PET-PEESE rmse: text 0.356 vs file 0.3559
+OK       Table 6. PET-PEESE cov%: text 85.1 vs file 85.1021
+OK       Table 6. PET-PEESE width: text 1.192 vs file 1.1915
+OK       Table 6. PET-PEESE score: text 1.87 vs file 1.8738
+OK       Table 6. PET-PEESE usable%: text 100.0 vs file 100.0000
+OK       Table 6. Henmi-Copas bias: text 0.111 vs file 0.1106
+OK       Table 6. Henmi-Copas rmse: text 0.188 vs file 0.1876
+OK       Table 6. Henmi-Copas cov%: text 71.6 vs file 71.6490
+OK       Table 6. Henmi-Copas width: text 0.445 vs file 0.4446
+OK       Table 6. Henmi-Copas score: text 1.41 vs file 1.4148
+OK       Table 6. Henmi-Copas usable%: text 100.0 vs file 100.0000
+OK       Table 6. UBCMA bias: text 0.09 vs file 0.0902
+OK       Table 6. UBCMA rmse: text 0.226 vs file 0.2261
+OK       Table 6. UBCMA cov%: text 76.0 vs file 75.9732
+OK       Table 6. UBCMA width: text 0.512 vs file 0.5124
+OK       Table 6. UBCMA score: text 1.82 vs file 1.8154
+OK       Table 6. UBCMA usable%: text 92.8 vs file 92.8385
+OK       Table 6. AS-ensemble bias: text 0.072 vs file 0.0718
+OK       Table 6. AS-ensemble rmse: text 0.19 vs file 0.1896
+OK       Table 6. AS-ensemble cov%: text 82.8 vs file 82.7917
+OK       Table 6. AS-ensemble width: text 0.606 vs file 0.6061
+OK       Table 6. AS-ensemble score: text 1.35 vs file 1.3548
+OK       Table 6. AS-ensemble usable%: text 100.0 vs file 100.0000
+OK       Table 6. AS-auto bias: text 0.091 vs file 0.0912
+OK       Table 6. AS-auto rmse: text 0.178 vs file 0.1781
+OK       Table 6. AS-auto cov%: text 89.4 vs file 89.3979
+OK       Table 6. AS-auto width: text 0.675 vs file 0.6745
+OK       Table 6. AS-auto score: text 1.06 vs file 1.0558
+OK       Table 6. AS-auto usable%: text 100.0 vs file 100.0000
+OK       T3 amended re_matched cov diff: text -0.5 vs file -0.4604
+OK       T3 amended re_matched score diff: text 0.0 vs file 0.0003
+OK       T3 amended re_one_factor cov diff: text 2.1 vs file 2.0771
+OK       T3 amended re_one_factor score diff: text 0.111 vs file 0.1114
+OK       T3 amended re_same_width cov diff: text 2.9 vs file 2.8729
+OK       T3 amended re_same_width score diff: text -0.117 vs file -0.1173
+OK       T3 amended total cov: text 24.3 vs file 24.2958
+OK       T3 amended total score: text -0.679 vs file -0.6788
+OK       T3 original re_matched cov diff: text -0.5 vs file -0.5146
+OK       T3 original re_matched score diff: text -0.014 vs file -0.0145
+OK       T3 original re_one_factor cov diff: text -0.6 vs file -0.6052
+OK       T3 original re_one_factor score diff: text 0.124 vs file 0.1236
+OK       T3 original re_same_width cov diff: text 1.8 vs file 1.7677
+OK       T3 original re_same_width score diff: text -0.061 vs file -0.0607
+OK       T3 original total cov: text 19.2 vs file 19.1823
+OK       T3 original total score: text -0.345 vs file -0.3454
+OK       T4 none|none REML cov: text 95.9 vs file 95.8688
+OK       T4 none|none REML rmse: text 0.092 vs file 0.0924
+OK       T4 none|none WM cov: text 99.3 vs file 99.2875
+OK       T4 none|none AS cov: text 97.2 vs file 97.2500
+OK       T4 none|none AS rmse: text 0.111 vs file 0.1105
+OK       T4 none|none HC rmse: text 0.107 vs file 0.1070
+OK       T4 none|none TF rmse: text 0.138 vs file 0.1379
+OK       T4 none|none diff: text -2.0 vs file -2.0375
+OK       T4 none|step REML cov: text 43.2 vs file 43.1875
+OK       T4 none|step REML rmse: text 0.233 vs file 0.2332
+OK       T4 none|step WM cov: text 71.6 vs file 71.5687
+OK       T4 none|step AS cov: text 72.2 vs file 72.1500
+OK       T4 none|step AS rmse: text 0.214 vs file 0.2137
+OK       T4 none|step HC rmse: text 0.225 vs file 0.2246
+OK       T4 none|step TF rmse: text 0.202 vs file 0.2017
+OK       T4 none|step diff: text 0.6 vs file 0.5812
+OK       T4 none|copas REML cov: text 72.6 vs file 72.6500
+OK       T4 none|copas REML rmse: text 0.152 vs file 0.1525
+OK       T4 none|copas WM cov: text 95.8 vs file 95.7812
+OK       T4 none|copas AS cov: text 93.7 vs file 93.6813
+OK       T4 none|copas AS rmse: text 0.142 vs file 0.1425
+OK       T4 none|copas HC rmse: text 0.151 vs file 0.1508
+OK       T4 none|copas TF rmse: text 0.162 vs file 0.1620
+OK       T4 none|copas diff: text -2.1 vs file -2.1000
+OK       T4 moderate|none REML cov: text 81.2 vs file 81.2250
+OK       T4 moderate|none REML rmse: text 0.118 vs file 0.1177
+OK       T4 moderate|none WM cov: text 97.6 vs file 97.5812
+OK       T4 moderate|none AS cov: text 94.8 vs file 94.7938
+OK       T4 moderate|none AS rmse: text 0.125 vs file 0.1250
+OK       T4 moderate|none HC rmse: text 0.131 vs file 0.1306
+OK       T4 moderate|none TF rmse: text 0.145 vs file 0.1446
+OK       T4 moderate|none diff: text -2.8 vs file -2.7875
+OK       T4 moderate|step REML cov: text 20.1 vs file 20.0750
+OK       T4 moderate|step REML rmse: text 0.292 vs file 0.2923
+OK       T4 moderate|step WM cov: text 54.6 vs file 54.6188
+OK       T4 moderate|step AS cov: text 59.5 vs file 59.4812
+OK       T4 moderate|step AS rmse: text 0.262 vs file 0.2619
+OK       T4 moderate|step HC rmse: text 0.281 vs file 0.2812
+OK       T4 moderate|step TF rmse: text 0.253 vs file 0.2528
+OK       T4 moderate|step diff: text 4.9 vs file 4.8625
+OK       T4 moderate|copas REML cov: text 44.8 vs file 44.7687
+OK       T4 moderate|copas REML rmse: text 0.195 vs file 0.1954
+OK       T4 moderate|copas WM cov: text 87.5 vs file 87.4750
+OK       T4 moderate|copas AS cov: text 86.2 vs file 86.1938
+OK       T4 moderate|copas AS rmse: text 0.173 vs file 0.1727
+OK       T4 moderate|copas HC rmse: text 0.188 vs file 0.1881
+OK       T4 moderate|copas TF rmse: text 0.183 vs file 0.1834
+OK       T4 moderate|copas diff: text -1.3 vs file -1.2812
+OK       T5 tau = 0.05 REML cov: text 63.9 vs file 63.9500
+OK       T5 tau = 0.05 WM cov: text 95.3 vs file 95.3500
+OK       T5 tau = 0.05 AS cov: text 95.7 vs file 95.6542
+OK       T5 tau = 0.05 REML rmse: text 0.093 vs file 0.0925
+OK       T5 tau = 0.05 AS rmse: text 0.078 vs file 0.0781
+OK       T5 tau = 0.2 REML cov: text 57.6 vs file 57.5750
+OK       T5 tau = 0.2 WM cov: text 87.6 vs file 87.6229
+OK       T5 tau = 0.2 AS cov: text 86.4 vs file 86.3646
+OK       T5 tau = 0.2 REML rmse: text 0.201 vs file 0.2005
+OK       T5 tau = 0.2 AS rmse: text 0.182 vs file 0.1823
+OK       T5 tau = 0.4 REML cov: text 59.4 vs file 59.4167
+OK       T5 tau = 0.4 WM cov: text 66.9 vs file 66.9458
+OK       T5 tau = 0.4 AS cov: text 67.3 vs file 67.3167
+OK       T5 tau = 0.4 REML rmse: text 0.245 vs file 0.2452
+OK       T5 tau = 0.4 AS rmse: text 0.236 vs file 0.2358
+OK       T5 k = 8 REML cov: text 74.2 vs file 74.1771
+OK       T5 k = 8 WM cov: text 90.5 vs file 90.4625
+OK       T5 k = 8 AS cov: text 90.0 vs file 90.0000
+OK       T5 k = 8 REML rmse: text 0.203 vs file 0.2031
+OK       T5 k = 8 AS rmse: text 0.194 vs file 0.1940
+OK       T5 k = 25 REML cov: text 45.1 vs file 45.0812
+OK       T5 k = 25 WM cov: text 78.3 vs file 78.3083
+OK       T5 k = 25 AS cov: text 77.8 vs file 77.8500
+OK       T5 k = 25 REML rmse: text 0.182 vs file 0.1825
+OK       T5 k = 25 AS rmse: text 0.163 vs file 0.1625
+OK       T5 Outcome = continuous REML cov: text 61.1 vs file 61.1083
+OK       T5 Outcome = continuous WM cov: text 81.6 vs file 81.5597
+OK       T5 Outcome = continuous AS cov: text 81.5 vs file 81.4875
+OK       T5 Outcome = continuous REML rmse: text 0.174 vs file 0.1740
+OK       T5 Outcome = continuous AS rmse: text 0.164 vs file 0.1641
+OK       T5 Outcome = logor REML cov: text 55.2 vs file 55.1917
+OK       T5 Outcome = logor WM cov: text 92.9 vs file 92.8625
+OK       T5 Outcome = logor AS cov: text 91.2 vs file 91.2375
+OK       T5 Outcome = logor REML rmse: text 0.241 vs file 0.2413
+OK       T5 Outcome = logor AS rmse: text 0.218 vs file 0.2177
+OK       UBCMA member lost % (amended): text 8.3 vs file 8.3083
+OK       width when lost: text 0.98 vs file 0.9789
+OK       width when kept: text 0.57 vs file 0.5700
+OK       one-factor width factor: text 1.7 vs file 1.7049
+OK       MSE materially lower in 55: text 55 vs file 55.0000
+OK       MSE higher 26: text 26 vs file 26.0000
+OK       cov vs WM higher 16: text 16 vs file 16.0000
+OK       cov vs WM lower 35: text 35 vs file 35.0000
+OK       score vs WM WORSE (AS-auto score higher) 43: text 43 vs file 43.0000
+OK       score vs WM BETTER (AS-auto score lower) 15: text 15 vs file 15.0000
+OK       step cov adaptshrink_auto: text 65.8 vs file 65.8156
+OK       step cov adaptshrink_fast: text 92 vs file 92.1312
+OK       step cov p_uniform_star: text 79 vs file 79.3315
+OK       step cov vevea_hedges: text 78 vs file 77.9573
+OK       step cov pet_peese: text 75 vs file 74.6781
+OK       Abstract RMSE AS-auto: text 0.179 vs file 0.1790
+OK       Abstract RMSE REML: text 0.193 vs file 0.1931
+OK       no sel no bias RMSE REML 0.092: text 0.092 vs file 0.0924
+OK       ...AS 0.111: text 0.111 vs file 0.1105
+OK       Mg DL-HKSJ est: text -0.5 vs file -0.4965
+OK       Mg DL lo: text -0.67 vs file -0.6747
+OK       Mg DL hi: text -0.32 vs file -0.3183
+OK       Mg AS-auto est: text -0.43 vs file -0.4332
+OK       Mg AS-auto lo: text -0.72 vs file -0.7154
+OK       Mg AS-auto hi: text -0.15 vs file -0.1510
+OK       Mg mega: text 0.05 vs file 0.0484
+OK       Mg mega SE: text 0.029 vs file 0.0289
+OK       Mg n: text 8213 vs file 8213.0000
+OK       Mg k: text 20 vs file 20.0000
+OK       Mg methods with CI reaching 0 (p-curve only): text 1 vs file 1.0000
+
+TOTAL checks 281, mismatches 0

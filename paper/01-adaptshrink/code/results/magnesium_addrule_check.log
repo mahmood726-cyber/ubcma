@@ -1,0 +1,17 @@
+Loading required package: Matrix
+Loading required package: metadat
+Loading required package: numDeriv
+
+Loading the 'metafor' package (version 5.0-1). For an
+introduction to the package please type: help(metafor)
+
+    study year     n
+14 ISIS-4 1995 58050
+18  MAGIC 2000  6213
+k small: 20  N small: 8213 
+   study year    n
+21   Zhu 2002 3179
+10 Woods 1992 2300
+17 Raghu 1999  350
+all -0.497 (-0.674, -0.319)
+only0 -0.567 (-0.791, -0.342)

@@ -1,0 +1,11 @@
+{
+ "replicates": 1000,
+ "ubcma_member_lost": 0.08308333333333333,
+ "auto_mean_width": 0.603945417972395,
+ "auto_median_width": 0.4819001415639227,
+ "auto_mean_width_member_lost": 0.9789325129624351,
+ "auto_mean_width_member_kept": 0.5699672180537301,
+ "reml_mean_width": 0.35424325905168547,
+ "reml_median_width": 0.2961942571300364,
+ "width_factor_one": 1.704888950009002
+}

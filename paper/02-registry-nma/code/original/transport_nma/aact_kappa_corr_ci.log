@@ -1,0 +1,9 @@
+========================================================================
+Inference for diabetes corr(kappa_MD, 1-lambda) -- the primary external-validation number
+========================================================================
+  classes (n=7): ['GLP1', 'insulin', 'DPP4', 'metformin', 'TZD', 'SGLT2', 'AGI']
+  observed corr           = +0.501
+  permutation p (1-sided) = 0.1487   (H0: no association; 20000 perms)
+  bootstrap 95% CI        = [-0.915, +0.963]   (fraction > 0: 0.811)
+  VERDICT: suggestive but not significant at n=7 (perm-p >= 0.05)
+wrote aact_kappa_corr_ci_result.json

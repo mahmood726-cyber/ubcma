@@ -1,0 +1,20 @@
+==================================================================================
+FALSIFICATION: scrambled-lambda control for the external-kappa correction (kappa=0.158)
+==================================================================================
+  real lambda ordering vs a permutation of the SAME lambda values (correction only);
+  bias always injected with TRUE lambda. If the registry ORDERING matters, real should win
+  and scrambled should not (or win far less often).
+
+  B=0.15  (unadj MCIW0=0.4995)
+    real-lambda     dMCIW0 -0.1113 [-0.1306,-0.0906]  WINS
+    scrambled(x40) dMCIW0 mean -0.0783 [-0.1109,-0.0527]  win-fraction 1.00
+    => ordering gain +0.0330; perm-p (scrambles as good as real) 0.025; generic-shrinkage floor: 100% of scrambles win
+    => REGISTRY ORDERING ADDS SIGNIFICANT VALUE (real beyond scrambled distribution)
+
+  B=0.30  (unadj MCIW0=0.6716)
+    real-lambda     dMCIW0 -0.2378 [-0.2527,-0.2170]  WINS
+    scrambled(x40) dMCIW0 mean -0.1467 [-0.2118,-0.0896]  win-fraction 1.00
+    => ordering gain +0.0911; perm-p (scrambles as good as real) 0.000; generic-shrinkage floor: 100% of scrambles win
+    => REGISTRY ORDERING ADDS SIGNIFICANT VALUE (real beyond scrambled distribution)
+
+wrote aact_kappa_scramble_result.json

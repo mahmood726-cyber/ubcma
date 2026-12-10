@@ -1,0 +1,70 @@
+{
+ "B": 2000,
+ "seed": 20261210,
+ "skipped_no_cell": 0,
+ "record_clamped_point": 0.15759491144471877,
+ "record_clamped_ci": [
+  0.02884799485508314,
+  0.45223914218781996
+ ],
+ "record_signed_point": 0.15657852818233814,
+ "record_signed_ci": [
+  -0.09001658244514758,
+  0.4374763743278013
+ ],
+ "trial_clamped_point": 0.04369547878158352,
+ "trial_clamped_ci": [
+  0.0032707678504766526,
+  0.4007754866729954
+ ],
+ "trial_signed_point": 0.011009397919478423,
+ "trial_signed_ci": [
+  -0.1750303169213055,
+  0.38166997165381533
+ ],
+ "trial_clamped_mean_of_draws": 0.1352779804466293,
+ "record_clamped_mean_of_draws": 0.20885794708017827
+}
+done tau 0.0 B 0.0
+done tau 0.0 B 0.15
+done tau 0.0 B 0.3
+done tau 0.32953375120609807 B 0.0
+done tau 0.32953375120609807 B 0.15
+done tau 0.32953375120609807 B 0.3
+ tau    B                                  method  rmse  rmse_mcse  mean_error_toward_benefit
+0.00 0.00                              unadjusted 0.107      0.001                      0.002
+0.00 0.00        oracle (kappa x msev = B x msev) 0.107      0.001                      0.002
+0.00 0.00        registry, record-level kappa_hat 0.161      0.002                     -0.100
+0.00 0.00 equal shrinkage, record-level kappa_hat 0.158      0.002                     -0.099
+0.00 0.00         registry, trial-level kappa_hat 0.139      0.002                     -0.066
+0.00 0.00  equal shrinkage, trial-level kappa_hat 0.137      0.002                     -0.065
+0.00 0.15                              unadjusted 0.133      0.001                      0.072
+0.00 0.15        oracle (kappa x msev = B x msev) 0.098      0.001                     -0.008
+0.00 0.15        registry, record-level kappa_hat 0.125      0.002                     -0.039
+0.00 0.15 equal shrinkage, record-level kappa_hat 0.123      0.002                     -0.037
+0.00 0.15         registry, trial-level kappa_hat 0.116      0.001                      0.001
+0.00 0.15  equal shrinkage, trial-level kappa_hat 0.116      0.001                      0.002
+0.00 0.30                              unadjusted 0.195      0.001                      0.145
+0.00 0.30        oracle (kappa x msev = B x msev) 0.097      0.001                     -0.028
+0.00 0.30        registry, record-level kappa_hat 0.123      0.001                      0.023
+0.00 0.30 equal shrinkage, record-level kappa_hat 0.124      0.001                      0.026
+0.00 0.30         registry, trial-level kappa_hat 0.141      0.001                      0.067
+0.00 0.30  equal shrinkage, trial-level kappa_hat 0.143      0.001                      0.069
+0.33 0.00                              unadjusted 0.261      0.002                      0.000
+0.33 0.00        oracle (kappa x msev = B x msev) 0.261      0.002                      0.000
+0.33 0.00        registry, record-level kappa_hat 0.266      0.002                     -0.100
+0.33 0.00 equal shrinkage, record-level kappa_hat 0.263      0.002                     -0.099
+0.33 0.00         registry, trial-level kappa_hat 0.262      0.002                     -0.068
+0.33 0.00  equal shrinkage, trial-level kappa_hat 0.260      0.002                     -0.067
+0.33 0.15                              unadjusted 0.270      0.002                      0.071
+0.33 0.15        oracle (kappa x msev = B x msev) 0.238      0.002                     -0.009
+0.33 0.15        registry, record-level kappa_hat 0.245      0.002                     -0.041
+0.33 0.15 equal shrinkage, record-level kappa_hat 0.244      0.002                     -0.039
+0.33 0.15         registry, trial-level kappa_hat 0.249      0.002                     -0.002
+0.33 0.15  equal shrinkage, trial-level kappa_hat 0.248      0.002                     -0.001
+0.33 0.30                              unadjusted 0.308      0.002                      0.146
+0.33 0.30        oracle (kappa x msev = B x msev) 0.223      0.002                     -0.028
+0.33 0.30        registry, record-level kappa_hat 0.248      0.002                      0.029
+0.33 0.30 equal shrinkage, record-level kappa_hat 0.247      0.002                      0.031
+0.33 0.30         registry, trial-level kappa_hat 0.264      0.002                      0.066
+0.33 0.30  equal shrinkage, trial-level kappa_hat 0.264      0.002                      0.068
