@@ -1,0 +1,17 @@
+senn k 26 m 28 n 10 tau 0.3297121 I2 0.8144025 Q 96.98407 df 18 
+                     TE       se
+acarbose      -0.841771 0.245808
+benfluorex    -0.731128 0.286069
+metformin     -1.126760 0.154261
+miglitol      -0.949704 0.231756
+pioglitazone  -1.129076 0.219631
+placebo        0.000000 0.000000
+rosiglitazone -1.233453 0.127798
+sitagliptin   -0.570000 0.354093
+sulfonylurea  -0.416540 0.240871
+vildagliptin  -0.700000 0.353426
+                       Q df         pval
+Total           96.98407 18 7.876283e-13
+Within designs  74.44984 11 1.728088e-11
+Between designs 22.53422  7 2.053771e-03
+netmeta 3.5.0 meta 8.5.0 R version 4.6.0 (2026-04-24 ucrt) 

@@ -1,0 +1,18 @@
+{
+ "replicates": 2000,
+ "seed": 20261212,
+ "tau_fitted": 0.3297121407449448,
+ "truth": {
+  "acarbose": -0.8417708462849933,
+  "benfluorex": -0.7311282418114247,
+  "metformin": -1.1267603627876106,
+  "miglitol": -0.9497041718969255,
+  "pioglitazone": -1.129075932084323,
+  "placebo": 0.0,
+  "rosiglitazone": -1.2334533107653922,
+  "sitagliptin": -0.5700000000000001,
+  "sulfonylurea": -0.41653986491803086,
+  "vildagliptin": -0.7
+ },
+ "mean_one_minus_lambda": 0.6159954298564663
+}

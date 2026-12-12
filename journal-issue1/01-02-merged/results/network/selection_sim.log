@@ -1,0 +1,73 @@
+{'effect_scale': 1.0, 'tau': 0.0, 'selection': 'none'} done
+{'effect_scale': 1.0, 'tau': 0.0, 'selection': 'step'} done
+{'effect_scale': 1.0, 'tau': 0.0, 'selection': 'copas'} done
+{'effect_scale': 1.0, 'tau': 0.33, 'selection': 'none'} done
+{'effect_scale': 1.0, 'tau': 0.33, 'selection': 'step'} done
+{'effect_scale': 1.0, 'tau': 0.33, 'selection': 'copas'} done
+{'effect_scale': 0.5, 'tau': 0.0, 'selection': 'none'} done
+{'effect_scale': 0.5, 'tau': 0.0, 'selection': 'step'} done
+{'effect_scale': 0.5, 'tau': 0.0, 'selection': 'copas'} done
+{'effect_scale': 0.5, 'tau': 0.33, 'selection': 'none'} done
+{'effect_scale': 0.5, 'tau': 0.33, 'selection': 'step'} done
+{'effect_scale': 0.5, 'tau': 0.33, 'selection': 'copas'} done
+{'effect_scale': 0.25, 'tau': 0.0, 'selection': 'none'} done
+{'effect_scale': 0.25, 'tau': 0.0, 'selection': 'step'} done
+{'effect_scale': 0.25, 'tau': 0.0, 'selection': 'copas'} done
+{'effect_scale': 0.25, 'tau': 0.33, 'selection': 'none'} done
+{'effect_scale': 0.25, 'tau': 0.33, 'selection': 'step'} done
+{'effect_scale': 0.25, 'tau': 0.33, 'selection': 'copas'} done
+ effect_scale  tau selection                              method  rmse  rmse_mcse  bias_toward_benefit  bias_mcse  candidates_per_study
+         1.00 0.00      none                          unadjusted 0.105      0.001               -0.002      0.001                 1.000
+         1.00 0.00      none        registry, record-level kappa 0.130      0.001               -0.078      0.001                 1.000
+         1.00 0.00      none equal shrinkage, record-level kappa 0.128      0.001               -0.077      0.001                 1.000
+         1.00 0.00      step                          unadjusted 0.102      0.001                0.006      0.001                 1.041
+         1.00 0.00      step        registry, record-level kappa 0.126      0.001               -0.071      0.001                 1.041
+         1.00 0.00      step equal shrinkage, record-level kappa 0.124      0.001               -0.070      0.001                 1.041
+         1.00 0.00     copas                          unadjusted 0.106      0.001                0.043      0.001                 1.261
+         1.00 0.00     copas        registry, record-level kappa 0.104      0.001               -0.038      0.001                 1.261
+         1.00 0.00     copas equal shrinkage, record-level kappa 0.104      0.001               -0.036      0.001                 1.261
+         1.00 0.33      none                          unadjusted 0.258      0.002               -0.002      0.002                 1.000
+         1.00 0.33      none        registry, record-level kappa 0.253      0.001               -0.078      0.002                 1.000
+         1.00 0.33      none equal shrinkage, record-level kappa 0.251      0.001               -0.077      0.002                 1.000
+         1.00 0.33      step                          unadjusted 0.238      0.002                0.056      0.002                 1.074
+         1.00 0.33      step        registry, record-level kappa 0.223      0.001               -0.025      0.002                 1.074
+         1.00 0.33      step equal shrinkage, record-level kappa 0.222      0.001               -0.024      0.002                 1.074
+         1.00 0.33     copas                          unadjusted 0.271      0.002                0.142      0.002                 1.339
+         1.00 0.33     copas        registry, record-level kappa 0.223      0.001                0.053      0.002                 1.339
+         1.00 0.33     copas equal shrinkage, record-level kappa 0.223      0.001                0.055      0.002                 1.339
+         0.50 0.00      none                          unadjusted 0.103      0.001                0.001      0.001                 1.000
+         0.50 0.00      none        registry, record-level kappa 0.104      0.001               -0.037      0.001                 1.000
+         0.50 0.00      none equal shrinkage, record-level kappa 0.104      0.001               -0.037      0.001                 1.000
+         0.50 0.00      step                          unadjusted 0.106      0.001                0.045      0.001                 1.332
+         0.50 0.00      step        registry, record-level kappa 0.093      0.001                0.003      0.001                 1.332
+         0.50 0.00      step equal shrinkage, record-level kappa 0.094      0.001                0.004      0.001                 1.332
+         0.50 0.00     copas                          unadjusted 0.105      0.001                0.042      0.001                 1.255
+         0.50 0.00     copas        registry, record-level kappa 0.090      0.001               -0.000      0.001                 1.255
+         0.50 0.00     copas equal shrinkage, record-level kappa 0.091      0.001                0.001      0.001                 1.255
+         0.50 0.33      none                          unadjusted 0.258      0.002                0.000      0.002                 1.000
+         0.50 0.33      none        registry, record-level kappa 0.241      0.001               -0.038      0.002                 1.000
+         0.50 0.33      none equal shrinkage, record-level kappa 0.240      0.001               -0.037      0.002                 1.000
+         0.50 0.33      step                          unadjusted 0.280      0.002                0.176      0.002                 1.400
+         0.50 0.33      step        registry, record-level kappa 0.239      0.002                0.123      0.002                 1.400
+         0.50 0.33      step equal shrinkage, record-level kappa 0.239      0.002                0.124      0.002                 1.400
+         0.50 0.33     copas                          unadjusted 0.272      0.002                0.141      0.002                 1.328
+         0.50 0.33     copas        registry, record-level kappa 0.233      0.002                0.091      0.002                 1.328
+         0.50 0.33     copas equal shrinkage, record-level kappa 0.234      0.001                0.092      0.002                 1.328
+         0.25 0.00      none                          unadjusted 0.105      0.001               -0.000      0.001                 1.000
+         0.25 0.00      none        registry, record-level kappa 0.099      0.001               -0.019      0.001                 1.000
+         0.25 0.00      none equal shrinkage, record-level kappa 0.099      0.001               -0.019      0.001                 1.000
+         0.25 0.00      step                          unadjusted 0.145      0.001                0.101      0.001                 2.181
+         0.25 0.00      step        registry, record-level kappa 0.122      0.001                0.073      0.001                 2.181
+         0.25 0.00      step equal shrinkage, record-level kappa 0.123      0.001                0.073      0.001                 2.181
+         0.25 0.00     copas                          unadjusted 0.106      0.001                0.042      0.001                 1.256
+         0.25 0.00     copas        registry, record-level kappa 0.091      0.001                0.019      0.001                 1.256
+         0.25 0.00     copas equal shrinkage, record-level kappa 0.092      0.001                0.020      0.001                 1.256
+         0.25 0.33      none                          unadjusted 0.257      0.002                0.002      0.002                 1.000
+         0.25 0.33      none        registry, record-level kappa 0.237      0.001               -0.018      0.002                 1.000
+         0.25 0.33      none equal shrinkage, record-level kappa 0.237      0.001               -0.017      0.002                 1.000
+         0.25 0.33      step                          unadjusted 0.343      0.002                0.264      0.002                 1.916
+         0.25 0.33      step        registry, record-level kappa 0.302      0.001                0.222      0.002                 1.916
+         0.25 0.33      step equal shrinkage, record-level kappa 0.302      0.001                0.223      0.002                 1.916
+         0.25 0.33     copas                          unadjusted 0.275      0.002                0.143      0.002                 1.338
+         0.25 0.33     copas        registry, record-level kappa 0.243      0.001                0.112      0.002                 1.338
+         0.25 0.33     copas equal shrinkage, record-level kappa 0.243      0.001                0.112      0.002                 1.338

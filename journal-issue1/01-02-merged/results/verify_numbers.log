@@ -1,0 +1,130 @@
+OK       re-render manuscript.md (274 lines) 
+OK       re-render supplement.md (221 lines) 
+OK       unused references []
+OK       multiplier 4.30 = t(0.975, 2) 
+OK       multiplier 12.7 = t(0.975, 1) 
+OK       'about 60% to 84%' 
+OK       'about 0.07' quality shift 
+OK       '16 scenarios each' 
+OK       'more than 300 MB' (325 MB) 
+OK       version Python 3.13 
+OK       version numpy 2.4 
+OK       version scipy 1.17 
+OK       version pandas 2.3 
+OK       version R version 4.6.0 
+OK       version metafor 5.0 
+OK       version netmeta 3.5.0 
+OK       version metasens 1.5.3 
+OK       manuscript_source.md: constant 0 <- pairwise/run/heldout.py 
+OK       manuscript_source.md: constant 0.005 <- pairwise/run/score2.py 
+OK       manuscript_source.md: constant 0.025 <- pairwise/truth-recovery/misspec_harness.py 
+OK       manuscript_source.md: constant 0.05 <- pairwise/run/heldout.py 
+OK       manuscript_source.md: constant 0.07 <- pairwise/truth-recovery/misspec_harness.py 
+OK       manuscript_source.md: constant 0.1 <- pairwise/run/amended.py 
+OK       manuscript_source.md: constant 0.10 <- pairwise/truth-recovery/misspec_harness.py 
+OK       manuscript_source.md: constant 0.12 <- network/selection_sim.py 
+OK       manuscript_source.md: constant 0.158 <- network/selection_sim.py 
+OK       manuscript_source.md: constant 0.19 <- network/selection_sim.py 
+OK       manuscript_source.md: constant 0.2 <- pairwise/truth-recovery/field_bakeoff2.py 
+OK       manuscript_source.md: constant 0.25 <- network/selection_sim.py 
+OK       manuscript_source.md: constant 0.3 <- pairwise/run/heldout.py 
+OK       manuscript_source.md: constant 0.33 <- network/selection_sim.py 
+OK       manuscript_source.md: constant 0.35 <- pairwise/truth-recovery/misspec_harness.py 
+OK       manuscript_source.md: constant 0.4 <- pairwise/run/heldout.py 
+OK       manuscript_source.md: constant 0.5 <- pairwise/run/amended.py 
+OK       manuscript_source.md: constant 0.9 <- network/selection_sim.py 
+OK       manuscript_source.md: constant 1 <- pairwise/additions.py 
+OK       manuscript_source.md: constant 1.96 <- pairwise/src/ubcma/model.py 
+OK       manuscript_source.md: constant 1000 <- pairwise/run/amended.py 
+OK       manuscript_source.md: constant 11 <- ../results/pairwise/tables2/amended_info.json 
+OK       manuscript_source.md: constant 12 <- ../results/network/selection_sim.csv 
+OK       manuscript_source.md: constant 14 <- pairwise/run/common.py 
+OK       manuscript_source.md: constant 18 <- network/selection_sim.py 
+OK       manuscript_source.md: constant 199 <- pairwise/run/amended.py 
+OK       manuscript_source.md: constant 2 <- pairwise/additions.py 
+OK       manuscript_source.md: constant 20 <- pairwise/run/amended.py 
+OK       manuscript_source.md: constant 2000 <- network/selection_sim.py 
+OK       manuscript_source.md: constant 25 <- pairwise/run/heldout.py 
+OK       manuscript_source.md: constant 26 <- ../results/network/netmeta_parity.log 
+OK       manuscript_source.md: constant 4 <- pairwise/truth-recovery/field_bakeoff2.py 
+OK       manuscript_source.md: constant 40 <- pairwise/run/score2.py 
+OK       manuscript_source.md: constant 6 <- ../results/network/selection_sim.csv 
+OK       manuscript_source.md: constant 8 <- pairwise/run/heldout.py 
+OK       manuscript_source.md: constant 95 <- pairwise/additions.py 
+OK       manuscript_source.md: constant 96 <- pairwise/additions.py 
+OK       supplement_source.md: constant 0.044 <- network/selection_sim.py 
+OK       supplement_source.md: constant 0.15 <- network/checks/misspecification.py 
+OK       supplement_source.md: constant 0.158 <- network/selection_sim.py 
+OK       supplement_source.md: constant 0.30 <- network/checks/misspecification.py 
+OK       supplement_source.md: constant 0.5 <- pairwise/run/amended.py 
+OK       supplement_source.md: constant 1 <- pairwise/additions.py 
+OK       supplement_source.md: constant 1000 <- pairwise/run/amended.py 
+OK       supplement_source.md: constant 11 <- ../results/pairwise/tables2/amended_info.json 
+OK       supplement_source.md: constant 160,000 <- pairwise/run/amended.py 
+OK       supplement_source.md: constant 2 <- pairwise/additions.py 
+OK       supplement_source.md: constant 2000 <- network/selection_sim.py 
+OK       supplement_source.md: constant 36 <- pairwise/run/reproduce_and_correct.py 
+OK       supplement_source.md: constant 4 <- pairwise/truth-recovery/field_bakeoff2.py 
+OK       supplement_source.md: constant 40 <- pairwise/run/score2.py 
+OK       supplement_source.md: constant 400 <- network/original/transport_nma/h2h_bench.py 
+OK       supplement_source.md: constant 54 <- pairwise/run/reproduce_and_correct.py 
+OK       supplement_source.md: constant 8 <- pairwise/run/heldout.py 
+OK       supplement_source.md: constant 80 <- pairwise/run/reproduce_and_correct.py 
+OK       supplement_source.md: constant 88 <- pairwise/truth-recovery/field_bakeoff.py 
+OK       supplement_source.md: constant 95 <- pairwise/additions.py 
+OK       supplement_source.md: constant 96 <- pairwise/additions.py 
+OK       source drafts present 
+OK       recomputed from per-replicate files: cov_auto = 83.9% 
+OK       recomputed from per-replicate files: cov_reml = 59.6% 
+OK       recomputed from per-replicate files: cov_matched = 84.4% 
+OK       recomputed from per-replicate files: rmse_auto = 0.179 
+OK       recomputed from per-replicate files: rmse_reml = 0.193 
+OK       1000 replicates in every scenario 
+OK       recomputed from records: kappa every analysis = 0.158 
+OK       recomputed from records: kappa once per trial = 0.044 
+OK       reproduces source: results/pairwise/tables2/amended_info.json 
+OK       reproduces source: results/pairwise/tables2/amended_jackknife.csv 
+OK       reproduces source: results/pairwise/tables2/amended_paired.csv 
+OK       reproduces source: results/pairwise/tables2/amended_per_scenario.csv 
+OK       reproduces source: results/pairwise/tables2/amended_performance.csv 
+OK       reproduces source: results/pairwise/tables2/amended_scenario_counts.csv 
+OK       reproduces source: results/pairwise/tables2/amended_selection.csv 
+OK       reproduces source: results/pairwise/tables2/amended_usable.csv 
+OK       reproduces source: results/pairwise/tables2/original_info.json 
+OK       reproduces source: results/pairwise/tables2/original_jackknife.csv 
+OK       reproduces source: results/pairwise/tables2/original_paired.csv 
+OK       reproduces source: results/pairwise/tables2/original_per_scenario.csv 
+OK       reproduces source: results/pairwise/tables2/original_performance.csv 
+OK       reproduces source: results/pairwise/tables2/original_scenario_counts.csv 
+OK       reproduces source: results/pairwise/tables2/original_selection.csv 
+OK       reproduces source: results/pairwise/tables2/original_usable.csv 
+OK       reproduces source: results/pairwise/dev/c2_as_submitted_by_mechanism.csv 
+OK       reproduces source: results/pairwise/dev/c2_as_submitted_overall.csv 
+OK       reproduces source: results/pairwise/dev/c2_corrected_by_mechanism.csv 
+OK       reproduces source: results/pairwise/dev/c2_corrected_cells.csv 
+OK       reproduces source: results/pairwise/dev/c2_corrected_overall.csv 
+OK       reproduces source: results/pairwise/dev/domination.json 
+OK       reproduces source: results/pairwise/dev/focused_as_submitted.csv 
+OK       reproduces source: results/pairwise/dev/focused_corrected.csv 
+OK       reproduces source: results/pairwise/dev/l2_as_submitted_by_mechanism.csv 
+OK       reproduces source: results/pairwise/dev/l2_as_submitted_overall.csv 
+OK       reproduces source: results/pairwise/dev/l2_corrected_by_mechanism.csv 
+OK       reproduces source: results/pairwise/dev/l2_corrected_cells.csv 
+OK       reproduces source: results/pairwise/dev/l2_corrected_overall.csv 
+OK       reproduces source: results/pairwise/dev/v1_as_submitted_by_mechanism.csv 
+OK       reproduces source: results/pairwise/dev/v1_as_submitted_overall.csv 
+OK       reproduces source: results/pairwise/dev/v1_corrected_by_mechanism.csv 
+OK       reproduces source: results/pairwise/dev/v1_corrected_cells.csv 
+OK       reproduces source: results/pairwise/dev/v1_corrected_overall.csv 
+OK       reproduces source: results/pairwise/magnesium_corrected.json 
+OK       reproduces source: code/network/checks/records_checks.json 
+OK       reproduces source: code/network/checks/round2_checks.json 
+OK       reproduces source: code/network/checks/round2_checks.csv 
+OK       reproduces source: code/network/checks/misspecification.csv 
+OK       reproduces source: code/network/checks/scramble_classed_only.json 
+OK       reproduces source: code/network/original/transport_nma/h2h_result.json 
+OK       reproduces source: code/network/original/transport_nma/aact_kappa_corr_ci_result.json 
+OK       manuscript.docx contains every number of manuscript.md (1112 tokens) 
+OK       supplement.docx contains every number of supplement.md (771 tokens) 
+
+checks 128, mismatches 0; 129 template expressions; 1531 number tokens in manuscript (before references) and supplement

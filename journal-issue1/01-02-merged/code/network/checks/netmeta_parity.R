@@ -1,0 +1,8 @@
+suppressMessages({library(netmeta); library(meta)})
+d <- read.csv("../data/dat.senn2013.csv")
+p <- pairwise(treat = treatment, n = ni, mean = mi, sd = sdi, studlab = study, data = d, sm = "MD")
+n <- netmeta(p, reference.group = "placebo", random = TRUE, common = TRUE)
+cat("senn k", n$k, "m", n$m, "n", n$n, "tau", n$tau, "I2", n$I2, "Q", n$Q, "df", n$df.Q, "\n")
+print(round(cbind(TE = n$TE.random[, "placebo"], se = n$seTE.random[, "placebo"]), 6))
+d1 <- decomp.design(n); print(d1$Q.decomp)
+cat("netmeta", as.character(packageVersion("netmeta")), "meta", as.character(packageVersion("meta")), R.version.string, "\n")

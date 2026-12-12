@@ -1,0 +1,73 @@
+effect_scale,tau,selection,method,comparator,rmse_diff,mcse
+1.0,0.0,none,"registry, record-level kappa","equal shrinkage, record-level kappa",0.001535426320223604,7.205586407631717e-05
+1.0,0.0,none,"registry, trial-level kappa","equal shrinkage, trial-level kappa",7.812384317539e-05,3.0034075238322697e-05
+1.0,0.0,none,"registry, record-level kappa",unadjusted,0.025333500263604508,0.0005282781299741552
+1.0,0.0,none,"registry, trial-level kappa",unadjusted,0.000658619288589915,0.0001871248004669111
+1.0,0.0,step,"registry, record-level kappa","equal shrinkage, record-level kappa",0.0017087125414080584,7.453881987107236e-05
+1.0,0.0,step,"registry, trial-level kappa","equal shrinkage, trial-level kappa",0.00012594726694949154,3.0711859100389214e-05
+1.0,0.0,step,"registry, record-level kappa",unadjusted,0.023513698298034902,0.0005348535769172188
+1.0,0.0,step,"registry, trial-level kappa",unadjusted,-0.00016077135854566937,0.00018602205702597798
+1.0,0.0,copas,"registry, record-level kappa","equal shrinkage, record-level kappa",-0.0002436216761200205,9.266246969030251e-05
+1.0,0.0,copas,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-0.0006983330253903103,3.1750649073023233e-05
+1.0,0.0,copas,"registry, record-level kappa",unadjusted,-0.0018904748997516235,0.0006056469457746961
+1.0,0.0,copas,"registry, trial-level kappa",unadjusted,-0.0087839793980376,0.0001684612829756144
+1.0,0.33,none,"registry, record-level kappa","equal shrinkage, record-level kappa",0.00165847282612952,8.863264713395668e-05
+1.0,0.33,none,"registry, trial-level kappa","equal shrinkage, trial-level kappa",0.0002896332222613318,2.8819393302638565e-05
+1.0,0.33,none,"registry, record-level kappa",unadjusted,-0.005282367622829909,0.0006421208552138142
+1.0,0.33,none,"registry, trial-level kappa",unadjusted,-0.004599952095561632,0.00018675484673723439
+1.0,0.33,step,"registry, record-level kappa","equal shrinkage, record-level kappa",0.001331694085537738,0.00010272803308113551
+1.0,0.33,step,"registry, trial-level kappa","equal shrinkage, trial-level kappa",0.00014029773021034808,3.238166823399676e-05
+1.0,0.33,step,"registry, record-level kappa",unadjusted,-0.014948710575358543,0.0007165847897303663
+1.0,0.33,step,"registry, trial-level kappa",unadjusted,-0.00777181968947227,0.00019925632964468314
+1.0,0.33,copas,"registry, record-level kappa","equal shrinkage, record-level kappa",-0.00017973902511361772,0.0001133927653299459
+1.0,0.33,copas,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-0.00032741162500588006,3.204356177330949e-05
+1.0,0.33,copas,"registry, record-level kappa",unadjusted,-0.04795140635991477,0.0006046013975017223
+1.0,0.33,copas,"registry, trial-level kappa",unadjusted,-0.01652279378189231,0.00015300180412617504
+0.5,0.0,none,"registry, record-level kappa","equal shrinkage, record-level kappa",0.00043807499229735203,4.8638434324748364e-05
+0.5,0.0,none,"registry, trial-level kappa","equal shrinkage, trial-level kappa",6.23553630893503e-06,1.6405595974828173e-05
+0.5,0.0,none,"registry, record-level kappa",unadjusted,0.0004910712275154883,0.00031102166186342385
+0.5,0.0,none,"registry, trial-level kappa",unadjusted,-0.0017893861922305687,9.310685519927636e-05
+0.5,0.0,step,"registry, record-level kappa","equal shrinkage, record-level kappa",-0.001110704848488478,6.020415630864347e-05
+0.5,0.0,step,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-0.000489565648666257,1.7630489460902587e-05
+0.5,0.0,step,"registry, record-level kappa",unadjusted,-0.013465507133514146,0.0003345465669955912
+0.5,0.0,step,"registry, trial-level kappa",unadjusted,-0.005866724506322224,8.811343786615054e-05
+0.5,0.0,copas,"registry, record-level kappa","equal shrinkage, record-level kappa",-0.0008669265997215125,6.316202223969976e-05
+0.5,0.0,copas,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-0.0004153265756320773,1.831500281905691e-05
+0.5,0.0,copas,"registry, record-level kappa",unadjusted,-0.014936279218069226,0.0003462359513943808
+0.5,0.0,copas,"registry, trial-level kappa",unadjusted,-0.006277957952910265,8.980041421726228e-05
+0.5,0.33,none,"registry, record-level kappa","equal shrinkage, record-level kappa",0.0010635176748359232,6.129101092082049e-05
+0.5,0.33,none,"registry, trial-level kappa","equal shrinkage, trial-level kappa",0.0002465044966740715,1.849047397657179e-05
+0.5,0.33,none,"registry, record-level kappa",unadjusted,-0.016921421479926896,0.00036366498851904416
+0.5,0.33,none,"registry, trial-level kappa",unadjusted,-0.005547783255111349,0.00010221644607613214
+0.5,0.33,step,"registry, record-level kappa","equal shrinkage, record-level kappa",-0.00029630060987800855,8.190245911361452e-05
+0.5,0.33,step,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-0.00017266305204177712,2.2928117005015605e-05
+0.5,0.33,step,"registry, record-level kappa",unadjusted,-0.041240573756816584,0.00033079303714303123
+0.5,0.33,step,"registry, trial-level kappa",unadjusted,-0.01227723276098519,8.710302931685268e-05
+0.5,0.33,copas,"registry, record-level kappa","equal shrinkage, record-level kappa",-0.00029512608727599865,7.763618894686408e-05
+0.5,0.33,copas,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-0.00017399102449117132,2.1890644426087748e-05
+0.5,0.33,copas,"registry, record-level kappa",unadjusted,-0.03843828466162136,0.0003464381991850854
+0.5,0.33,copas,"registry, trial-level kappa",unadjusted,-0.011528533651302908,9.159600265715978e-05
+0.25,0.0,none,"registry, record-level kappa","equal shrinkage, record-level kappa",6.982375015422704e-05,3.1682826198699935e-05
+0.25,0.0,none,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-1.3073104590144435e-05,9.737482298819246e-06
+0.25,0.0,none,"registry, record-level kappa",unadjusted,-0.0060782858851016475,0.00017716954783531476
+0.25,0.0,none,"registry, trial-level kappa",unadjusted,-0.002200699262266584,5.0348953683520636e-05
+0.25,0.0,step,"registry, record-level kappa","equal shrinkage, record-level kappa",-0.0013360357438002152,4.219346977191425e-05
+0.25,0.0,step,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-0.0004136016681541288,1.1604717320694831e-05
+0.25,0.0,step,"registry, record-level kappa",unadjusted,-0.023357161290011696,0.000150793311329708
+0.25,0.0,step,"registry, trial-level kappa",unadjusted,-0.006876913544831775,3.9611900265318996e-05
+0.25,0.0,copas,"registry, record-level kappa","equal shrinkage, record-level kappa",-0.0007188132991607643,4.185921220617966e-05
+0.25,0.0,copas,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-0.00025285357983721723,1.1909640600817557e-05
+0.25,0.0,copas,"registry, record-level kappa",unadjusted,-0.014202450506799053,0.00018965361870029577
+0.25,0.0,copas,"registry, trial-level kappa",unadjusted,-0.004495928666312127,5.040049072149681e-05
+0.25,0.33,none,"registry, record-level kappa","equal shrinkage, record-level kappa",0.0008882370074343171,5.096433467094657e-05
+0.25,0.33,none,"registry, trial-level kappa","equal shrinkage, trial-level kappa",0.0002309284827174407,1.4741978067288682e-05
+0.25,0.33,none,"registry, record-level kappa",unadjusted,-0.019702004666049322,0.00023106130795771238
+0.25,0.33,none,"registry, trial-level kappa",unadjusted,-0.0057266311492154,6.423850432101853e-05
+0.25,0.33,step,"registry, record-level kappa","equal shrinkage, record-level kappa",-0.0003757824890156525,5.885497150323997e-05
+0.25,0.33,step,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-0.0001441293862390336,1.6490420511432536e-05
+0.25,0.33,step,"registry, record-level kappa",unadjusted,-0.04168947466848966,0.00022080000913653926
+0.25,0.33,step,"registry, trial-level kappa",unadjusted,-0.011833051514048787,5.9930335077696645e-05
+0.25,0.33,copas,"registry, record-level kappa","equal shrinkage, record-level kappa",5.5972530245834706e-05,6.186165468199378e-05
+0.25,0.33,copas,"registry, trial-level kappa","equal shrinkage, trial-level kappa",-2.2596362141413806e-05,1.7451169712962806e-05
+0.25,0.33,copas,"registry, record-level kappa",unadjusted,-0.03173033926697108,0.0002368740076283654
+0.25,0.33,copas,"registry, trial-level kappa",unadjusted,-0.009087561705645952,6.442920257723734e-05

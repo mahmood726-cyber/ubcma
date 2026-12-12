@@ -1,0 +1,11 @@
+R version 4.6.0 (2026-04-24 ucrt) 
+metafor 5.0.1 
+netmeta 3.5.0 
+meta 8.5.0 
+metasens 1.5.3 
+metadat 1.6.0 
+Python 3.13.13
+numpy 2.4.6
+scipy 1.17.1
+pandas 2.3.3
+matplotlib 3.10.9

@@ -1,0 +1,323 @@
+{
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261210,
+  "skipped_no_cell": 0,
+  "record_clamped_point": 0.15759491144471877,
+  "record_clamped_ci": [
+   0.02884799485508314,
+   0.45223914218781996
+  ],
+  "record_signed_point": 0.15657852818233814,
+  "record_signed_ci": [
+   -0.09001658244514758,
+   0.4374763743278013
+  ],
+  "trial_clamped_point": 0.04369547878158352,
+  "trial_clamped_ci": [
+   0.0032707678504766526,
+   0.4007754866729954
+  ],
+  "trial_signed_point": 0.011009397919478423,
+  "trial_signed_ci": [
+   -0.1750303169213055,
+   0.38166997165381533
+  ],
+  "trial_clamped_mean_of_draws": 0.1352779804466293,
+  "record_clamped_mean_of_draws": 0.20885794708017827
+ },
+ "simulation": {
+  "replicates": 1000,
+  "seed": 20261211,
+  "rows": [
+   {
+    "tau": 0.0,
+    "B": 0.0,
+    "method": "unadjusted",
+    "rmse": 0.10670455487212903,
+    "rmse_mcse": 0.0009193258010773594,
+    "mean_error_toward_benefit": 0.0018573310938443655
+   },
+   {
+    "tau": 0.0,
+    "B": 0.0,
+    "method": "oracle (kappa x msev = B x msev)",
+    "rmse": 0.10670455487212903,
+    "rmse_mcse": 0.0009193258010773594,
+    "mean_error_toward_benefit": 0.0018573310938443655
+   },
+   {
+    "tau": 0.0,
+    "B": 0.0,
+    "method": "registry, record-level kappa_hat",
+    "rmse": 0.16063085767042415,
+    "rmse_mcse": 0.0018471029490999453,
+    "mean_error_toward_benefit": -0.1001421245314077
+   },
+   {
+    "tau": 0.0,
+    "B": 0.0,
+    "method": "equal shrinkage, record-level kappa_hat",
+    "rmse": 0.15750270723251847,
+    "rmse_mcse": 0.0017744677172051497,
+    "mean_error_toward_benefit": -0.09859083560097086
+   },
+   {
+    "tau": 0.0,
+    "B": 0.0,
+    "method": "registry, trial-level kappa_hat",
+    "rmse": 0.1386423680712772,
+    "rmse_mcse": 0.0020130460088614247,
+    "mean_error_toward_benefit": -0.06578375558686414
+   },
+   {
+    "tau": 0.0,
+    "B": 0.0,
+    "method": "equal shrinkage, trial-level kappa_hat",
+    "rmse": 0.13666566096155866,
+    "rmse_mcse": 0.0019250786711180526,
+    "mean_error_toward_benefit": -0.06477130598587343
+   },
+   {
+    "tau": 0.0,
+    "B": 0.15,
+    "method": "unadjusted",
+    "rmse": 0.13286095817261395,
+    "rmse_mcse": 0.0009890508513305581,
+    "mean_error_toward_benefit": 0.07198319430919638
+   },
+   {
+    "tau": 0.0,
+    "B": 0.15,
+    "method": "oracle (kappa x msev = B x msev)",
+    "rmse": 0.09751214299443081,
+    "rmse_mcse": 0.0008488459768721648,
+    "mean_error_toward_benefit": -0.007528823613198369
+   },
+   {
+    "tau": 0.0,
+    "B": 0.15,
+    "method": "registry, record-level kappa_hat",
+    "rmse": 0.124736292790777,
+    "rmse_mcse": 0.0016854100591288902,
+    "mean_error_toward_benefit": -0.03896709253246211
+   },
+   {
+    "tau": 0.0,
+    "B": 0.15,
+    "method": "equal shrinkage, record-level kappa_hat",
+    "rmse": 0.12310356065135068,
+    "rmse_mcse": 0.001582410852162093,
+    "mean_error_toward_benefit": -0.0370058533011146
+   },
+   {
+    "tau": 0.0,
+    "B": 0.15,
+    "method": "registry, trial-level kappa_hat",
+    "rmse": 0.11600325784755647,
+    "rmse_mcse": 0.0012268757146726048,
+    "mean_error_toward_benefit": 0.0006007638733679712
+   },
+   {
+    "tau": 0.0,
+    "B": 0.15,
+    "method": "equal shrinkage, trial-level kappa_hat",
+    "rmse": 0.1157250753113842,
+    "rmse_mcse": 0.0011810358939296857,
+    "mean_error_toward_benefit": 0.0018686919188613208
+   },
+   {
+    "tau": 0.0,
+    "B": 0.3,
+    "method": "unadjusted",
+    "rmse": 0.19529825556657013,
+    "rmse_mcse": 0.001112844024592985,
+    "mean_error_toward_benefit": 0.14494869460775545
+   },
+   {
+    "tau": 0.0,
+    "B": 0.3,
+    "method": "oracle (kappa x msev = B x msev)",
+    "rmse": 0.09677137396678215,
+    "rmse_mcse": 0.0008498163884264073,
+    "mean_error_toward_benefit": -0.028161296755423098
+   },
+   {
+    "tau": 0.0,
+    "B": 0.3,
+    "method": "registry, record-level kappa_hat",
+    "rmse": 0.12324959700707726,
+    "rmse_mcse": 0.001402478658257556,
+    "mean_error_toward_benefit": 0.023334520319755678
+   },
+   {
+    "tau": 0.0,
+    "B": 0.3,
+    "method": "equal shrinkage, record-level kappa_hat",
+    "rmse": 0.12412824960411369,
+    "rmse_mcse": 0.0013687773322109053,
+    "mean_error_toward_benefit": 0.025645221368570312
+   },
+   {
+    "tau": 0.0,
+    "B": 0.3,
+    "method": "registry, trial-level kappa_hat",
+    "rmse": 0.14146132435342146,
+    "rmse_mcse": 0.001442743037438431,
+    "mean_error_toward_benefit": 0.0671038587200087
+   },
+   {
+    "tau": 0.0,
+    "B": 0.3,
+    "method": "equal shrinkage, trial-level kappa_hat",
+    "rmse": 0.1429438901007117,
+    "rmse_mcse": 0.001424104824501399,
+    "mean_error_toward_benefit": 0.06861302375090446
+   },
+   {
+    "tau": 0.33,
+    "B": 0.0,
+    "method": "unadjusted",
+    "rmse": 0.2611881495891692,
+    "rmse_mcse": 0.0023135737118887157,
+    "mean_error_toward_benefit": 0.00020201562643657242
+   },
+   {
+    "tau": 0.33,
+    "B": 0.0,
+    "method": "oracle (kappa x msev = B x msev)",
+    "rmse": 0.2611881495891692,
+    "rmse_mcse": 0.0023135737118887157,
+    "mean_error_toward_benefit": 0.00020201562643657242
+   },
+   {
+    "tau": 0.33,
+    "B": 0.0,
+    "method": "registry, record-level kappa_hat",
+    "rmse": 0.2658742812555484,
+    "rmse_mcse": 0.002166470879431862,
+    "mean_error_toward_benefit": -0.10003920975612109
+   },
+   {
+    "tau": 0.33,
+    "B": 0.0,
+    "method": "equal shrinkage, record-level kappa_hat",
+    "rmse": 0.2629763066229344,
+    "rmse_mcse": 0.0021448116996941186,
+    "mean_error_toward_benefit": -0.0986462752633042
+   },
+   {
+    "tau": 0.33,
+    "B": 0.0,
+    "method": "registry, trial-level kappa_hat",
+    "rmse": 0.2621959871533107,
+    "rmse_mcse": 0.002268790203353363,
+    "mean_error_toward_benefit": -0.06827653152854006
+   },
+   {
+    "tau": 0.33,
+    "B": 0.0,
+    "method": "equal shrinkage, trial-level kappa_hat",
+    "rmse": 0.26049742150828725,
+    "rmse_mcse": 0.0022502411602734786,
+    "mean_error_toward_benefit": -0.06728381484966577
+   },
+   {
+    "tau": 0.33,
+    "B": 0.15,
+    "method": "unadjusted",
+    "rmse": 0.269646365035151,
+    "rmse_mcse": 0.0023807666442763244,
+    "mean_error_toward_benefit": 0.07095091667912815
+   },
+   {
+    "tau": 0.33,
+    "B": 0.15,
+    "method": "oracle (kappa x msev = B x msev)",
+    "rmse": 0.23810340434983945,
+    "rmse_mcse": 0.002138679598469595,
+    "mean_error_toward_benefit": -0.008574564382328037
+   },
+   {
+    "tau": 0.33,
+    "B": 0.15,
+    "method": "registry, record-level kappa_hat",
+    "rmse": 0.2454581599082113,
+    "rmse_mcse": 0.002202971532605414,
+    "mean_error_toward_benefit": -0.04060228517271674
+   },
+   {
+    "tau": 0.33,
+    "B": 0.15,
+    "method": "equal shrinkage, record-level kappa_hat",
+    "rmse": 0.2437082568369697,
+    "rmse_mcse": 0.002191609061263103,
+    "mean_error_toward_benefit": -0.03862541926892038
+   },
+   {
+    "tau": 0.33,
+    "B": 0.15,
+    "method": "registry, trial-level kappa_hat",
+    "rmse": 0.24860753012335737,
+    "rmse_mcse": 0.002255426091452891,
+    "mean_error_toward_benefit": -0.001984879204935398
+   },
+   {
+    "tau": 0.33,
+    "B": 0.15,
+    "method": "equal shrinkage, trial-level kappa_hat",
+    "rmse": 0.24780119601620415,
+    "rmse_mcse": 0.0022539923520317807,
+    "mean_error_toward_benefit": -0.0007333211346611894
+   },
+   {
+    "tau": 0.33,
+    "B": 0.3,
+    "method": "unadjusted",
+    "rmse": 0.3080600070498149,
+    "rmse_mcse": 0.0024592007051807896,
+    "mean_error_toward_benefit": 0.1457526598519006
+   },
+   {
+    "tau": 0.33,
+    "B": 0.3,
+    "method": "oracle (kappa x msev = B x msev)",
+    "rmse": 0.2233358170795968,
+    "rmse_mcse": 0.001884674494685704,
+    "mean_error_toward_benefit": -0.027788961706800962
+   },
+   {
+    "tau": 0.33,
+    "B": 0.3,
+    "method": "registry, record-level kappa_hat",
+    "rmse": 0.24760153404905227,
+    "rmse_mcse": 0.002287232014322457,
+    "mean_error_toward_benefit": 0.028548760367761335
+   },
+   {
+    "tau": 0.33,
+    "B": 0.3,
+    "method": "equal shrinkage, record-level kappa_hat",
+    "rmse": 0.2474281667439609,
+    "rmse_mcse": 0.0022801386468429413,
+    "mean_error_toward_benefit": 0.030798517418445758
+   },
+   {
+    "tau": 0.33,
+    "B": 0.3,
+    "method": "registry, trial-level kappa_hat",
+    "rmse": 0.26380362092881243,
+    "rmse_mcse": 0.002443119647053104,
+    "mean_error_toward_benefit": 0.06631896466096283
+   },
+   {
+    "tau": 0.33,
+    "B": 0.3,
+    "method": "equal shrinkage, trial-level kappa_hat",
+    "rmse": 0.2641470042361799,
+    "rmse_mcse": 0.002431573272024169,
+    "mean_error_toward_benefit": 0.06788575770076623
+   }
+  ]
+ }
+}

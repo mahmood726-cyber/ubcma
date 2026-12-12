@@ -1,0 +1,113 @@
+cell 0
+cell 1
+cell 2
+cell 3
+cell 4
+cell 5
+cell 6
+cell 7
+cell 8
+cell 9
+cell 10
+cell 11
+cell 12
+cell 13
+cell 14
+cell 15
+cell 16
+cell 17
+cell 18
+cell 19
+cell 20
+cell 21
+cell 22
+cell 23
+cell 24
+cell 25
+cell 26
+cell 27
+cell 28
+cell 29
+cell 30
+cell 31
+cell 32
+cell 33
+cell 34
+cell 35
+cell 36
+cell 37
+cell 38
+cell 39
+cell 40
+cell 41
+cell 42
+cell 43
+cell 44
+cell 45
+cell 46
+cell 47
+cell 48
+cell 49
+cell 50
+cell 51
+cell 52
+cell 53
+cell 54
+cell 55
+cell 56
+cell 57
+cell 58
+cell 59
+cell 60
+cell 61
+cell 62
+cell 63
+cell 64
+cell 65
+cell 66
+cell 67
+cell 68
+cell 69
+cell 70
+cell 71
+cell 72
+cell 73
+cell 74
+cell 75
+cell 76
+cell 77
+cell 78
+cell 79
+cell 80
+cell 81
+cell 82
+cell 83
+cell 84
+cell 85
+cell 86
+cell 87
+cell 88
+cell 89
+cell 90
+cell 91
+cell 92
+cell 93
+cell 94
+cell 95
+                        n   median_diff      max_diff  within_1e_8  flag_differs
+method                                                                          
+adaptshrink_auto       96  5.551115e-17  2.220446e-16           96             0
+adaptshrink_ens        96  5.551115e-17  2.220446e-16           96             0
+adaptshrink_ens_calib  96  5.551115e-17  2.220446e-16           96             0
+adaptshrink_fast       96  5.551115e-17  2.220446e-16           96             0
+adaptshrink_petgate    96  5.551115e-17  2.220446e-16           96             0
+adaptshrink_solo       96  5.551115e-17  2.220446e-16           96             0
+dl_hksj                96  5.551115e-17  2.220446e-16           96             0
+henmi_copas            96  5.551115e-17  9.714451e-17           96             0
+p_curve                96  5.551115e-17  2.220446e-16           90             0
+p_uniform_star         96  5.551115e-17  4.440892e-16           96             0
+pet_peese              96  5.551115e-17  2.220446e-16           96             0
+reml_hksj              96  5.551115e-17  1.110223e-16           96             0
+trim_and_fill          96  5.551115e-17  1.110223e-16           96             0
+ubcma                  96  5.551115e-17  1.110223e-16           96             0
+vevea_hedges           96  5.551115e-17  2.220446e-16           96             0

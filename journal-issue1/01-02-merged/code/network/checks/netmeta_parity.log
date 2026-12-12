@@ -1,0 +1,47 @@
+senn k 26 m 28 n 10 tau 0.3297121 I2 0.8144025 Q 96.98407 df 18 
+                     TE       se
+acarbose      -0.841771 0.245808
+benfluorex    -0.731128 0.286069
+metformin     -1.126760 0.154261
+miglitol      -0.949704 0.231756
+pioglitazone  -1.129076 0.219631
+placebo        0.000000 0.000000
+rosiglitazone -1.233453 0.127798
+sitagliptin   -0.570000 0.354093
+sulfonylurea  -0.416540 0.240871
+vildagliptin  -0.700000 0.353426
+[1] 1
+Comparisons not considered in network meta-analysis:
+ studlab treat1  treat2 TE seTE
+      14    TCA    SSRI NA   NA
+      18    TCA Placebo NA   NA
+      21    TCA  rMAO-A NA   NA
+      27   SSRI Placebo NA   NA
+      51    TCA  rMAO-A NA   NA
+     130    TCA   NaSSa NA   NA
+     130    TCA Placebo NA   NA
+     130  NaSSa Placebo NA   NA
+     131   SSRI    SNRI NA   NA
+Warning message:
+Comparisons with missing TE / seTE or zero seTE not considered in network meta-analysis. 
+linde k 59 m 73 n 9 tau 0.1875179 I2 0.2692 Q 79.36508 df 58 
+                    TE       se
+Hypericum     0.686647 0.115638
+Low-dose SARI 0.578497 0.212074
+NaSSa         0.131968 0.170878
+NRI           0.348618 0.268317
+Placebo       0.000000 0.000000
+rMAO-A        0.052175 0.218485
+SNRI          0.553185 0.169256
+SSRI          0.517580 0.091167
+TCA           0.545058 0.098113
+rows 66 rows with any missing responder count among listed arms: 7 
+                       Q df         pval
+Total           96.98407 18 7.876283e-13
+Within designs  74.44984 11 1.728088e-11
+Between designs 22.53422  7 2.053771e-03
+                       Q df       pval
+Total           79.36508 58 0.03272276
+Within designs  49.41302 39 0.12262705
+Between designs 29.95206 19 0.05241173
+netmeta 3.5.0 meta 8.5.0 R version 4.6.0 (2026-04-24 ucrt) 

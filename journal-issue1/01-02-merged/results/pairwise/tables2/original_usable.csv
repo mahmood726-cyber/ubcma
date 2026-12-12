@@ -1,0 +1,16 @@
+method,u
+adaptshrink_auto,1.0
+adaptshrink_ens,1.0
+adaptshrink_ens_calib,1.0
+adaptshrink_fast,1.0
+adaptshrink_petgate,1.0
+adaptshrink_solo,1.0
+dl_hksj,1.0
+henmi_copas,1.0
+p_curve,0.7429895833333333
+p_uniform_star,0.8028229166666667
+pet_peese,1.0
+reml_hksj,1.0
+trim_and_fill,1.0
+ubcma,0.9283854166666666
+vevea_hedges,0.9537708333333333

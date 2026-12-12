@@ -14,3 +14,8 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 - **Done:** Negative feasibility study: the correction did not work.
 - **Open:** Planned merge with 01. Registry extraction not reproducible without the AACT snapshot.
 
+## 01-02-merged
+- **Status:** DRAFT 12 Dec: merge of papers 01 and 02; not independently reviewed
+- **Done:** Negative result: the coverage gain of AdaptShrink is matched by simply widening the interval (83.9% v 84.4%); a small RMSE gain remains. Registry class weights add nothing over equal shrinkage.
+- **Open:** Independent review; journal (JATS) build; full-text citation check; owner facts.
+
