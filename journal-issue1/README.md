@@ -5,9 +5,9 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 "[OWNER TO CONFIRM]" marks facts only the owner can supply. Cochrane study-level data are never included.
 
 ## 01-adaptshrink
-- **Status:** REVISED 12 Dec after AI referee; negative result; not re-reviewed
-- **Done:** Rewritten as a standalone negative study: no overall advantage of AdaptShrink over shrinking and widening the usual random-effects result (shrunk RMSE 0.170 against 0.179). AdaptShrink had been given the true bias indicators; without them coverage falls to 78.7%. Do not claim an advantage from earlier drafts. Number check 335/335.
-- **Open:** Re-review; RoBMA not run; owner facts; public archive. A correction to the published UBCMA article comes first.
+- **Status:** REVISED 12 Dec; AI review: accept / accept / minor, no blocking items
+- **Done:** Negative result: the method does not work well enough to use. Review fixes applied; 357 number checks, 0 mismatches. A Cochrane trial-level file is no longer distributed.
+- **Open:** Owner facts; check whether the published UBCMA article needs correction; archive with DOI; handling editor.
 
 ## 02-registry-nma
 - **Status:** REVISED, not gate-passed
