@@ -202,6 +202,66 @@ w100 = {e: stats(M[e][M[e].rep < 100])["width"] for e in ("adaptshrink_auto", "a
 chk("20% wrong ratings give wider intervals than true ratings", w100["auto_noisy"] > w100["adaptshrink_auto"])
 for name, rel in (("DESIGN_AMENDMENT.md", "DESIGN_AMENDMENT.md"), ("RULES.txt", "code/results/referee/RULES.txt")):
     chk(f"hash of {name}", hashlib.sha256((PAPER / rel).read_bytes()).hexdigest() in supp)
+# ---- 5. text added after the panel review of 12 December 2026
+same = re_.merge(ok_rows(M["adaptshrink_auto"])[["cell", "rep", "ci_low", "ci_high"]], on=["cell", "rep"], suffixes=("", "_m"))
+h_as = (same.ci_high_m - same.ci_low_m) / 2
+same = same.assign(ci_low=same.mu_hat - h_as, ci_high=same.mu_hat + h_as)[re_.columns]
+keys = same[["cell", "rep"]]
+as_s, same_s = stats(M["adaptshrink_auto"].merge(keys, on=["cell", "rep"])), stats(same)
+gain = as_s["cov"] - same_s["cov"]
+near("same-width coverage gain", float(re.search(r"its estimate added ([\d.]+) points of coverage", ms).group(1)), gain, 0.06)
+chk("same-width gain is material, interval score better", gain >= 2 and as_s["score"] < same_s["score"])
+chk("per-setting widening matches AS-auto coverage", S["reml_matched"]["cov"] >= S["adaptshrink_auto"]["cov"] - 2)
+pcur = M["p_curve"]
+near("p-curve RMSE", float(re.search(r"where it did give one was ([\d.]+)", ms).group(1)), stats(pcur)["rmse"], 0.0006)
+tables_1_5 = [row[0] for lab in ("Table 1", "Table 5") for row in table(ms, lab)]
+chk("p-curve and own failed estimators absent from Tables 1 and 5",
+    not {PB.NAMES[x] for x in ("p_curve", "p_uniform_star", "vevea_hedges")} & set(tables_1_5))
+diag = pd.read_csv(REF / "broken_diagnosis.csv").set_index("set")
+for est in ("p_uniform_star", "vevea_hedges"):
+    r = diag.loc[f"{est} error over 1"]
+    chk(f"{est}: errors over 1 mostly with nearly every study significant", r.share_at_most_1_nonsignificant > 0.5)
+    chk(f"{est}: most of the others had at most one significant study",
+        r.share_at_most_1_significant / (1 - r.share_at_most_1_nonsignificant) > 0.5,
+        f"{r.share_at_most_1_significant / (1 - r.share_at_most_1_nonsignificant):.3f}")
+
+
+def extreme(est):
+    f = ok_rows(M[est][M[est].rep < 100])
+    return int(((f.mu_hat - f.true_mu).abs() > 1).sum())
+
+
+counts = {e: extreme(e) for e in ("p_uniform_star", "vevea_hedges", "puni_star", "selmodel")}
+chk("standard software had extreme estimates less often than our two versions (same data sets)",
+    counts["puni_star"] < counts["p_uniform_star"] and counts["selmodel"] < counts["vevea_hedges"], str(counts))
+chk("no-selection, no-quality-bias settings exist (so 'any bias')",
+    any(c_["mechanism"] == "none" and c_["quality"] == "none" for c_ in CELLS))
+am = (RUN / "amended.py").read_text(encoding="utf-8")
+chk("seed statement matches the code",
+    "default_rng([SEED_AMENDED, cell, rep])" in am and "OLD.SEED + i * 100000 + rep" in am
+    and f"default_rng([20261209, setting, repeat])" in ms and f"{heldout.SEED} + 100000 x setting + repeat" in ms)
+cm = (RUN / "common.py").read_text(encoding="utf-8")
+chk("AS-gated blends estimates and half-widths with the same weights",
+    "mu = (1 - g) * re[\"mu_hat\"] + g * em" in cm and "h = (1 - g) * hw + g * (eh + FB2.CALIB_A * eD)" in cm)
+comp = (CODE / "src" / "ubcma" / "comparators.py").read_text(encoding="utf-8")
+chk("PET-PEESE rule matches the code", "if p_val <= 0.05:" in comp and "two-sided P of 0.05 or less" in ms)
+results_part = ms.split("## Results")[1].split("## Discussion")[0]
+reflist = ms.split("## References")[1]
+for start in ("Li J,", "ISIS-4 (", "Magnesium in Coronaries"):
+    num_ = re.search(r"^(\d+)\. " + re.escape(start), reflist, re.M).group(1)
+    cited_ = {x for g in re.findall(r"\[([\d,]+)\]", results_part) for x in g.split(",")}
+    chk(f"reference {num_} cited in Results", num_ in cited_)
+nums_ = [int(x) for x in re.findall(r"^(\d+)\. ", reflist, re.M)]
+body_cited = {int(x) for g in re.findall(r"\[([\d,]+)\]", ms.split("## References")[0]) for x in g.split(",")}
+chk("every listed reference is cited in the main text", set(nums_) == body_cited, str(sorted(set(nums_) ^ body_cited)))
+kv = re.search(r"^(\d+)\. Kvarven", reflist, re.M).group(1)
+chk("Kvarven cited for 'three corrections'", re.search(r"three corrections did not substantively improve meta-analytic estimates \[%s\]" % kv, ms) is not None)
+chk("AI use stated in Methods", "An AI system (Claude, Anthropic)" in ms.split("## Methods")[1].split("## Results")[0])
+chk("design file in code archive is identical", (PAPER / "DESIGN_AMENDMENT.md").read_bytes() == (CODE / "DESIGN_AMENDMENT.md").read_bytes())
+paths = [str(p.relative_to(CODE)) for p in CODE.rglob("*") if p.suffix in (".py", ".R", ".md", ".txt", ".json", ".csv")
+         and p.stat().st_size < 2_000_000 and re.search(r"[CF]:[\\/]|/Users/", p.read_text(encoding="utf-8", errors="ignore"))
+         and p.name not in ("verify_numbers.py", "verify_numbers_pre_panel.py")]
+chk("no local paths in code/", not paths, str(paths[:5]))
 words = len(a.split())
 chk("abstract at most 350 words", words <= 350, str(words))
 body = ms.split("## Introduction")[1].split("## Statements")[0]

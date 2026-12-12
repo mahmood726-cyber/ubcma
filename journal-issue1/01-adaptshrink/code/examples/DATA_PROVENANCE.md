@@ -37,4 +37,4 @@ Li J, Zhang Q, Zhang M, Egger M (2007), via `metadat::dat.li2007`. 22 RCTs of in
 for acute myocardial infarction; binary 30-day mortality (ai/n1i magnesium, ci/n2i control). The
 classic publication-bias case: small early trials showed benefit, the ISIS-4 (N=58,050) and MAGIC
 (N=6,213) mega-trials showed no effect. Used in `truth-recovery/magnesium_realtest.py` as a real
-ground-truth-anchored external-validity test (mega-trials = truth). Public data, no auth.
+ground-truth-anchored external-validity test (mega-trials = truth). Public data, no auth. Study-level rows from a Cochrane review: the CSV is not distributed; regenerate it with `run/magnesium_export.R`.

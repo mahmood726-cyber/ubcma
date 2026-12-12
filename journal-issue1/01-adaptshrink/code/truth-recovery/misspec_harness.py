@@ -7,7 +7,7 @@ are generated from (essentially) the same selection family the model assumes.
 That is a model-MATCHED evaluation: it tells you UBCMA works when its selection
 model is correct.
 
-The truth-recovery yardstick built for the allmeta portfolio (F:\\allmeta,
+The truth-recovery yardstick built for the allmeta portfolio (allmeta repository,
 branch truth-recovery-unified-estimator) made a sharper point: the honest test
 of a selection-aware estimator is whether it still recovers the truth when the
 selection mechanism is DIFFERENT from the one it assumes -- because in the real

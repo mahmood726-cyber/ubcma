@@ -11,7 +11,7 @@
 | Number of replicates | yes | 1000 per scenario (subsets: 100 and 25); development counts in Supplement S2 |
 | Justification of number of replicates | yes | Methods, Performance measures: MCSE of coverage |
 | Monte Carlo standard errors | partly | held-out tables and paired differences; not development-grid counts |
-| Seeds | partly | recorded with the saved results and in the code; not listed in the text |
+| Seeds | yes | Methods, Data-generating mechanisms; recorded with the saved results and in the code |
 | Handling of non-convergence | yes | excluded; usable proportions in tables; common-set results in Supplement S7 |
 | Code available | partly | supplied files; no public repository yet |
 | Software versions | yes | Methods, computing |

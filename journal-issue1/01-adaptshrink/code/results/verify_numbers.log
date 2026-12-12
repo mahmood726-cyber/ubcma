@@ -331,6 +331,28 @@ OK       20% wrong ratings lie between true and none (cov) {'adaptshrink_auto': 
 OK       20% wrong ratings give wider intervals than true ratings 
 OK       hash of DESIGN_AMENDMENT.md 
 OK       hash of RULES.txt 
-OK       abstract at most 350 words 321
+OK       same-width coverage gain text 2.9 vs recomputed 2.87292
+OK       same-width gain is material, interval score better 
+OK       per-setting widening matches AS-auto coverage 
+OK       p-curve RMSE text 0.318 vs recomputed 0.31842
+OK       p-curve and own failed estimators absent from Tables 1 and 5 
+OK       p_uniform_star: errors over 1 mostly with nearly every study significant 
+OK       p_uniform_star: most of the others had at most one significant study 0.995
+OK       vevea_hedges: errors over 1 mostly with nearly every study significant 
+OK       vevea_hedges: most of the others had at most one significant study 0.986
+OK       standard software had extreme estimates less often than our two versions (same data sets) {'p_uniform_star': 60, 'vevea_hedges': 30, 'puni_star': 2, 'selmodel': 20}
+OK       no-selection, no-quality-bias settings exist (so 'any bias') 
+OK       seed statement matches the code 
+OK       AS-gated blends estimates and half-widths with the same weights 
+OK       PET-PEESE rule matches the code 
+OK       reference 30 cited in Results 
+OK       reference 31 cited in Results 
+OK       reference 32 cited in Results 
+OK       every listed reference is cited in the main text []
+OK       Kvarven cited for 'three corrections' 
+OK       AI use stated in Methods 
+OK       design file in code archive is identical 
+OK       no local paths in code/ []
+OK       abstract at most 350 words 330
 OK       no owner placeholders in the body 
-335 checks, 0 mismatches; 114 templated expressions
+357 checks, 0 mismatches; 119 templated expressions

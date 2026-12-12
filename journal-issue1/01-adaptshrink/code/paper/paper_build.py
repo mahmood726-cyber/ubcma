@@ -123,6 +123,15 @@ def SHA(rel):
     return hashlib.sha256((PAPER / rel).read_bytes()).hexdigest()
 
 
+def SEED(which):
+    """Random seeds, read from the run scripts."""
+    old = (CODE / "run" / "heldout.py").read_text(encoding="utf-8")
+    new = (CODE / "run" / "amended.py").read_text(encoding="utf-8")
+    text, pat = {"main": (new, r"^SEED_AMENDED = (\d+)"), "original": (old, r"^SEED = (\d+)"),
+                 "step": (new, r"OLD\.SEED \+ i \* (\d+) \+ rep")}[which]
+    return re.search(pat, text, re.M).group(1)
+
+
 # ---------------------------------------------------------------- tables
 def md(head, rows):
     out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]

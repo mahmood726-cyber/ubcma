@@ -14,7 +14,7 @@ import sys, io
 import numpy as np
 import pandas as pd
 from pathlib import Path
-sys.path.insert(0, str(Path(r"F:\ubcma\src")))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 from ubcma.robust_methods import random_effects, henmi_copas, pet_fit, vevea_hedges, adaptshrink  # noqa
 from ubcma.adaptshrink import adaptshrink_estimator, trim_and_fill  # noqa
 try:
@@ -22,9 +22,8 @@ try:
 except Exception:
     pass
 
-# prefer the committed in-repo copy (reproducible); fall back to the public-data staging dir
-_REPO = Path(__file__).resolve().parent.parent / "examples" / "li2007_magnesium.csv"
-LI = _REPO if _REPO.exists() else Path(r"F:\public-data\metadat\dat.li2007.csv")
+# in-repo copy, exported by run/magnesium_export.R
+LI = Path(__file__).resolve().parent.parent / "examples" / "li2007_magnesium.csv"
 MEGA = {"ISIS-4", "MAGIC"}
 
 

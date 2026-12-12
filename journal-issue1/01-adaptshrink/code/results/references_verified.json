@@ -523,6 +523,49 @@
   "pubmed_title_match": true
  },
  {
+  "key": "limit",
+  "doi": "10.1093/biostatistics/kxq046",
+  "crossref_ok": true,
+  "title": "Treatment-effect estimates adjusted for small-study effects via a limit meta-analysis",
+  "years": [
+   2010,
+   2011
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "12",
+  "page": "122-142",
+  "full_title": "Treatment-effect estimates adjusted for small-study effects via a limit meta-analysis ",
+  "volume_match": true,
+  "pmid": "20656692",
+  "pubmed_title": "Treatment-effect estimates adjusted for small-study effects via a limit meta-analysis.",
+  "pubmed_doi": "10.1093/biostatistics/kxq046",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "kvarven",
+  "doi": "10.1038/s41562-019-0787-z",
+  "crossref_ok": true,
+  "title": "Comparing meta-analyses and preregistered multiple-laboratory replication projects",
+  "years": [
+   2019
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": false,
+  "volume": "4",
+  "page": "423-434",
+  "full_title": "Comparing meta-analyses and preregistered multiple-laboratory replication projects ",
+  "volume_match": true,
+  "pmid": "31873200",
+  "pubmed_title": "Comparing meta-analyses and preregistered multiple-laboratory replication projects.",
+  "pubmed_doi": "10.1038/s41562-019-0787-z",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
   "key": "senn",
   "doi": "10.1177/0962280211432220",
   "crossref_ok": true,

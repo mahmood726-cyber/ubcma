@@ -159,7 +159,7 @@ UBCMA failed or gave an infinite interval in 8.3% of data sets; AS-auto's mean w
 
 ## S10. Magnesium after myocardial infarction
 
-The 20 trials other than ISIS-4 and MAGIC (8,213 participants) in a Cochrane review of intravenous magnesium [28], with 0.5 added to every cell, were analysed; no risk-of-bias ratings were available to UBCMA. ISIS-4 [29] and MAGIC [30] together gave a log odds ratio of 0.05 (standard error 0.029). AS-auto moved the REML estimate from -0.62 to -0.43, still far from the large trials. This is one example, not a test of accuracy.
+The 20 trials other than ISIS-4 and MAGIC (8,213 participants) in a Cochrane review of intravenous magnesium [30], with 0.5 added to every cell, were analysed; no risk-of-bias ratings were available to UBCMA. ISIS-4 [31] and MAGIC [32] together gave a log odds ratio of 0.05 (standard error 0.029). AS-auto moved the REML estimate from -0.62 to -0.43, still far from the large trials. This is one example, not a test of accuracy.
 
 **Table S10.** Estimates for the smaller magnesium trials.
 
@@ -180,7 +180,7 @@ Refitting every method on one repeat of each setting reproduced the saved estima
 
 SHA-256 of the design files:
 
-- DESIGN_AMENDMENT.md (held-out design, 9 December 2026): `b62cb288d6e39dd7d7018d62513af5cd384f4cb90cc42e9dfd68718c9b919fb2`
-- code/results/referee/RULES.txt (post-review yardsticks, 12 December 2026): `079dcc339f2526d03a35fd4fe6e0a1da55872a255df345c4721ef3ace1824f3d`
+- Held-out design (9 December 2026; file `DESIGN_AMENDMENT.md` in the code archive): `b62cb288d6e39dd7d7018d62513af5cd384f4cb90cc42e9dfd68718c9b919fb2`
+- Rules for the post-review yardsticks (12 December 2026; file `RULES.txt` in the code archive): `079dcc339f2526d03a35fd4fe6e0a1da55872a255df345c4721ef3ace1824f3d`
 
 These hashes identify the files; they do not prove when they were written.

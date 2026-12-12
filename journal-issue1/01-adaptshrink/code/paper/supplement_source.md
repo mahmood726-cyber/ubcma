@@ -82,7 +82,7 @@ Refitting every method on one repeat of each setting reproduced the saved estima
 
 SHA-256 of the design files:
 
-- DESIGN_AMENDMENT.md (held-out design, 9 December 2026): `{{SHA("DESIGN_AMENDMENT.md")}}`
-- code/results/referee/RULES.txt (post-review yardsticks, 12 December 2026): `{{SHA("code/results/referee/RULES.txt")}}`
+- Held-out design (9 December 2026; file `DESIGN_AMENDMENT.md` in the code archive): `{{SHA("DESIGN_AMENDMENT.md")}}`
+- Rules for the post-review yardsticks (12 December 2026; file `RULES.txt` in the code archive): `{{SHA("code/results/referee/RULES.txt")}}`
 
 These hashes identify the files; they do not prove when they were written.
