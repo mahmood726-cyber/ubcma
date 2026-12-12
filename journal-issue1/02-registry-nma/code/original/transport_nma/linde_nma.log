@@ -1,0 +1,53 @@
+==============================================================================
+(A) REAL depression NMA on dat.linde2015 (response log-OR) + registry lambda overlay
+==============================================================================
+  network: 9 treatments, 59 studies, 66 contrasts; tau=0.181, I2=0%
+  treatment      lnOR vs plac   seTE     OR  pscore     class lambda reg-adj OR
+  Hypericum            +0.661  0.108   1.94   0.876      None   1.00       1.94
+  Low-dose SARI        +0.584  0.202   1.79   0.737  atypical   0.38       1.50
+  SNRI                 +0.550  0.161   1.73   0.692      SNRI   0.43       1.48
+  TCA                  +0.543  0.096   1.72   0.685       TCA   0.29       1.42
+  SSRI                 +0.513  0.088   1.67   0.614      SSRI   0.32       1.40
+  NRI                  +0.344  0.263   1.41   0.440      None   1.00       1.41
+  NaSSa                +0.147  0.163   1.16   0.222  atypical   0.38       1.11
+  rMAO-A               +0.053  0.215   1.05   0.149      MAOI   0.29       1.03
+  (higher OR = more responders vs placebo; reg-adj shrinks low-lambda classes toward OR=1)
+
+==============================================================================
+(B) TRUTH-GATE on the linde2015 geometry (2nd real network; injected B*(1-lambda))
+==============================================================================
+  registry correction vs unadjusted NMA at matched coverage (MCIW0). Deployable magnitudes:
+  registry_extdiab0.158 = the DIABETES-frozen external kappa applied to a DEPRESSION network
+  (cross-domain transfer test); oracle=upper bound; fixed 0.5=naive.
+
+  B=0.00  (unadj MCIW0=0.6463, 3200 cells)
+  method                    MCIW0    dMCIW0                95% CI  verdict
+  unadjusted               0.6463   +0.0000     [+0.0000,+0.0000]        -
+  registry_oracle          0.6463   +0.0000     [+0.0000,+0.0000]      tie
+  registry_extdiab0.158    0.6044   -0.0418     [-0.0656,-0.0230]     WINS
+  registry_fix0.5          0.6218   -0.0245     [-0.0589,+0.0028]      tie
+  PET                      1.8705   +1.2242     [+1.0866,+1.3379]    HARMS
+  TF                       0.6903   +0.0440     [+0.0177,+0.0586]    HARMS
+  HC                       0.6463   +0.0000     [+0.0000,+0.0000]      tie
+
+  B=0.15  (unadj MCIW0=0.6677, 3200 cells)
+  method                    MCIW0    dMCIW0                95% CI  verdict
+  unadjusted               0.6677   +0.0000     [+0.0000,+0.0000]        -
+  registry_oracle          0.6060   -0.0617     [-0.0827,-0.0437]     WINS
+  registry_extdiab0.158    0.6025   -0.0652     [-0.0846,-0.0461]     WINS
+  registry_fix0.5          0.5796   -0.0880     [-0.1141,-0.0541]     WINS
+  PET                      1.8625   +1.1948     [+1.0760,+1.3130]    HARMS
+  TF                       0.6914   +0.0238     [+0.0131,+0.0458]    HARMS
+  HC                       0.6677   +0.0000     [+0.0000,+0.0000]      tie
+
+  B=0.30  (unadj MCIW0=0.6915, 3200 cells)
+  method                    MCIW0    dMCIW0                95% CI  verdict
+  unadjusted               0.6915   +0.0000     [+0.0000,+0.0000]        -
+  registry_oracle          0.5588   -0.1327     [-0.1644,-0.1103]     WINS
+  registry_extdiab0.158    0.6080   -0.0835     [-0.1103,-0.0667]     WINS
+  registry_fix0.5          0.5452   -0.1463     [-0.1842,-0.1151]     WINS
+  PET                      1.8651   +1.1736     [+1.0657,+1.3044]    HARMS
+  TF                       0.7377   +0.0462     [+0.0268,+0.0667]    HARMS
+  HC                       0.6915   +0.0000     [-0.0069,+0.0047]      tie
+
+wrote linde_nma_result.json

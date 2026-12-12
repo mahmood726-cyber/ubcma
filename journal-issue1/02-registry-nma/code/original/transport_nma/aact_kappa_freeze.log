@@ -1,0 +1,6 @@
+adequately-powered classes (min(n_pub,n_reg)>=8): ['metformin', 'SGLT2', 'DPP4', 'GLP1', 'TZD', 'insulin', 'AGI']
+  kappa_pooled  = 0.1576   (absolute effect-inflation scale)
+  kappa_slope   = 0.2631   (external B est: kappa_MD ~ B*(1-lambda))
+  corr(kappa_MD, 1-lambda) = +0.501   (does gap grow with selection-severity?)
+  per-class clamped m_c: {'metformin': 0.079, 'SGLT2': 0.289, 'DPP4': 0.21, 'GLP1': 0.0, 'SU': 0.0, 'TZD': 0.0, 'insulin': 0.0, 'AGI': 0.349}
+wrote aact_kappa_frozen.json

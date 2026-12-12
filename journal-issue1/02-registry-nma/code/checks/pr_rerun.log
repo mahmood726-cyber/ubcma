@@ -1,0 +1,4 @@
+per analysis rule >=8 7 truncated 0.158 signed 0.157
+per analysis rule >=8 plus SU 8 truncated 0.155 signed 0.144
+per trial rule >=8 5 truncated 0.045 signed 0.009
+per trial rule >=8 plus SU 6 truncated 0.043 signed -0.010

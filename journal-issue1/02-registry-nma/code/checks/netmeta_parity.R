@@ -1,0 +1,18 @@
+suppressMessages({library(netmeta); library(meta)})
+d <- read.csv("../data/dat.senn2013.csv")
+p <- pairwise(treat = treatment, n = ni, mean = mi, sd = sdi, studlab = study, data = d, sm = "MD")
+n <- netmeta(p, reference.group = "placebo", random = TRUE, common = TRUE)
+cat("senn k", n$k, "m", n$m, "n", n$n, "tau", n$tau, "I2", n$I2, "Q", n$Q, "df", n$df.Q, "\n")
+print(round(cbind(TE = n$TE.random[, "placebo"], se = n$seTE.random[, "placebo"]), 6))
+l <- read.csv("../data/dat.linde2015.csv", na.strings = c("", "NA"))
+p2 <- pairwise(treat = list(treatment1, treatment2, treatment3), event = list(resp1, resp2, resp3),
+               n = list(n1, n2, n3), studlab = id, data = l, sm = "OR")
+nc <- netconnection(p2); print(nc$n.subnets)
+n2 <- netmeta(p2, reference.group = "Placebo", random = TRUE)
+cat("linde k", n2$k, "m", n2$m, "n", n2$n, "tau", n2$tau, "I2", n2$I2, "Q", n2$Q, "df", n2$df.Q, "\n")
+print(round(cbind(TE = n2$TE.random[, "Placebo"], se = n2$seTE.random[, "Placebo"]), 6))
+cat("rows", nrow(l), "rows with any missing responder count among listed arms:",
+    sum(is.na(l$resp1) | is.na(l$resp2) | (!is.na(l$treatment3) & is.na(l$resp3))), "\n")
+d1 <- decomp.design(n); print(d1$Q.decomp)
+d2 <- decomp.design(n2); print(d2$Q.decomp)
+cat("netmeta", as.character(packageVersion("netmeta")), "meta", as.character(packageVersion("meta")), R.version.string, "\n")
