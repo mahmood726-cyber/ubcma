@@ -1,0 +1,4 @@
+set,data_sets,share_at_most_1_nonsignificant,share_at_most_1_significant,median_nonsignificant
+random sample,5000,0.128,0.1484,6.0
+p_uniform_star error over 1,592,0.6317567567567568,0.36655405405405406,0.0
+vevea_hedges error over 1,319,0.768025078369906,0.22884012539184953,0.0

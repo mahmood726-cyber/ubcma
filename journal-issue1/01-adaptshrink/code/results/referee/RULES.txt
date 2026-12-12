@@ -1,0 +1,21 @@
+Rules fixed before the referee checks were computed (12 December 2026).
+The referee's own numbers (2,400 data sets) had been read before these rules were written.
+
+Development data: code/results/orig_grids_corrected/{v1,c2,l2}.csv of paper 01 (144 scenarios),
+equal weight per scenario, data sets where both REML and AdaptShrink-auto are usable.
+No constant is estimated from the held-out data.
+
+Check 1 comparators (estimate):
+  A (primary)  c x REML, c = mean AS-auto estimate / mean REML estimate   (development)
+  B            c x REML, c minimising development RMSE
+  C            REML - d,  d = mean (REML - AS-auto)                        (development)
+  D            REML - d,  d = mean (REML - true effect)                    (development)
+Intervals for c x REML:
+  same half-width as REML; REML half-width x f, f = development mean AS-auto width / mean REML width;
+  AS-auto half-width of the same data set.
+Held-out: same scoring as the paper (RMSE = root of the equal-weight mean of per-scenario MSE),
+amended (all 96 scenarios) and original generator, all 1,000 replicates.
+
+Check 2: UBCMA refitted with the three quality indicators set to zero; data regenerated from the
+recorded seeds; other ensemble members taken from the saved rows; AS-auto rebuilt with derive().
+Replicates are processed in blocks of 10 across all 96 scenarios, so any stopping point is balanced.

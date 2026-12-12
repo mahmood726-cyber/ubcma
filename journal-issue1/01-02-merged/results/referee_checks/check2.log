@@ -1,0 +1,86 @@
+     gen          subset          estimator   rmse   bias  coverage  width  interval_score
+ amended             all         auto_given 0.1790 0.1002    0.8392 0.6039          1.2542
+ amended             all               reml 0.1931 0.1333    0.5963 0.3542          1.9330
+ amended             all        ubcma_given 0.2179 0.0981    0.7207 0.4583          1.8549
+ amended             all         auto_blind 0.1808 0.1053    0.7873 0.4960          1.3101
+ amended             all        ubcma_blind 0.2322 0.1322    0.6283 0.4191          2.3303
+ amended             all shrunk_dev_widened 0.1704 0.1098    0.8336 0.5347          1.0142
+ amended             all reml_matched_given 0.1931 0.1333    0.8439 0.6039          1.2539
+ amended             all reml_matched_blind 0.1931 0.1333    0.7819 0.4960          1.4030
+ amended quality present         auto_given 0.1950 0.1299    0.8016 0.6086          1.4309
+ amended quality present               reml 0.2141 0.1663    0.4869 0.3549          2.4569
+ amended quality present        ubcma_given 0.2197 0.1000    0.7228 0.4626          1.8496
+ amended quality present         auto_blind 0.1987 0.1381    0.7227 0.4943          1.5587
+ amended quality present        ubcma_blind 0.2310 0.1599    0.5344 0.4114          2.5592
+ amended quality present shrunk_dev_widened 0.1887 0.1403    0.7685 0.5356          1.2206
+ amended quality present reml_matched_given 0.2141 0.1663    0.7989 0.6086          1.4532
+ amended quality present reml_matched_blind 0.2141 0.1663    0.7124 0.4943          1.6960
+ amended  quality absent         auto_given 0.1614 0.0705    0.8769 0.5993          1.0775
+ amended  quality absent               reml 0.1695 0.1003    0.7057 0.3536          1.4091
+ amended  quality absent        ubcma_given 0.2160 0.0962    0.7185 0.4540          1.8602
+ amended  quality absent         auto_blind 0.1609 0.0725    0.8520 0.4977          1.0614
+ amended  quality absent        ubcma_blind 0.2334 0.1045    0.7222 0.4268          2.1014
+ amended  quality absent shrunk_dev_widened 0.1499 0.0793    0.8987 0.5337          0.8078
+ amended  quality absent reml_matched_given 0.1695 0.1003    0.8888 0.5993          1.0546
+ amended  quality absent reml_matched_blind 0.1695 0.1003    0.8515 0.4977          1.1100
+original             all         auto_given 0.1781 0.0912    0.8940 0.6745          1.0558
+original             all               reml 0.1892 0.1221    0.7022 0.4132          1.4012
+original             all        ubcma_given 0.2261 0.0902    0.7597 0.5124          1.8154
+original             all         auto_blind 0.1794 0.0961    0.8502 0.5590          1.0735
+original             all        ubcma_blind 0.2270 0.1239    0.6904 0.4606          2.0764
+original             all shrunk_dev_widened 0.1666 0.0994    0.9206 0.6237          0.8225
+original             all reml_matched_given 0.1892 0.1221    0.8991 0.6745          1.0702
+original             all reml_matched_blind 0.1892 0.1221    0.8485 0.5590          1.1334
+original quality present         auto_given 0.1931 0.1226    0.8633 0.6740          1.1749
+original quality present               reml 0.2092 0.1566    0.5888 0.4113          1.7980
+original quality present        ubcma_given 0.2290 0.0941    0.7585 0.5164          1.8318
+original quality present         auto_blind 0.1963 0.1306    0.7955 0.5547          1.2505
+original quality present        ubcma_blind 0.2314 0.1545    0.6028 0.4522          2.3040
+original quality present shrunk_dev_widened 0.1839 0.1313    0.8788 0.6208          0.9152
+original quality present reml_matched_given 0.2092 0.1566    0.8640 0.6740          1.2035
+original quality present reml_matched_blind 0.2092 0.1566    0.7907 0.5547          1.3330
+original  quality absent         auto_given 0.1618 0.0599    0.9247 0.6751          0.9367
+original  quality absent               reml 0.1667 0.0876    0.8155 0.4151          1.0044
+original  quality absent        ubcma_given 0.2231 0.0863    0.7610 0.5083          1.7990
+original  quality absent         auto_blind 0.1608 0.0617    0.9049 0.5632          0.8966
+original  quality absent        ubcma_blind 0.2225 0.0933    0.7780 0.4690          1.8488
+original  quality absent shrunk_dev_widened 0.1472 0.0676    0.9625 0.6265          0.7299
+original  quality absent reml_matched_given 0.1667 0.0876    0.9342 0.6751          0.9370
+original  quality absent reml_matched_blind 0.1667 0.0876    0.9064 0.5632          0.9338
+     gen          subset      first             second  d_rmse  d_rmse_mcse   d_cov  d_cov_mcse  d_score  d_score_mcse
+ amended             all auto_blind reml_matched_blind -0.0123       0.0002  0.0054      0.0010  -0.0930        0.0036
+ amended             all auto_given reml_matched_given -0.0141       0.0002 -0.0046      0.0009   0.0003        0.0038
+ amended             all auto_blind shrunk_dev_widened  0.0103       0.0002 -0.0463      0.0011   0.2959        0.0040
+ amended             all auto_given shrunk_dev_widened  0.0085       0.0002  0.0056      0.0011   0.2400        0.0041
+ amended             all auto_blind               reml -0.0123       0.0002  0.1911      0.0011  -0.6229        0.0044
+ amended             all auto_blind         auto_given  0.0018       0.0001 -0.0519      0.0008   0.0559        0.0024
+ amended quality present auto_blind reml_matched_blind -0.0154       0.0002  0.0103      0.0016  -0.1374        0.0058
+ amended quality present auto_given reml_matched_given -0.0191       0.0003  0.0026      0.0015  -0.0223        0.0061
+ amended quality present auto_blind shrunk_dev_widened  0.0099       0.0003 -0.0459      0.0017   0.3381        0.0063
+ amended quality present auto_given shrunk_dev_widened  0.0062       0.0003  0.0330      0.0017   0.2104        0.0065
+ amended quality present auto_blind               reml -0.0154       0.0002  0.2358      0.0018  -0.8982        0.0070
+ amended quality present auto_blind         auto_given  0.0037       0.0001 -0.0789      0.0013   0.1277        0.0039
+ amended  quality absent auto_blind reml_matched_blind -0.0085       0.0003  0.0005      0.0012  -0.0486        0.0043
+ amended  quality absent auto_given reml_matched_given -0.0080       0.0003 -0.0119      0.0012   0.0228        0.0046
+ amended  quality absent auto_blind shrunk_dev_widened  0.0110       0.0003 -0.0467      0.0014   0.2536        0.0049
+ amended  quality absent auto_given shrunk_dev_widened  0.0115       0.0003 -0.0218      0.0013   0.2696        0.0050
+ amended  quality absent auto_blind               reml -0.0085       0.0003  0.1463      0.0015  -0.3476        0.0054
+ amended  quality absent auto_blind         auto_given -0.0005       0.0001 -0.0249      0.0008  -0.0160        0.0029
+original             all auto_blind reml_matched_blind -0.0097       0.0002  0.0017      0.0009  -0.0598        0.0033
+original             all auto_given reml_matched_given -0.0111       0.0002 -0.0051      0.0009  -0.0145        0.0034
+original             all auto_blind shrunk_dev_widened  0.0129       0.0002 -0.0704      0.0010   0.2510        0.0038
+original             all auto_given shrunk_dev_widened  0.0115       0.0002 -0.0267      0.0010   0.2332        0.0036
+original             all auto_blind               reml -0.0097       0.0002  0.1481      0.0011  -0.3277        0.0042
+original             all auto_blind         auto_given  0.0013       0.0001 -0.0438      0.0007   0.0177        0.0023
+original quality present auto_blind reml_matched_blind -0.0129       0.0003  0.0048      0.0015  -0.0825        0.0053
+original quality present auto_given reml_matched_given -0.0161       0.0003 -0.0008      0.0014  -0.0286        0.0053
+original quality present auto_blind shrunk_dev_widened  0.0124       0.0003 -0.0833      0.0017   0.3353        0.0060
+original quality present auto_given shrunk_dev_widened  0.0092       0.0003 -0.0155      0.0016   0.2597        0.0057
+original quality present auto_blind               reml -0.0129       0.0003  0.2067      0.0017  -0.5475        0.0067
+original quality present auto_blind         auto_given  0.0032       0.0001 -0.0678      0.0012   0.0756        0.0037
+original  quality absent auto_blind reml_matched_blind -0.0059       0.0003 -0.0014      0.0011  -0.0372        0.0041
+original  quality absent auto_given reml_matched_given -0.0050       0.0003 -0.0095      0.0010  -0.0003        0.0043
+original  quality absent auto_blind shrunk_dev_widened  0.0136       0.0003 -0.0576      0.0012   0.1667        0.0046
+original  quality absent auto_given shrunk_dev_widened  0.0145       0.0004 -0.0378      0.0011   0.2068        0.0045
+original  quality absent auto_blind               reml -0.0059       0.0003  0.0894      0.0014  -0.1078        0.0051
+original  quality absent auto_blind         auto_given -0.0009       0.0001 -0.0198      0.0008  -0.0401        0.0027

@@ -5,9 +5,9 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 "[OWNER TO CONFIRM]" marks facts only the owner can supply. Cochrane study-level data are never included.
 
 ## 01-adaptshrink
-- **Status:** REVISED, not gate-passed
-- **Done:** Rewritten as a limited/negative simulation result; amended held-out simulation run.
-- **Open:** Independent person to re-run held-out scenarios; add RoBMA and Copas-Shi; owner facts. A correction to the published UBCMA article comes first. Planned merge with 02.
+- **Status:** REVISED 12 Dec after AI referee; negative result; not re-reviewed
+- **Done:** Rewritten as a standalone negative study: no overall advantage of AdaptShrink over shrinking and widening the usual random-effects result (shrunk RMSE 0.170 against 0.179). AdaptShrink had been given the true bias indicators; without them coverage falls to 78.7%. Do not claim an advantage from earlier drafts. Number check 335/335.
+- **Open:** Re-review; RoBMA not run; owner facts; public archive. A correction to the published UBCMA article comes first.
 
 ## 02-registry-nma
 - **Status:** REVISED, not gate-passed
@@ -15,7 +15,7 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 - **Open:** Planned merge with 01. Registry extraction not reproducible without the AACT snapshot.
 
 ## 01-02-merged
-- **Status:** DRAFT 12 Dec; AI referee: MAJOR REVISION; do not rely on the positive RMSE finding
-- **Done:** The referee reports, from 2,400 regenerated data sets and not yet confirmed on the full run: REML shrunk by one constant beats AdaptShrink on RMSE (0.159 v 0.180); UBCMA inside AdaptShrink was given the true bias indicators (coverage 84.7% falls to 79.0% without them); study 2 never lets selection depend on drug class; several comparators are numerically broken.
-- **Open:** Confirm on the full run; rewrite; likely drop study 2 and keep study 1 alone.
+- **Status:** SUPERSEDED by the standalone 01 rewrite
+- **Done:** An AI referee asked for major revision; the findings were confirmed on the full data and study 1 was rewritten on its own in 01-adaptshrink.
+- **Open:** Use 01-adaptshrink. Kept for the record.
 

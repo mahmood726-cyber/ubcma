@@ -1,0 +1,2 @@
+data sets regenerated: 2400
+max abs difference in REML estimate/limits vs saved: 2.22e-16

@@ -1,0 +1,859 @@
+[
+ {
+  "key": "dl",
+  "doi": "10.1016/0197-2456(86)90046-2",
+  "crossref_ok": true,
+  "title": "Meta-analysis in clinical trials",
+  "years": [
+   1986
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "7",
+  "page": "177-188",
+  "full_title": "Meta-analysis in clinical trials ",
+  "volume_match": true,
+  "pmid": "3802833",
+  "pubmed_title": "Meta-analysis in clinical trials.",
+  "pubmed_doi": "10.1016/0197-2456(86)90046-2",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "reml",
+  "doi": "10.3102/10769986030003261",
+  "crossref_ok": true,
+  "title": "Bias and Efficiency of Meta-Analytic Variance Estimators in the Random-Effects Model",
+  "years": [
+   2005
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "30",
+  "page": "261-293",
+  "full_title": "Bias and Efficiency of Meta-Analytic Variance Estimators in the Random-Effects Model ",
+  "volume_match": true,
+  "pubmed_ids_for_doi": []
+ },
+ {
+  "key": "hk",
+  "doi": "10.1002/sim.1009",
+  "crossref_ok": true,
+  "title": "A refined method for the meta‐analysis of controlled clinical trials with binary outcome",
+  "years": [
+   2001
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "20",
+  "page": "3875-3889",
+  "full_title": "A refined method for the meta‐analysis of controlled clinical trials with binary outcome ",
+  "volume_match": true,
+  "pmid": "11782040",
+  "pubmed_title": "A refined method for the meta-analysis of controlled clinical trials with binary outcome.",
+  "pubmed_doi": "10.1002/sim.1009",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "inthout",
+  "doi": "10.1186/1471-2288-14-25",
+  "crossref_ok": true,
+  "title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method",
+  "years": [
+   2014
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "14",
+  "page": null,
+  "full_title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method ",
+  "volume_match": true,
+  "pmid": "24548571",
+  "pubmed_title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method.",
+  "pubmed_doi": "10.1186/1471-2288-14-25",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "tfbio",
+  "doi": "10.1111/j.0006-341x.2000.00455.x",
+  "crossref_ok": true,
+  "title": "Trim and Fill: A Simple Funnel‐Plot–Based Method of Testing and Adjusting for Publication Bias in Meta‐Analysis",
+  "years": [
+   2000,
+   2004
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "56",
+  "page": "455-463",
+  "full_title": "Trim and Fill: A Simple Funnel‐Plot–Based Method of Testing and Adjusting for Publication Bias in Meta‐Analysis ",
+  "volume_match": true,
+  "pmid": "10877304",
+  "pubmed_title": "Trim and fill: A simple funnel-plot-based method of testing and adjusting for publication bias in meta-analysis.",
+  "pubmed_doi": "10.1111/j.0006-341x.2000.00455.x",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "tfjasa",
+  "doi": "10.1080/01621459.2000.10473905",
+  "crossref_ok": true,
+  "title": "A Nonparametric “Trim and Fill” Method of Accounting for Publication Bias in Meta-Analysis",
+  "years": [
+   2000
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "95",
+  "page": "89-98",
+  "full_title": "A Nonparametric “Trim and Fill” Method of Accounting for Publication Bias in Meta-Analysis ",
+  "volume_match": true,
+  "pubmed_ids_for_doi": []
+ },
+ {
+  "key": "stanley",
+  "doi": "10.1002/jrsm.1095",
+  "crossref_ok": true,
+  "title": "Meta-regression approximations to reduce publication selection bias",
+  "years": [
+   2013,
+   2014
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "5",
+  "page": "60-78",
+  "full_title": "Meta-regression approximations to reduce publication selection bias T. D. STANLEY AND H. DOUCOULIAGOS",
+  "volume_match": true,
+  "pmid": "26054026",
+  "pubmed_title": "Meta-regression approximations to reduce publication selection bias.",
+  "pubmed_doi": "10.1002/jrsm.1095",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "egger",
+  "doi": "10.1136/bmj.315.7109.629",
+  "crossref_ok": true,
+  "title": "Bias in meta-analysis detected by a simple, graphical test",
+  "years": [
+   1997
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "315",
+  "page": "629-634",
+  "full_title": "Bias in meta-analysis detected by a simple, graphical test ",
+  "volume_match": true,
+  "pmid": "9310563",
+  "pubmed_title": "Bias in meta-analysis detected by a simple, graphical test.",
+  "pubmed_doi": "10.1136/bmj.315.7109.629",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "copas",
+  "doi": "10.1093/biostatistics/1.3.247",
+  "crossref_ok": true,
+  "title": "Meta-analysis, funnel plots and sensitivity analysis",
+  "years": [
+   2000
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "1",
+  "page": "247-262",
+  "full_title": "Meta-analysis, funnel plots and sensitivity analysis ",
+  "volume_match": true,
+  "pmid": "12933507",
+  "pubmed_title": "Meta-analysis, funnel plots and sensitivity analysis.",
+  "pubmed_doi": "10.1093/biostatistics/1.3.247",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "schwarzer",
+  "doi": "10.1016/j.jclinepi.2009.05.008",
+  "crossref_ok": true,
+  "title": "Empirical evaluation suggests Copas selection model preferable to trim-and-fill method for selection bias in meta-analysis",
+  "years": [
+   2010
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "63",
+  "page": "282-288",
+  "full_title": "Empirical evaluation suggests Copas selection model preferable to trim-and-fill method for selection bias in meta-analysis ",
+  "volume_match": true,
+  "pmid": "19836925",
+  "pubmed_title": "Empirical evaluation suggests Copas selection model preferable to trim-and-fill method for selection bias in meta-analysis.",
+  "pubmed_doi": "10.1016/j.jclinepi.2009.05.008",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "vevea",
+  "doi": "10.1007/bf02294384",
+  "crossref_ok": true,
+  "title": "A General Linear Model for Estimating Effect Size in the Presence of Publication Bias",
+  "years": [
+   1995,
+   2025
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "60",
+  "page": "419-435",
+  "full_title": "A General Linear Model for Estimating Effect Size in the Presence of Publication Bias ",
+  "volume_match": true,
+  "pubmed_ids_for_doi": []
+ },
+ {
+  "key": "henmi",
+  "doi": "10.1002/sim.4029",
+  "crossref_ok": true,
+  "title": "Confidence intervals for random effects meta-analysis and robustness to publication bias",
+  "years": [
+   2010
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "29",
+  "page": "2969-2983",
+  "full_title": "Confidence intervals for random effects meta-analysis and robustness to publication bias ",
+  "volume_match": true,
+  "pmid": "20963748",
+  "pubmed_title": "Confidence intervals for random effects meta-analysis and robustness to publication bias.",
+  "pubmed_doi": "10.1002/sim.4029",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "puni",
+  "doi": "10.1037/met0000025",
+  "crossref_ok": true,
+  "title": "Meta-analysis using effect size distributions of only statistically significant studies.",
+  "years": [
+   2015
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "20",
+  "page": "293-309",
+  "full_title": "Meta-analysis using effect size distributions of only statistically significant studies. ",
+  "volume_match": true,
+  "pmid": "25401773",
+  "pubmed_title": "Meta-analysis using effect size distributions of only statistically significant studies.",
+  "pubmed_doi": "10.1037/met0000025",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "punistar",
+  "doi": "10.3758/s13423-025-02812-4",
+  "crossref_ok": true,
+  "title": "Correcting for publication bias in a meta-analysis with the p-uniform* method",
+  "years": [
+   2026
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "33",
+  "page": null,
+  "full_title": "Correcting for publication bias in a meta-analysis with the p-uniform* method ",
+  "volume_match": true,
+  "pmid": "41760983",
+  "pubmed_title": "Correcting for publication bias in a meta-analysis with the p-uniform* method.",
+  "pubmed_doi": "10.3758/s13423-025-02812-4",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "pcurve",
+  "doi": "10.1177/1745691614553988",
+  "crossref_ok": true,
+  "title": "<i>p</i>\n                    -Curve and Effect Size",
+  "years": [
+   2014
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "9",
+  "page": "666-681",
+  "full_title": "<i>p</i>\n                    -Curve and Effect Size Correcting for Publication Bias Using Only Significant Results",
+  "volume_match": true,
+  "pmid": "26186117",
+  "pubmed_title": "p-Curve and Effect Size: Correcting for Publication Bias Using Only Significant Results.",
+  "pubmed_doi": "10.1177/1745691614553988",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "mcshane",
+  "doi": "10.1177/1745691616662243",
+  "crossref_ok": true,
+  "title": "Adjusting for Publication Bias in Meta-Analysis",
+  "years": [
+   2016
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "11",
+  "page": "730-749",
+  "full_title": "Adjusting for Publication Bias in Meta-Analysis An Evaluation of Selection Methods and Some Cautionary Notes",
+  "volume_match": true,
+  "pmid": "27694467",
+  "pubmed_title": "Adjusting for Publication Bias in Meta-Analysis: An Evaluation of Selection Methods and Some Cautionary Notes.",
+  "pubmed_doi": "10.1177/1745691616662243",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "carter",
+  "doi": "10.1177/2515245919847196",
+  "crossref_ok": true,
+  "title": "Correcting for Bias in Psychology: A Comparison of Meta-Analytic Methods",
+  "years": [
+   2019
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "2",
+  "page": "115-144",
+  "full_title": "Correcting for Bias in Psychology: A Comparison of Meta-Analytic Methods ",
+  "volume_match": true,
+  "pubmed_ids_for_doi": []
+ },
+ {
+  "key": "hong",
+  "doi": "10.1002/jrsm.1467",
+  "crossref_ok": true,
+  "title": "Using Monte Carlo experiments to select meta‐analytic estimators",
+  "years": [
+   2020,
+   2021
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "12",
+  "page": "192-215",
+  "full_title": "Using Monte Carlo experiments to select meta‐analytic estimators ",
+  "volume_match": true,
+  "pmid": "33150663",
+  "pubmed_title": "Using Monte Carlo experiments to select meta-analytic estimators.",
+  "pubmed_doi": "10.1002/jrsm.1467",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "robma",
+  "doi": "10.1002/jrsm.1594",
+  "crossref_ok": true,
+  "title": "Robust Bayesian meta‐analysis: Model‐averaging across complementary publication bias adjustment methods",
+  "years": [
+   2022,
+   2023
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "14",
+  "page": "99-116",
+  "full_title": "Robust Bayesian meta‐analysis: Model‐averaging across complementary publication bias adjustment methods ",
+  "volume_match": true,
+  "pmid": "35869696",
+  "pubmed_title": "Robust Bayesian meta-analysis: Model-averaging across complementary publication bias adjustment methods.",
+  "pubmed_doi": "10.1002/jrsm.1594",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "buckland",
+  "doi": "10.2307/2533961",
+  "crossref_ok": true,
+  "title": "Model Selection: An Integral Part of Inference",
+  "years": [
+   1997
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "53",
+  "page": "603",
+  "full_title": "Model Selection: An Integral Part of Inference ",
+  "volume_match": true,
+  "pubmed_ids_for_doi": []
+ },
+ {
+  "key": "morris",
+  "doi": "10.1002/sim.8086",
+  "crossref_ok": true,
+  "title": "Using simulation studies to evaluate statistical methods",
+  "years": [
+   2019
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "38",
+  "page": "2074-2102",
+  "full_title": "Using simulation studies to evaluate statistical methods ",
+  "volume_match": true,
+  "pmid": "30652356",
+  "pubmed_title": "Using simulation studies to evaluate statistical methods.",
+  "pubmed_doi": "10.1002/sim.8086",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "metafor",
+  "doi": "10.18637/jss.v036.i03",
+  "crossref_ok": true,
+  "title": "Conducting Meta-Analyses in\n                    <i>R</i>\n                    with the\n                    <b>metafor</b>\n                    Package",
+  "years": [
+   2010
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "36",
+  "page": null,
+  "full_title": "Conducting Meta-Analyses in\n                    <i>R</i>\n                    with the\n                    <b>metafor</b>\n                    Package ",
+  "volume_match": true,
+  "pubmed_ids_for_doi": []
+ },
+ {
+  "key": "gneiting",
+  "doi": "10.1198/016214506000001437",
+  "crossref_ok": true,
+  "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+  "years": [
+   2007
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "102",
+  "page": "359-378",
+  "full_title": "Strictly Proper Scoring Rules, Prediction, and Estimation ",
+  "volume_match": true,
+  "pubmed_ids_for_doi": []
+ },
+ {
+  "key": "li",
+  "doi": "10.1002/14651858.cd002755.pub2",
+  "crossref_ok": true,
+  "title": "Intravenous magnesium for acute myocardial infarction",
+  "years": [
+   2007
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "2009",
+  "page": null,
+  "full_title": "Intravenous magnesium for acute myocardial infarction ",
+  "volume_match": false,
+  "pmid": "17443517",
+  "pubmed_title": "Intravenous magnesium for acute myocardial infarction.",
+  "pubmed_doi": "10.1002/14651858.CD002755.pub2",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "isis4",
+  "doi": "10.1016/s0140-6736(95)90865-x",
+  "crossref_ok": true,
+  "title": "ISIS-4: A randomised factorial trial assessing early oral captopril, oral mononitrate, and intravenous magnesium sulphate in 58 050 patients with suspected acute myocardial infarction",
+  "years": [
+   1995
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "345",
+  "page": "669-685",
+  "full_title": "ISIS-4: A randomised factorial trial assessing early oral captopril, oral mononitrate, and intravenous magnesium sulphate in 58 050 patients with suspected acute myocardial infarction ",
+  "volume_match": true,
+  "pmid": "7661937",
+  "pubmed_title": "ISIS-4: a randomised factorial trial assessing early oral captopril, oral mononitrate, and intravenous magnesium sulphate in 58,050 patients with suspected acute myocardial infarction. ISIS-4 (Fourth International Study of Infarct Survival) Collaborative Group.",
+  "pubmed_doi": "",
+  "pmid_doi_agree": false,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "magic",
+  "doi": "10.1016/s0140-6736(02)11278-5",
+  "crossref_ok": true,
+  "title": "Early administration of intravenous magnesium to high-risk patients with acute myocardial infarction in the Magnesium in Coronaries (MAGIC) Trial: a randomised controlled trial",
+  "years": [
+   2002
+  ],
+  "title_match": true,
+  "first_author_match": false,
+  "year_match": true,
+  "volume": "360",
+  "page": "1189-1196",
+  "full_title": "Early administration of intravenous magnesium to high-risk patients with acute myocardial infarction in the Magnesium in Coronaries (MAGIC) Trial: a randomised controlled trial ",
+  "volume_match": true,
+  "pmid": "12401244",
+  "pubmed_title": "Early administration of intravenous magnesium to high-risk patients with acute myocardial infarction in the Magnesium in Coronaries (MAGIC) Trial: a randomised controlled trial.",
+  "pubmed_doi": "10.1016/s0140-6736(02)11278-5",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "senn",
+  "doi": "10.1177/0962280211432220",
+  "crossref_ok": true,
+  "title": "Issues in performing a network meta-analysis",
+  "years": [
+   2012,
+   2013
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "22",
+  "page": "169-189",
+  "full_title": "Issues in performing a network meta-analysis ",
+  "volume_match": true,
+  "pmid": "22218368",
+  "pubmed_title": "Issues in performing a network meta-analysis.",
+  "pubmed_doi": "10.1177/0962280211432220",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "rucker",
+  "doi": "10.1002/jrsm.1058",
+  "crossref_ok": true,
+  "title": "Network meta‐analysis, electrical networks and graph theory",
+  "years": [
+   2012
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "3",
+  "page": "312-324",
+  "full_title": "Network meta‐analysis, electrical networks and graph theory ",
+  "volume_match": true,
+  "pmid": "26053424",
+  "pubmed_title": "Network meta-analysis, electrical networks and graph theory.",
+  "pubmed_doi": "10.1002/jrsm.1058",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "netmeta",
+  "doi": "10.18637/jss.v106.i02",
+  "crossref_ok": true,
+  "title": "<b>netmeta</b>\n                    : An\n                    <i>R</i>\n                    Package for Network Meta-Analysis Using Frequentist Methods",
+  "years": [
+   2023
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "106",
+  "page": null,
+  "full_title": "<b>netmeta</b>\n                    : An\n                    <i>R</i>\n                    Package for Network Meta-Analysis Using Frequentist Methods ",
+  "volume_match": true,
+  "pubmed_ids_for_doi": []
+ },
+ {
+  "key": "chaimani",
+  "doi": "10.1002/jrsm.57",
+  "crossref_ok": true,
+  "title": "Using network meta‐analysis to evaluate the existence of small‐study effects in a network of interventions",
+  "years": [
+   2012
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "3",
+  "page": "161-176",
+  "full_title": "Using network meta‐analysis to evaluate the existence of small‐study effects in a network of interventions ",
+  "volume_match": true,
+  "pmid": "26062088",
+  "pubmed_title": "Using network meta-analysis to evaluate the existence of small-study effects in a network of interventions.",
+  "pubmed_doi": "10.1002/jrsm.57",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "mav13",
+  "doi": "10.1002/sim.5494",
+  "crossref_ok": true,
+  "title": "A fully Bayesian application of the Copas selection model for publication bias extended to network meta‐analysis",
+  "years": [
+   2012,
+   2013
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "32",
+  "page": "51-66",
+  "full_title": "A fully Bayesian application of the Copas selection model for publication bias extended to network meta‐analysis ",
+  "volume_match": true,
+  "pmid": "22806991",
+  "pubmed_title": "A fully Bayesian application of the Copas selection model for publication bias extended to network meta-analysis.",
+  "pubmed_doi": "10.1002/sim.5494",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "mav14",
+  "doi": "10.1002/sim.6321",
+  "crossref_ok": true,
+  "title": "A selection model for accounting for publication bias in a full network meta‐analysis",
+  "years": [
+   2014
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "33",
+  "page": "5399-5412",
+  "full_title": "A selection model for accounting for publication bias in a full network meta‐analysis ",
+  "volume_match": true,
+  "pmid": "25316006",
+  "pubmed_title": "A selection model for accounting for publication bias in a full network meta-analysis.",
+  "pubmed_doi": "10.1002/sim.6321",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "trinquart",
+  "doi": "10.1186/1471-2288-12-150",
+  "crossref_ok": true,
+  "title": "Adjustment for reporting bias in network meta-analysis of antidepressant trials",
+  "years": [
+   2012
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "12",
+  "page": null,
+  "full_title": "Adjustment for reporting bias in network meta-analysis of antidepressant trials ",
+  "volume_match": true,
+  "pmid": "23016799",
+  "pubmed_title": "Adjustment for reporting bias in network meta-analysis of antidepressant trials.",
+  "pubmed_doi": "10.1186/1471-2288-12-150",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "robmen",
+  "doi": "10.1186/s12916-021-02166-3",
+  "crossref_ok": true,
+  "title": "ROB-MEN: a tool to assess risk of bias due to missing evidence in network meta-analysis",
+  "years": [
+   2021
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "19",
+  "page": null,
+  "full_title": "ROB-MEN: a tool to assess risk of bias due to missing evidence in network meta-analysis ",
+  "volume_match": true,
+  "pmid": "34809639",
+  "pubmed_title": "ROB-MEN: a tool to assess risk of bias due to missing evidence in network meta-analysis.",
+  "pubmed_doi": "10.1186/s12916-021-02166-3",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "huang21",
+  "doi": "10.1002/jrsm.1506",
+  "crossref_ok": true,
+  "title": "Using clinical trial registries to inform Copas selection model for publication bias in meta‐analysis",
+  "years": [
+   2021
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "12",
+  "page": "658-673",
+  "full_title": "Using clinical trial registries to inform Copas selection model for publication bias in meta‐analysis ",
+  "volume_match": true,
+  "pmid": "34169657",
+  "pubmed_title": "Using clinical trial registries to inform Copas selection model for publication bias in meta-analysis.",
+  "pubmed_doi": "10.1002/jrsm.1506",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "huang23",
+  "doi": "10.1111/biom.13822",
+  "crossref_ok": true,
+  "title": "Adjusting for Publication Bias in Meta-Analysis via Inverse Probability Weighting Using Clinical Trial Registries",
+  "years": [
+   2023
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "79",
+  "page": "2089-2102",
+  "full_title": "Adjusting for Publication Bias in Meta-Analysis via Inverse Probability Weighting Using Clinical Trial Registries ",
+  "volume_match": true,
+  "pmid": "36602873",
+  "pubmed_title": "Adjusting for publication bias in meta-analysis via inverse probability weighting using clinical trial registries.",
+  "pubmed_doi": "10.1111/biom.13822",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "turner",
+  "doi": "10.1056/nejmsa065779",
+  "crossref_ok": true,
+  "title": "Selective Publication of Antidepressant Trials and Its Influence on Apparent Efficacy",
+  "years": [
+   2008
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "358",
+  "page": "252-260",
+  "full_title": "Selective Publication of Antidepressant Trials and Its Influence on Apparent Efficacy ",
+  "volume_match": true,
+  "pmid": "18199864",
+  "pubmed_title": "Selective publication of antidepressant trials and its influence on apparent efficacy.",
+  "pubmed_doi": "10.1056/NEJMsa065779",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "rising",
+  "doi": "10.1371/journal.pmed.0050217",
+  "crossref_ok": true,
+  "title": "Reporting Bias in Drug Trials Submitted to the Food and Drug Administration: Review of Publication and Presentation",
+  "years": [
+   2008
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "5",
+  "page": "e217",
+  "full_title": "Reporting Bias in Drug Trials Submitted to the Food and Drug Administration: Review of Publication and Presentation ",
+  "volume_match": true,
+  "pmid": "19067477",
+  "pubmed_title": "Reporting bias in drug trials submitted to the Food and Drug Administration: review of publication and presentation.",
+  "pubmed_doi": "10.1371/journal.pmed.0050217",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "aact",
+  "doi": "10.1371/journal.pone.0033677",
+  "crossref_ok": true,
+  "title": "The Database for Aggregate Analysis of ClinicalTrials.gov (AACT) and Subsequent Regrouping by Clinical Specialty",
+  "years": [
+   2012
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "7",
+  "page": "e33677",
+  "full_title": "The Database for Aggregate Analysis of ClinicalTrials.gov (AACT) and Subsequent Regrouping by Clinical Specialty ",
+  "volume_match": true,
+  "pmid": "22438982",
+  "pubmed_title": "The database for aggregate analysis of ClinicalTrials.gov (AACT) and subsequent regrouping by clinical specialty.",
+  "pubmed_doi": "10.1371/journal.pone.0033677",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "zarin",
+  "doi": "10.1056/nejmsr1611785",
+  "crossref_ok": true,
+  "title": "Trial Reporting in ClinicalTrials.gov — The Final Rule",
+  "years": [
+   2016
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "375",
+  "page": "1998-2004",
+  "full_title": "Trial Reporting in ClinicalTrials.gov — The Final Rule ",
+  "volume_match": true,
+  "pmid": "27635471",
+  "pubmed_title": "Trial Reporting in ClinicalTrials.gov - The Final Rule.",
+  "pubmed_doi": "10.1056/NEJMsr1611785",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "anderson",
+  "doi": "10.1056/nejmsa1409364",
+  "crossref_ok": true,
+  "title": "Compliance with Results Reporting at ClinicalTrials.gov",
+  "years": [
+   2015
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "372",
+  "page": "1031-1039",
+  "full_title": "Compliance with Results Reporting at ClinicalTrials.gov ",
+  "volume_match": true,
+  "pmid": "25760355",
+  "pubmed_title": "Compliance with results reporting at ClinicalTrials.gov.",
+  "pubmed_doi": "10.1056/NEJMsa1409364",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ },
+ {
+  "key": "strobe",
+  "doi": "10.1371/journal.pmed.0040296",
+  "crossref_ok": true,
+  "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies",
+  "years": [
+   2007
+  ],
+  "title_match": true,
+  "first_author_match": true,
+  "year_match": true,
+  "volume": "4",
+  "page": "e296",
+  "full_title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies ",
+  "volume_match": true,
+  "pmid": "17941714",
+  "pubmed_title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies.",
+  "pubmed_doi": "10.1371/journal.pmed.0040296",
+  "pmid_doi_agree": true,
+  "pubmed_title_match": true
+ }
+]
