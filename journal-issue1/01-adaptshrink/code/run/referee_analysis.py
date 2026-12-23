@@ -68,10 +68,23 @@ def load(gen):
         r = pd.concat([pd.read_csv(p) for p in sorted((REF / "r_comparators").glob("r_*.csv"))])
         assert not r.duplicated(["cell", "rep", "method"]).any()
         cop = pd.read_csv(REF / "copas_reps.csv").assign(method="copas_shi")
-        for m, g in pd.concat([r, cop]).groupby("method"):
+        lim = pd.read_csv(REF / "limit_reps.csv").assign(method="limitmeta")   # added 17 December 2026
+        for m, g in pd.concat([r, cop, lim]).groupby("method"):
             g = g.set_index(["cell", "rep"]).sort_index()[COLS[1:]].copy()
             g.insert(0, "true_mu", truth.reindex(g.index))
             M[m] = g
+        rob = sorted((REF / "robma").glob("robma_*.csv"))                        # added 17 December 2026
+        if rob:
+            g = pd.concat([pd.read_csv(p) for p in rob])
+            assert not g.duplicated(["cell", "rep"]).any()
+            count = g.groupby("rep").cell.size()                                  # only complete repeats are used
+            n = 0
+            while count.get(n, 0) == 96:
+                n += 1
+            if n:
+                g = g[g.rep < n].set_index(["cell", "rep"]).sort_index()[COLS[1:]].copy()
+                g.insert(0, "true_mu", truth.reindex(g.index))
+                M["robma"] = g
     return M
 
 
@@ -182,7 +195,7 @@ if __name__ == "__main__":
         ms = {n: measures(f) for n, f in M.items()}
         has_noisy = "auto_noisy" in ms
 
-        subset_only = {"selmodel", "puni_star", "trimfill_re", "copas_shi", "auto_noisy", "ubcma_noisy"}
+        subset_only = {"selmodel", "puni_star", "trimfill_re", "copas_shi", "limitmeta", "robma", "auto_noisy", "ubcma_noisy"}
         for n, m in ms.items():
             total = len(M[n])
             perf.append(dict(gen=gen, set="all", estimator=n, usable=len(m) / total, **summary(m)))
@@ -190,7 +203,7 @@ if __name__ == "__main__":
         if gen == "amended":
             for label, reps, names in (
                     ("first100", 100, [RE, AS, "auto_blind", "auto_noisy", "shrunk_reml_dev", "trim_and_fill",
-                                       "trimfill_re", "vevea_hedges", "selmodel", "p_uniform_star", "puni_star",
+                                       "trimfill_re", "vevea_hedges", "selmodel", "p_uniform_star", "puni_star", "limitmeta", "robma",
                                        "henmi_copas", "pet_peese", "ubcma", "ubcma_blind", "ubcma_noisy"]),
                     ("first25", 25, [RE, AS, "auto_blind", "shrunk_reml_dev", "copas_shi"])):
                 for n in [x for x in names if x in ms]:
@@ -217,7 +230,8 @@ if __name__ == "__main__":
         methods = [AS, "auto_blind", "adaptshrink_ens", "adaptshrink_ens_calib", "ubcma", "ubcma_blind",
                    "trim_and_fill", "pet_peese", "henmi_copas"]
         if gen == "amended":
-            methods += ["selmodel", "puni_star", "trimfill_re", "copas_shi"] + (["auto_noisy"] if has_noisy else [])
+            methods += ["selmodel", "puni_star", "trimfill_re", "copas_shi", "limitmeta"] + (["robma"] if "robma" in ms else []) \
+                       + (["auto_noisy"] if has_noisy else [])
         for n in methods:
             c, shr, wid = test_matched(r, M[n])
             for kind, t, cval, ff in (("test_matched", shr, c, np.nan),):
@@ -225,8 +239,13 @@ if __name__ == "__main__":
                 bench.append(dict(gen=gen, method=n, benchmark=kind, c=cval, f=ff,
                                   **{f"method_{a}": b for a, b in summary(ms[n][ms[n].index.isin(t.index)]).items()},
                                   **{f"bench_{a}": b for a, b in summary(measures(t)).items()}, **p))
+            # widening alone: REML kept, widened in each setting to the method's mean width (added 17 December 2026)
+            p = paired(ms[n], measures(wid))
+            bench.append(dict(gen=gen, method=n, benchmark="widen_only", c=1.0, f=np.nan,
+                              **{f"method_{a}": b for a, b in summary(ms[n][ms[n].index.isin(wid.index)]).items()},
+                              **{f"bench_{a}": b for a, b in summary(measures(wid)).items()}, **p))
             if n in K:
-                t = twin(r, K[n]["c"], K[n]["f"]).loc[lambda x: x.index.isin(M[n].index)]
+                t = twin(r, K[n]["c"], K[n]["f"]).loc[lambda x: x.index.isin(M[n][usable(M[n])].index)]
                 p = paired(ms[n], measures(t))
                 bench.append(dict(gen=gen, method=n, benchmark="dev_fixed", c=K[n]["c"], f=K[n]["f"],
                                   **{f"method_{a}": b for a, b in summary(ms[n]).items()},
@@ -266,11 +285,11 @@ if __name__ == "__main__":
     M = load("amended")
     rows, extreme = [], {}
     for n in ("p_uniform_star", "vevea_hedges", "adaptshrink_fast", "p_curve", "puni_star", "selmodel",
-              "trimfill_re", RE, AS):
+              "trimfill_re", "limitmeta", RE, AS):
         for label, reps in (("all", 1000), ("first100", 100)):
             f = M[n][M[n].index.get_level_values("rep") < reps]
             u = f[usable(f)]
-            if label == "all" and n in ("puni_star", "selmodel", "trimfill_re"):
+            if label == "all" and n == "limitmeta" and len(M[n]) < 96000:
                 continue
             err = (u.mu_hat - u.true_mu).abs()
             sq = err ** 2

@@ -1,17 +1,19 @@
 # Reporting checklists: paper 02
 
+Note on fit: STROBE was written for observational studies of participants. A cross-sectional analysis of registry records fits only some items (no participants, recruitment or follow-up); items that do not apply are omitted from the table below, and the one applicable item that is not met (13, flow of records) is marked NOT MET. ADEMP fits the simulation part well. Revised 22 December 2026 after section renumbering and relabelling of experiment groups.
+
 ## ADEMP (Morris, White, Crowther 2019) - simulation experiments
 
 | Item | Reported where | Status |
 |---|---|---|
 | Aims | 2.4 Aims | Reported |
 | Data-generating mechanisms (factors, levels, how varied) | 2.4, items 1-3 | Reported |
-| Whether the design was fixed in advance | 2.2, 2.4 | Original experiments: no protocol. Added experiments written after the original results were known (stated) |
+| Whether the design was fixed in advance | 2.2, 2.4 | Fixed-size and scrambled-weight experiments (groups 1-2): no protocol. Misspecification and estimated-size experiments (groups 3-4) designed after groups 1-2 results were known (stated, 2.4) |
 | Estimand | 2.4 Estimand | Reported |
 | Methods compared, with implementation | 2.4 Methods | Reported |
 | Performance measures and definitions | 2.4 Performance measures | Reported |
-| Number of replicates and justification | 2.4 | Counts reported; justification by Monte Carlo standard error only for added experiments (Table 4) |
-| Monte Carlo uncertainty | Table 4 | Added experiments only. Original experiments: bootstrap intervals in result JSON, with the stated caveat |
+| Number of replicates and justification | 2.4 | Counts reported; justification by Monte Carlo standard error only for misspecification and estimated-size experiments (Table 4, 5) |
+| Monte Carlo uncertainty | Table 4 | Misspecification and estimated-size experiments only. Fixed-size experiments: no interval is given (too narrow; stated in 2.4 and Table 3) |
 | Software, versions, seeds | 2.4, 2.5 | Reported; DuckDB version not recorded |
 | Convergence / failures | Not applicable | Closed-form estimators; no failures |
 | Code available | Statements | Supplied; no public deposit yet |

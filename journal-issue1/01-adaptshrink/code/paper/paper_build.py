@@ -150,6 +150,7 @@ NAMES = {
     "ubcma_blind": "UBCMA, no ratings", "ubcma_noisy": "UBCMA, ratings 20% wrong", "trim_and_fill": "Trim and fill (fixed effect)",
     "trimfill_re": "Trim and fill (REML, metafor)", "pet_peese": "PET-PEESE", "henmi_copas": "Henmi-Copas",
     "selmodel": "Step selection model (metafor)", "puni_star": "p-uniform* (puniform)", "copas_shi": "Copas-Shi (metasens)",
+    "limitmeta": "Limit meta-analysis (metasens)", "robma": "RoBMA (default settings)",
     "vevea_hedges": "Step selection model (own code)", "p_uniform_star": "p-uniform*-type (own code)", "p_curve": "p-curve",
 }
 
@@ -213,6 +214,104 @@ def T_bench(bench="test_matched", gen="amended"):
                "Coverage %, M", "Coverage %, shrunk REML", "Interval score, M", "Interval score, shrunk REML"], rows)
 
 
+ESTABLISHED = ["trim_and_fill", "trimfill_re", "pet_peese", "henmi_copas", "selmodel", "puni_star", "limitmeta",
+               "copas_shi", "robma"]
+OWN = ["adaptshrink_auto", "auto_blind", "adaptshrink_ens", "adaptshrink_ens_calib", "ubcma", "ubcma_blind"]
+
+
+def established(gen="amended"):
+    have = set(csv(REF / "benchmarks.csv").method)
+    return [m for m in ESTABLISHED if m in have]
+
+
+def T_checks(which="established", gen="amended"):
+    rows = []
+    for m in (established(gen) if which == "established" else OWN):
+        w = lambda c: B(m, c, "widen_only", gen)
+        t = lambda c: B(m, c, "test_matched", gen)
+        rows.append([NAMES[m], n(t("method_data_sets")), pc(t("method_coverage")), pc(w("bench_coverage")),
+                     pc(t("bench_coverage")), f3(t("method_rmse")), f3(w("bench_rmse")), f3(t("bench_rmse")),
+                     f"{sg3(t('d_rmse'))} ({f4(t('d_rmse_mcse'))})", f2(t("method_score")), f2(w("bench_score")),
+                     f2(t("bench_score")), f2(t("c"))])
+    return md(["Method (M)", "Data sets", "Coverage %: M", "Coverage %: REML widened", "Coverage %: REML shrunk and widened",
+               "RMSE: M", "RMSE: REML", "RMSE: shrunk REML", "RMSE, M minus shrunk (MCSE)", "Interval score: M",
+               "Interval score: REML widened", "Interval score: REML shrunk and widened", "Shrinkage factor"], rows)
+
+
+def NM(cond, which="established"):
+    """Names of the methods meeting a condition on the two checks, joined for running text."""
+    names = []
+    for m in (established() if which == "established" else OWN):
+        if cond(lambda c, b="test_matched": B(m, c, b)):
+            names.append(NAMES[m].replace(" (default settings)", ""))
+    return names
+
+
+def JOIN(names):
+    return "none" if not names else names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+def RV(level, est, col):
+    d = csv(REF / "reverse.csv")
+    return one(d.assign(level=d.level.astype(str)), level=level, estimator=est)[col]
+
+
+def RP(level, method, col, bench="dev_fixed"):
+    d = csv(REF / "reverse_paired.csv")
+    return one(d.assign(level=d.level.astype(str)), level=level, method=method, benchmark=bench)[col]
+
+
+def _reverse(ests):
+    rows = []
+    for e in ests:
+        rows.append([NAMES[e]] + [f3(RV(lv, e, "rmse")) for lv in ("-0.5", "-0.3", "0.8")]
+                    + [f3(RV(lv, e, "bias")) for lv in ("-0.5", "-0.3", "0.8")]
+                    + [pc(RV(lv, e, "coverage")) for lv in ("-0.5", "-0.3", "0.8")])
+    return md(["Estimator"] + [f"{a}, effect {b}" for a in ("RMSE", "Bias", "Coverage %") for b in ("-0.5", "-0.3", "0.8")], rows)
+
+
+def T_reverse():
+    return _reverse(["reml_hksj", "reml_matched", "shrunk_reml_dev", "adaptshrink_auto", "trim_and_fill", "pet_peese",
+                     "henmi_copas"])
+
+
+def T_reverse_full():
+    return _reverse(["reml_hksj", "dl_hksj", "reml_matched", "shrunk_reml_dev", "henmi_copas", "trim_and_fill", "pet_peese",
+                     "ubcma", "adaptshrink_ens", "adaptshrink_ens_calib", "adaptshrink_petgate", "adaptshrink_auto"])
+
+
+def T_reverse_pairs():
+    rows = []
+    for lv in ("-0.5", "-0.3", "0.8"):
+        for m in ("adaptshrink_auto", "adaptshrink_ens", "adaptshrink_ens_calib", "ubcma", "trim_and_fill", "pet_peese",
+                  "henmi_copas"):
+            g = lambda c: RP(lv, m, c)
+            rows.append([lv, NAMES[m], f"{sg3(g('d_rmse'))} ({f4(g('d_rmse_mcse'))})",
+                         f"{sg1(100 * g('d_cov'))} ({f2(100 * g('d_cov_mcse'))})", f"{g('d_score'):+.2f}"])
+    return md(["True effect", "Method", "RMSE, method minus shrunk REML (MCSE)", "Coverage difference, points (MCSE)",
+               "Interval score difference"], rows)
+
+
+def ROBMA(part):
+    """Sentences about RoBMA that depend on how many complete repeats were run."""
+    have = "robma" in set(csv(REF / "benchmarks.csv").method)
+    if not have:
+        return ("Robust Bayesian meta-analysis [@robma] was not evaluated: at more than half a minute per data set on the computer used, "
+                "a run was started and stopped after 10 data sets (Supplement S12).") if part == "methods" else \
+               ("Robust Bayesian meta-analysis, a close relative of AdaptShrink, was not evaluated." if part == "limit" else "")
+    files = sorted((REF / "robma").glob("robma_*.csv"))
+    d = pd.concat([pd.read_csv(f) for f in files])
+    count, k = d.groupby("rep").cell.size(), 0
+    while count.get(k, 0) == 96:
+        k += 1
+    if part == "version":
+        return ", RoBMA 4.0.0 with JAGS 4.3.2"
+    if part == "limit":
+        return f"RoBMA, a close relative of AdaptShrink, was run on the first {k} repeats only, so its results are imprecise and at default settings."
+    return (f"Robust Bayesian meta-analysis [@robma] (RoBMA 4.0.0, package defaults, with selection direction set to favour positive "
+            f"results; posterior mean and 95% interval) was run on the first {k} repeats of each setting; more was out of reach on the computer used.")
+
+
 def T_strata(gen="amended"):
     ests = [RE, "shrunk_reml_dev", AS, "auto_blind"]
     rows = []
@@ -226,6 +325,17 @@ def T_strata(gen="amended"):
     head = ["Condition"] + [f"RMSE: {x}" for x in ("REML", "shrunk REML", "AS-auto", "AS-auto, no ratings")] \
         + [f"Coverage %: {x}" for x in ("REML", "shrunk REML", "AS-auto", "AS-auto, no ratings")]
     return md(head, rows)
+
+
+def MD(method, col):
+    return one(csv(REF / "median_error.csv"), method=method)[col]
+
+
+def T_medae():
+    rows = [[NAMES[m], n(MD(m, "data_sets")), f3(MD(m, "medae")), f3(MD(m, "medae_shrunk")), f3(MD(m, "medae_auto")),
+             f3(MD(m, "rmse")), f3(MD(m, "rmse_auto"))] for m in csv(REF / "median_error.csv").method]
+    return md(["Method (M)", "Data sets", "Median absolute error: M", "Median absolute error: shrunk REML",
+               "Median absolute error: AS-auto", "RMSE: M", "RMSE: AS-auto"], rows)
 
 
 def T_broken():
@@ -294,7 +404,7 @@ def render():
 
     main = (HERE / "manuscript_source.md").read_text(encoding="utf-8")
     body, tail = main.split("{{REFERENCES}}")
-    body = evaluate(re.sub(r"\[@([\w,]+)\]", cite, body))
+    body = re.sub(r"\[@([\w,]+)\]", cite, evaluate(body))
     supp = evaluate(re.sub(r"\[@([\w,]+)\]", cite, (HERE / "supplement_source.md").read_text(encoding="utf-8")))
     refs = []
     for i, k in enumerate(order, 1):

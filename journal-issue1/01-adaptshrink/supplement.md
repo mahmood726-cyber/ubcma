@@ -43,7 +43,7 @@ The primary comparator used c = 0.924 and f = 1.509. The least-squares factor wa
 
 ## S4. Original generator
 
-**Table S3.** As Table 1, original generator.
+**Table S3.** As Table 3, original generator.
 
 | Estimator | Usable % | Bias (MCSE) | RMSE (MCSE) | Coverage % (MCSE) | Width | Interval score (MCSE) |
 |---|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ The primary comparator used c = 0.924 and f = 1.509. The least-squares factor wa
 | REML, widened to AS-auto width | 100.0 | 0.122 (0.0003) | 0.189 (0.0004) | 89.9 (0.08) | 0.675 | 1.07 (0.004) |
 | REML, shrunk and widened | 100.0 | 0.099 (0.0003) | 0.167 (0.0003) | 92.1 (0.08) | 0.624 | 0.82 (0.003) |
 
-**Table S4.** As Table 3, original generator.
+**Table S4.** As Table 5, original generator.
 
 | REML estimate | RMSE | Coverage % | Interval score | AS-auto minus this: RMSE (MCSE) | Coverage, points (MCSE) | Interval score |
 |---|---|---|---|---|---|---|
@@ -74,19 +74,50 @@ The primary comparator used c = 0.924 and f = 1.509. The least-squares factor wa
 | Multiplied by 0.66 (least squares), widened | 0.114 | 96.1 | 0.68 | +0.064 (0.0004) | -6.7 (0.09) | +0.38 |
 | Minus 0.162 (development bias), widened | 0.150 | 86.5 | 0.89 | +0.028 (0.0004) | +2.9 (0.12) | +0.16 |
 
-## S5. Methods against shrunk REML with factors fixed in development
+## S5. Arm with negative and large effects: all estimators
 
-**Table S5.** Main generator. Both the shrinkage and the width factor come from the development simulations.
+**Table S5.** 132 settings, 150 repeats each, by true mean effect. Frozen factors. RMSE, bias and coverage as in Table 9.
 
-| Method (M) | Data sets | Shrinkage factor | RMSE, M | RMSE, shrunk REML | Difference (MCSE) | Coverage %, M | Coverage %, shrunk REML | Interval score, M | Interval score, shrunk REML |
+| Estimator | RMSE, effect -0.5 | RMSE, effect -0.3 | RMSE, effect 0.8 | Bias, effect -0.5 | Bias, effect -0.3 | Bias, effect 0.8 | Coverage %, effect -0.5 | Coverage %, effect -0.3 | Coverage %, effect 0.8 |
 |---|---|---|---|---|---|---|---|---|---|
-| AS-auto, true ratings | 96,000 | 0.92 | 0.179 | 0.170 | +0.009 (0.0002) | 83.9 | 83.4 | 1.25 | 1.01 |
-| AS-ensemble | 96,000 | 0.87 | 0.187 | 0.156 | +0.031 (0.0004) | 78.9 | 82.6 | 1.45 | 0.97 |
-| AS-calibrated | 96,000 | 0.87 | 0.187 | 0.156 | +0.031 (0.0004) | 85.5 | 90.1 | 1.30 | 0.86 |
-| UBCMA, true ratings | 88,024 | 0.85 | 0.218 | 0.152 | +0.065 (0.0007) | 72.1 | 80.3 | 1.85 | 1.00 |
-| Trim and fill (fixed effect) | 96,000 | 0.88 | 0.185 | 0.158 | +0.027 (0.0004) | 37.7 | 36.9 | 3.13 | 2.60 |
-| PET-PEESE | 96,000 | 0.78 | 0.311 | 0.135 | +0.177 (0.0016) | 81.9 | 99.4 | 1.79 | 1.13 |
-| Henmi-Copas | 96,000 | 0.97 | 0.190 | 0.185 | +0.005 (0.0002) | 63.2 | 65.8 | 1.80 | 1.62 |
+| REML + HKSJ | 0.171 | 0.184 | 0.138 | 0.100 | 0.111 | 0.083 | 72.6 | 69.9 | 75.6 |
+| DL + HKSJ | 0.171 | 0.184 | 0.138 | 0.100 | 0.111 | 0.083 | 73.1 | 70.6 | 76.0 |
+| REML, widened to AS-auto width | 0.171 | 0.184 | 0.138 | 0.100 | 0.111 | 0.083 | 91.8 | 86.5 | 94.2 |
+| REML, shrunk and widened | 0.183 | 0.184 | 0.103 | 0.131 | 0.125 | 0.015 | 82.6 | 83.8 | 96.8 |
+| Henmi-Copas | 0.181 | 0.191 | 0.142 | 0.096 | 0.103 | 0.072 | 74.7 | 75.3 | 76.7 |
+| Trim and fill (fixed effect) | 0.188 | 0.198 | 0.152 | 0.063 | 0.067 | 0.031 | 43.7 | 36.1 | 45.9 |
+| PET-PEESE | 0.340 | 0.301 | 0.307 | 0.115 | 0.103 | -0.026 | 82.7 | 80.5 | 81.4 |
+| UBCMA, true ratings | 0.221 | 0.249 | 0.171 | 0.064 | 0.072 | 0.046 | 80.7 | 75.1 | 82.2 |
+| AS-ensemble | 0.197 | 0.208 | 0.151 | 0.069 | 0.072 | 0.033 | 83.1 | 78.3 | 85.2 |
+| AS-calibrated | 0.197 | 0.208 | 0.151 | 0.069 | 0.072 | 0.033 | 88.7 | 84.5 | 90.8 |
+| AS-gated | 0.174 | 0.185 | 0.136 | 0.090 | 0.097 | 0.064 | 80.2 | 77.4 | 84.3 |
+| AS-auto, true ratings | 0.173 | 0.185 | 0.133 | 0.082 | 0.090 | 0.052 | 89.8 | 84.2 | 93.0 |
+
+**Table S5b.** Each method against REML shrunk and widened by the factors fixed for it in development, by true mean effect. Positive differences favour shrunk REML for RMSE and interval score, and the method for coverage.
+
+| True effect | Method | RMSE, method minus shrunk REML (MCSE) | Coverage difference, points (MCSE) | Interval score difference |
+|---|---|---|---|---|
+| -0.5 | AS-auto, true ratings | -0.009 (0.0010) | +7.2 (0.39) | +0.01 |
+| -0.5 | AS-ensemble | +0.003 (0.0019) | +13.5 (0.51) | +0.15 |
+| -0.5 | AS-calibrated | +0.003 (0.0019) | +7.2 (0.43) | +0.26 |
+| -0.5 | UBCMA, true ratings | +0.024 (0.0033) | +17.6 (0.61) | +0.24 |
+| -0.5 | Trim and fill (fixed effect) | -0.005 (0.0015) | +20.9 (0.62) | -0.66 |
+| -0.5 | PET-PEESE | +0.123 (0.0058) | -14.6 (0.43) | +0.50 |
+| -0.5 | Henmi-Copas | +0.007 (0.0011) | +1.4 (0.36) | +0.08 |
+| -0.3 | AS-auto, true ratings | +0.001 (0.0011) | +0.4 (0.46) | +0.32 |
+| -0.3 | AS-ensemble | +0.022 (0.0023) | +3.5 (0.60) | +0.65 |
+| -0.3 | AS-calibrated | +0.022 (0.0023) | -0.9 (0.51) | +0.59 |
+| -0.3 | UBCMA, true ratings | +0.063 (0.0049) | +6.7 (0.75) | +1.24 |
+| -0.3 | Trim and fill (fixed effect) | +0.012 (0.0020) | +10.4 (0.72) | +0.41 |
+| -0.3 | PET-PEESE | +0.111 (0.0055) | -18.6 (0.52) | +0.62 |
+| -0.3 | Henmi-Copas | +0.008 (0.0012) | +3.3 (0.42) | -0.00 |
+| 0.8 | AS-auto, true ratings | +0.030 (0.0010) | -3.8 (0.32) | +0.17 |
+| 0.8 | AS-ensemble | +0.050 (0.0018) | -5.1 (0.44) | +0.43 |
+| 0.8 | AS-calibrated | +0.050 (0.0018) | -3.7 (0.36) | +0.31 |
+| 0.8 | UBCMA, true ratings | +0.067 (0.0025) | -3.4 (0.52) | +0.45 |
+| 0.8 | Trim and fill (fixed effect) | +0.052 (0.0016) | -2.9 (0.71) | +0.98 |
+| 0.8 | PET-PEESE | +0.166 (0.0067) | -14.6 (0.47) | +0.36 |
+| 0.8 | Henmi-Copas | +0.020 (0.0008) | -8.7 (0.38) | +0.30 |
 
 ## S6. Sensitivity to the shrinkage factor
 
@@ -110,6 +141,7 @@ The primary comparator used c = 0.924 and f = 1.509. The least-squares factor wa
 | Step selection model (metafor) | 96.4 | 0.081 (0.0026) | 0.258 (0.0366) | 77.6 (0.40) | 0.584 | 1.26 (0.037) |
 | p-uniform*-type (own code) | 82.1 | -0.280 (0.1281) | 11.865 (2.2245) | 80.6 (0.43) | 1.356 | 18.93 (5.118) |
 | p-uniform* (puniform) | 94.4 | 0.086 (0.0016) | 0.184 (0.0017) | 81.7 (0.37) | 0.597 | 1.14 (0.016) |
+| Limit meta-analysis (metasens) | 98.3 | 0.066 (0.0022) | 0.248 (0.0027) | 84.7 (0.32) | 0.735 | 1.28 (0.016) |
 | Henmi-Copas | 100.0 | 0.120 (0.0010) | 0.190 (0.0011) | 63.4 (0.38) | 0.390 | 1.80 (0.020) |
 | PET-PEESE | 100.0 | 0.032 (0.0030) | 0.311 (0.0035) | 81.8 (0.37) | 0.953 | 1.83 (0.024) |
 
@@ -159,7 +191,7 @@ UBCMA failed or gave an infinite interval in 8.3% of data sets; AS-auto's mean w
 
 ## S10. Magnesium after myocardial infarction
 
-The 20 trials other than ISIS-4 and MAGIC (8,213 participants) in a Cochrane review of intravenous magnesium [30], with 0.5 added to every cell, were analysed; no risk-of-bias ratings were available to UBCMA. ISIS-4 [31] and MAGIC [32] together gave a log odds ratio of 0.05 (standard error 0.029). AS-auto moved the REML estimate from -0.62 to -0.43, still far from the large trials. This is one example, not a test of accuracy.
+The 20 trials other than ISIS-4 and MAGIC (8,213 participants) in a Cochrane review of intravenous magnesium [30], with 0.5 added to every cell, were analysed; no risk-of-bias ratings were available to UBCMA. The review's trial data are used with Cochrane's permission; the author works for Cochrane (see Competing interests). ISIS-4 [31] and MAGIC [32] together gave a log odds ratio of 0.05 (standard error 0.029). AS-auto moved the REML estimate from -0.62 to -0.43, still far from the large trials. This is one example, not a test of accuracy.
 
 **Table S10.** Estimates for the smaller magnesium trials.
 
@@ -183,4 +215,32 @@ SHA-256 of the design files:
 - Held-out design (9 December 2026; file `DESIGN_AMENDMENT.md` in the code archive): `b62cb288d6e39dd7d7018d62513af5cd384f4cb90cc42e9dfd68718c9b919fb2`
 - Rules for the post-review yardsticks (12 December 2026; file `RULES.txt` in the code archive): `079dcc339f2526d03a35fd4fe6e0a1da55872a255df345c4721ef3ace1824f3d`
 
+- Plan for the arm with negative and large effects, RoBMA and published software on all repeats (17 December 2026; file `RULES_17dec.md`; departures from it in `RULES_17dec_NOTES.md`): `a8c2744b3246a60cd3a305dae27ed9244da201366cc15437cd1db983f744a297`
+
 These hashes identify the files; they do not prove when they were written.
+
+## S12. Order of analyses
+
+The development simulations came first. The held-out settings, the amended generator, the widening of REML to AdaptShrink's width and the wording rules followed on 9 December 2026. After a review of the then draft by an AI system, the shrunk comparators, the analyses of ratings and the published software on subsets were added under rules dated 12 December 2026, written after the reviewer's results on a subset had been seen. On 17 December 2026 limit meta-analysis, then the arm with negative and large effects and the widening check for every method were added, again after review by AI. No estimator or development constant was changed by any of these additions.
+
+The amended generator, the widening of REML to AdaptShrink's width, the number of repeats and the wording rules were written in a dated, unregistered file before the 1000-repeat run, after a run of 11 repeats had been seen. That file named the widening matched in each setting as the comparison that decides whether coverage is more than width. Correcting two programming errors in the author's earlier code (trim-and-fill and PET-PEESE, both members of AdaptShrink) greatly weakened the development results (Table S1); all reported results use the corrected code. The arm with negative and large effects was planned with 250 repeats per setting; it was stopped on the clock, before any result was read, when 150 were complete.
+
+**Stopped runs of published software (17 December 2026).** The plan of that date (`RULES_17dec.md`) also included two runs that were not completed. Neither was scored and neither contributes to any result; departures from the plan are recorded in `RULES_17dec_NOTES.md`.
+
+- RoBMA 4.0.0 with package defaults, planned for up to the first 100 repeats of each setting, was started as one process and stopped after about nine minutes. Its saved output holds 10 data sets (the first repeat of 10 of the 96 settings).
+- The extension of metafor selmodel, puniform, metafor trim-and-fill (REML) and metasens limit meta-analysis from 100 to all 1000 repeats was started and stopped after about three minutes, to free the processors for the other runs. The first three had saved 321 further data sets (repeats 101 to 103 of all 96 settings and 33 data sets of repeat 104); limit meta-analysis had saved none. Published software therefore stays on the first 100 repeats (Copas-Shi on the first 25).
+
+## S13. Median absolute error, and AS-auto on the same data sets
+
+**Table S11.** Added after review (17 December 2026), main settings. Each row uses the data sets on which the method and AS-auto both gave a result. Median absolute error is taken over all those data sets together; shrunk REML uses the method's matched factor of Table 1. RMSE as in the main text.
+
+| Method (M) | Data sets | Median absolute error: M | Median absolute error: shrunk REML | Median absolute error: AS-auto | RMSE: M | RMSE: AS-auto |
+|---|---|---|---|---|---|---|
+| Trim and fill (fixed effect) | 96,000 | 0.107 | 0.082 | 0.102 | 0.185 | 0.179 |
+| Trim and fill (REML, metafor) | 9,595 | 0.110 | 0.106 | 0.102 | 0.184 | 0.178 |
+| PET-PEESE | 96,000 | 0.151 | 0.070 | 0.102 | 0.311 | 0.179 |
+| Henmi-Copas | 96,000 | 0.113 | 0.110 | 0.102 | 0.190 | 0.179 |
+| Step selection model (metafor) | 9,259 | 0.104 | 0.082 | 0.101 | 0.258 | 0.178 |
+| p-uniform* (puniform) | 9,061 | 0.105 | 0.085 | 0.101 | 0.184 | 0.178 |
+| Limit meta-analysis (metasens) | 9,440 | 0.121 | 0.076 | 0.103 | 0.248 | 0.178 |
+| Copas-Shi (metasens) | 2,347 | 0.112 | 0.113 | 0.102 | 0.189 | 0.178 |

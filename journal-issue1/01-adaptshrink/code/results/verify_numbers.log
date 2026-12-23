@@ -11,111 +11,111 @@ OK       copas_shi: one row per data set 2400 rows
 OK       data set counts 
 OK       shrinkage factor text 0.924 vs recomputed 0.92377
 OK       width factor text 1.509 vs recomputed 1.50930
-OK       Table 1 REML + HKSJ bias text 0.133 vs recomputed 0.13330
-OK       Table 1 REML + HKSJ rmse text 0.193 vs recomputed 0.19306
-OK       Table 1 REML + HKSJ cov text 59.6 vs recomputed 59.62917
-OK       Table 1 REML + HKSJ width text 0.354 vs recomputed 0.35424
-OK       Table 1 REML + HKSJ score text 1.93 vs recomputed 1.93297
-OK       Table 1 DL + HKSJ bias text 0.133 vs recomputed 0.13323
-OK       Table 1 DL + HKSJ rmse text 0.193 vs recomputed 0.19298
-OK       Table 1 DL + HKSJ cov text 60.1 vs recomputed 60.14792
-OK       Table 1 DL + HKSJ width text 0.361 vs recomputed 0.36075
-OK       Table 1 DL + HKSJ score text 1.91 vs recomputed 1.90946
-OK       Table 1 Henmi-Copas bias text 0.121 vs recomputed 0.12077
-OK       Table 1 Henmi-Copas rmse text 0.19 vs recomputed 0.18982
-OK       Table 1 Henmi-Copas cov text 63.2 vs recomputed 63.23229
-OK       Table 1 Henmi-Copas width text 0.39 vs recomputed 0.39026
-OK       Table 1 Henmi-Copas score text 1.8 vs recomputed 1.79797
-OK       Table 1 Trim and fill (fixed effect) bias text 0.081 vs recomputed 0.08133
-OK       Table 1 Trim and fill (fixed effect) rmse text 0.185 vs recomputed 0.18458
-OK       Table 1 Trim and fill (fixed effect) cov text 37.7 vs recomputed 37.71146
-OK       Table 1 Trim and fill (fixed effect) width text 0.17 vs recomputed 0.16964
-OK       Table 1 Trim and fill (fixed effect) score text 3.13 vs recomputed 3.13455
-OK       Table 1 PET-PEESE bias text 0.036 vs recomputed 0.03606
-OK       Table 1 PET-PEESE rmse text 0.311 vs recomputed 0.31138
-OK       Table 1 PET-PEESE cov text 81.9 vs recomputed 81.88854
-OK       Table 1 PET-PEESE width text 0.959 vs recomputed 0.95857
-OK       Table 1 PET-PEESE score text 1.79 vs recomputed 1.78771
-OK       Table 1 UBCMA, true ratings bias text 0.098 vs recomputed 0.09810
-OK       Table 1 UBCMA, true ratings rmse text 0.218 vs recomputed 0.21786
-OK       Table 1 UBCMA, true ratings cov text 72.1 vs recomputed 72.06687
-OK       Table 1 UBCMA, true ratings width text 0.458 vs recomputed 0.45829
-OK       Table 1 UBCMA, true ratings score text 1.85 vs recomputed 1.85489
-OK       Table 1 UBCMA, no ratings bias text 0.132 vs recomputed 0.13218
-OK       Table 1 UBCMA, no ratings rmse text 0.232 vs recomputed 0.23220
-OK       Table 1 UBCMA, no ratings cov text 62.8 vs recomputed 62.82737
-OK       Table 1 UBCMA, no ratings width text 0.419 vs recomputed 0.41907
-OK       Table 1 UBCMA, no ratings score text 2.33 vs recomputed 2.33032
-OK       Table 1 AS-ensemble bias text 0.08 vs recomputed 0.07968
-OK       Table 1 AS-ensemble rmse text 0.187 vs recomputed 0.18703
-OK       Table 1 AS-ensemble cov text 78.9 vs recomputed 78.90938
-OK       Table 1 AS-ensemble width text 0.557 vs recomputed 0.55729
-OK       Table 1 AS-ensemble score text 1.45 vs recomputed 1.45055
-OK       Table 1 AS-calibrated bias text 0.08 vs recomputed 0.07968
-OK       Table 1 AS-calibrated rmse text 0.187 vs recomputed 0.18703
-OK       Table 1 AS-calibrated cov text 85.5 vs recomputed 85.54375
-OK       Table 1 AS-calibrated width text 0.702 vs recomputed 0.70186
-OK       Table 1 AS-calibrated score text 1.3 vs recomputed 1.29886
-OK       Table 1 AS-gated bias text 0.113 vs recomputed 0.11298
-OK       Table 1 AS-gated rmse text 0.184 vs recomputed 0.18408
-OK       Table 1 AS-gated cov text 72.3 vs recomputed 72.27917
-OK       Table 1 AS-gated width text 0.453 vs recomputed 0.45294
-OK       Table 1 AS-gated score text 1.48 vs recomputed 1.48342
-OK       Table 1 AS-solo bias text 0.076 vs recomputed 0.07635
-OK       Table 1 AS-solo rmse text 0.262 vs recomputed 0.26157
-OK       Table 1 AS-solo cov text 81.9 vs recomputed 81.87812
-OK       Table 1 AS-solo width text 1.006 vs recomputed 1.00596
-OK       Table 1 AS-solo score text 1.75 vs recomputed 1.75345
-OK       Table 1 AS-auto, true ratings bias text 0.1 vs recomputed 0.10020
-OK       Table 1 AS-auto, true ratings rmse text 0.179 vs recomputed 0.17898
-OK       Table 1 AS-auto, true ratings cov text 83.9 vs recomputed 83.92500
-OK       Table 1 AS-auto, true ratings width text 0.604 vs recomputed 0.60395
-OK       Table 1 AS-auto, true ratings score text 1.25 vs recomputed 1.25420
-OK       Table 1 AS-auto, no ratings bias text 0.105 vs recomputed 0.10533
-OK       Table 1 AS-auto, no ratings rmse text 0.181 vs recomputed 0.18079
-OK       Table 1 AS-auto, no ratings cov text 78.7 vs recomputed 78.73437
-OK       Table 1 AS-auto, no ratings width text 0.496 vs recomputed 0.49599
-OK       Table 1 AS-auto, no ratings score text 1.31 vs recomputed 1.31005
-OK       Table 1 REML, widened to AS-auto width bias text 0.133 vs recomputed 0.13330
-OK       Table 1 REML, widened to AS-auto width rmse text 0.193 vs recomputed 0.19306
-OK       Table 1 REML, widened to AS-auto width cov text 84.4 vs recomputed 84.38542
-OK       Table 1 REML, widened to AS-auto width width text 0.604 vs recomputed 0.60395
-OK       Table 1 REML, widened to AS-auto width score text 1.25 vs recomputed 1.25394
-OK       Table 1 REML, shrunk and widened bias text 0.11 vs recomputed 0.10980
-OK       Table 1 REML, shrunk and widened rmse text 0.17 vs recomputed 0.17044
-OK       Table 1 REML, shrunk and widened cov text 83.4 vs recomputed 83.36042
-OK       Table 1 REML, shrunk and widened width text 0.535 vs recomputed 0.53466
-OK       Table 1 REML, shrunk and widened score text 1.01 vs recomputed 1.01420
-OK       Table 4 AS-auto, true ratings bias text 0.099 vs recomputed 0.09909
-OK       Table 4 AS-auto, true ratings rmse text 0.178 vs recomputed 0.17850
-OK       Table 4 AS-auto, true ratings cov text 84.3 vs recomputed 84.27083
-OK       Table 4 AS-auto, true ratings width text 0.601 vs recomputed 0.60064
-OK       Table 4 AS-auto, true ratings score text 1.25 vs recomputed 1.25101
-OK       Table 4 AS-auto, ratings 20% wrong bias text 0.1 vs recomputed 0.09963
-OK       Table 4 AS-auto, ratings 20% wrong rmse text 0.179 vs recomputed 0.17935
-OK       Table 4 AS-auto, ratings 20% wrong cov text 84.2 vs recomputed 84.16667
-OK       Table 4 AS-auto, ratings 20% wrong width text 0.63 vs recomputed 0.63033
-OK       Table 4 AS-auto, ratings 20% wrong score text 1.27 vs recomputed 1.27294
-OK       Table 4 AS-auto, no ratings bias text 0.104 vs recomputed 0.10441
-OK       Table 4 AS-auto, no ratings rmse text 0.181 vs recomputed 0.18059
-OK       Table 4 AS-auto, no ratings cov text 79.0 vs recomputed 78.96875
-OK       Table 4 AS-auto, no ratings width text 0.497 vs recomputed 0.49731
-OK       Table 4 AS-auto, no ratings score text 1.31 vs recomputed 1.31004
-OK       Table 4 UBCMA, true ratings bias text 0.097 vs recomputed 0.09716
-OK       Table 4 UBCMA, true ratings rmse text 0.215 vs recomputed 0.21457
-OK       Table 4 UBCMA, true ratings cov text 72.6 vs recomputed 72.57175
-OK       Table 4 UBCMA, true ratings width text 0.457 vs recomputed 0.45717
-OK       Table 4 UBCMA, true ratings score text 1.84 vs recomputed 1.83714
-OK       Table 4 UBCMA, ratings 20% wrong bias text 0.109 vs recomputed 0.10899
-OK       Table 4 UBCMA, ratings 20% wrong rmse text 0.235 vs recomputed 0.23485
-OK       Table 4 UBCMA, ratings 20% wrong cov text 72.6 vs recomputed 72.62338
-OK       Table 4 UBCMA, ratings 20% wrong width text 0.509 vs recomputed 0.50934
-OK       Table 4 UBCMA, ratings 20% wrong score text 2.0 vs recomputed 1.99700
-OK       Table 4 UBCMA, no ratings bias text 0.134 vs recomputed 0.13431
-OK       Table 4 UBCMA, no ratings rmse text 0.232 vs recomputed 0.23162
-OK       Table 4 UBCMA, no ratings cov text 63.2 vs recomputed 63.17306
-OK       Table 4 UBCMA, no ratings width text 0.421 vs recomputed 0.42103
-OK       Table 4 UBCMA, no ratings score text 2.35 vs recomputed 2.34518
+OK       Table 3 REML + HKSJ bias text 0.133 vs recomputed 0.13330
+OK       Table 3 REML + HKSJ rmse text 0.193 vs recomputed 0.19306
+OK       Table 3 REML + HKSJ cov text 59.6 vs recomputed 59.62917
+OK       Table 3 REML + HKSJ width text 0.354 vs recomputed 0.35424
+OK       Table 3 REML + HKSJ score text 1.93 vs recomputed 1.93297
+OK       Table 3 DL + HKSJ bias text 0.133 vs recomputed 0.13323
+OK       Table 3 DL + HKSJ rmse text 0.193 vs recomputed 0.19298
+OK       Table 3 DL + HKSJ cov text 60.1 vs recomputed 60.14792
+OK       Table 3 DL + HKSJ width text 0.361 vs recomputed 0.36075
+OK       Table 3 DL + HKSJ score text 1.91 vs recomputed 1.90946
+OK       Table 3 Henmi-Copas bias text 0.121 vs recomputed 0.12077
+OK       Table 3 Henmi-Copas rmse text 0.19 vs recomputed 0.18982
+OK       Table 3 Henmi-Copas cov text 63.2 vs recomputed 63.23229
+OK       Table 3 Henmi-Copas width text 0.39 vs recomputed 0.39026
+OK       Table 3 Henmi-Copas score text 1.8 vs recomputed 1.79797
+OK       Table 3 Trim and fill (fixed effect) bias text 0.081 vs recomputed 0.08133
+OK       Table 3 Trim and fill (fixed effect) rmse text 0.185 vs recomputed 0.18458
+OK       Table 3 Trim and fill (fixed effect) cov text 37.7 vs recomputed 37.71146
+OK       Table 3 Trim and fill (fixed effect) width text 0.17 vs recomputed 0.16964
+OK       Table 3 Trim and fill (fixed effect) score text 3.13 vs recomputed 3.13455
+OK       Table 3 PET-PEESE bias text 0.036 vs recomputed 0.03606
+OK       Table 3 PET-PEESE rmse text 0.311 vs recomputed 0.31138
+OK       Table 3 PET-PEESE cov text 81.9 vs recomputed 81.88854
+OK       Table 3 PET-PEESE width text 0.959 vs recomputed 0.95857
+OK       Table 3 PET-PEESE score text 1.79 vs recomputed 1.78771
+OK       Table 3 UBCMA, true ratings bias text 0.098 vs recomputed 0.09810
+OK       Table 3 UBCMA, true ratings rmse text 0.218 vs recomputed 0.21786
+OK       Table 3 UBCMA, true ratings cov text 72.1 vs recomputed 72.06687
+OK       Table 3 UBCMA, true ratings width text 0.458 vs recomputed 0.45829
+OK       Table 3 UBCMA, true ratings score text 1.85 vs recomputed 1.85489
+OK       Table 3 UBCMA, no ratings bias text 0.132 vs recomputed 0.13218
+OK       Table 3 UBCMA, no ratings rmse text 0.232 vs recomputed 0.23220
+OK       Table 3 UBCMA, no ratings cov text 62.8 vs recomputed 62.82737
+OK       Table 3 UBCMA, no ratings width text 0.419 vs recomputed 0.41907
+OK       Table 3 UBCMA, no ratings score text 2.33 vs recomputed 2.33032
+OK       Table 3 AS-ensemble bias text 0.08 vs recomputed 0.07968
+OK       Table 3 AS-ensemble rmse text 0.187 vs recomputed 0.18703
+OK       Table 3 AS-ensemble cov text 78.9 vs recomputed 78.90938
+OK       Table 3 AS-ensemble width text 0.557 vs recomputed 0.55729
+OK       Table 3 AS-ensemble score text 1.45 vs recomputed 1.45055
+OK       Table 3 AS-calibrated bias text 0.08 vs recomputed 0.07968
+OK       Table 3 AS-calibrated rmse text 0.187 vs recomputed 0.18703
+OK       Table 3 AS-calibrated cov text 85.5 vs recomputed 85.54375
+OK       Table 3 AS-calibrated width text 0.702 vs recomputed 0.70186
+OK       Table 3 AS-calibrated score text 1.3 vs recomputed 1.29886
+OK       Table 3 AS-gated bias text 0.113 vs recomputed 0.11298
+OK       Table 3 AS-gated rmse text 0.184 vs recomputed 0.18408
+OK       Table 3 AS-gated cov text 72.3 vs recomputed 72.27917
+OK       Table 3 AS-gated width text 0.453 vs recomputed 0.45294
+OK       Table 3 AS-gated score text 1.48 vs recomputed 1.48342
+OK       Table 3 AS-solo bias text 0.076 vs recomputed 0.07635
+OK       Table 3 AS-solo rmse text 0.262 vs recomputed 0.26157
+OK       Table 3 AS-solo cov text 81.9 vs recomputed 81.87812
+OK       Table 3 AS-solo width text 1.006 vs recomputed 1.00596
+OK       Table 3 AS-solo score text 1.75 vs recomputed 1.75345
+OK       Table 3 AS-auto, true ratings bias text 0.1 vs recomputed 0.10020
+OK       Table 3 AS-auto, true ratings rmse text 0.179 vs recomputed 0.17898
+OK       Table 3 AS-auto, true ratings cov text 83.9 vs recomputed 83.92500
+OK       Table 3 AS-auto, true ratings width text 0.604 vs recomputed 0.60395
+OK       Table 3 AS-auto, true ratings score text 1.25 vs recomputed 1.25420
+OK       Table 3 AS-auto, no ratings bias text 0.105 vs recomputed 0.10533
+OK       Table 3 AS-auto, no ratings rmse text 0.181 vs recomputed 0.18079
+OK       Table 3 AS-auto, no ratings cov text 78.7 vs recomputed 78.73437
+OK       Table 3 AS-auto, no ratings width text 0.496 vs recomputed 0.49599
+OK       Table 3 AS-auto, no ratings score text 1.31 vs recomputed 1.31005
+OK       Table 3 REML, widened to AS-auto width bias text 0.133 vs recomputed 0.13330
+OK       Table 3 REML, widened to AS-auto width rmse text 0.193 vs recomputed 0.19306
+OK       Table 3 REML, widened to AS-auto width cov text 84.4 vs recomputed 84.38542
+OK       Table 3 REML, widened to AS-auto width width text 0.604 vs recomputed 0.60395
+OK       Table 3 REML, widened to AS-auto width score text 1.25 vs recomputed 1.25394
+OK       Table 3 REML, shrunk and widened bias text 0.11 vs recomputed 0.10980
+OK       Table 3 REML, shrunk and widened rmse text 0.17 vs recomputed 0.17044
+OK       Table 3 REML, shrunk and widened cov text 83.4 vs recomputed 83.36042
+OK       Table 3 REML, shrunk and widened width text 0.535 vs recomputed 0.53466
+OK       Table 3 REML, shrunk and widened score text 1.01 vs recomputed 1.01420
+OK       Table 7 AS-auto, true ratings bias text 0.099 vs recomputed 0.09909
+OK       Table 7 AS-auto, true ratings rmse text 0.178 vs recomputed 0.17850
+OK       Table 7 AS-auto, true ratings cov text 84.3 vs recomputed 84.27083
+OK       Table 7 AS-auto, true ratings width text 0.601 vs recomputed 0.60064
+OK       Table 7 AS-auto, true ratings score text 1.25 vs recomputed 1.25101
+OK       Table 7 AS-auto, ratings 20% wrong bias text 0.1 vs recomputed 0.09963
+OK       Table 7 AS-auto, ratings 20% wrong rmse text 0.179 vs recomputed 0.17935
+OK       Table 7 AS-auto, ratings 20% wrong cov text 84.2 vs recomputed 84.16667
+OK       Table 7 AS-auto, ratings 20% wrong width text 0.63 vs recomputed 0.63033
+OK       Table 7 AS-auto, ratings 20% wrong score text 1.27 vs recomputed 1.27294
+OK       Table 7 AS-auto, no ratings bias text 0.104 vs recomputed 0.10441
+OK       Table 7 AS-auto, no ratings rmse text 0.181 vs recomputed 0.18059
+OK       Table 7 AS-auto, no ratings cov text 79.0 vs recomputed 78.96875
+OK       Table 7 AS-auto, no ratings width text 0.497 vs recomputed 0.49731
+OK       Table 7 AS-auto, no ratings score text 1.31 vs recomputed 1.31004
+OK       Table 7 UBCMA, true ratings bias text 0.097 vs recomputed 0.09716
+OK       Table 7 UBCMA, true ratings rmse text 0.215 vs recomputed 0.21457
+OK       Table 7 UBCMA, true ratings cov text 72.6 vs recomputed 72.57175
+OK       Table 7 UBCMA, true ratings width text 0.457 vs recomputed 0.45717
+OK       Table 7 UBCMA, true ratings score text 1.84 vs recomputed 1.83714
+OK       Table 7 UBCMA, ratings 20% wrong bias text 0.109 vs recomputed 0.10899
+OK       Table 7 UBCMA, ratings 20% wrong rmse text 0.235 vs recomputed 0.23485
+OK       Table 7 UBCMA, ratings 20% wrong cov text 72.6 vs recomputed 72.62338
+OK       Table 7 UBCMA, ratings 20% wrong width text 0.509 vs recomputed 0.50934
+OK       Table 7 UBCMA, ratings 20% wrong score text 2.0 vs recomputed 1.99700
+OK       Table 7 UBCMA, no ratings bias text 0.134 vs recomputed 0.13431
+OK       Table 7 UBCMA, no ratings rmse text 0.232 vs recomputed 0.23162
+OK       Table 7 UBCMA, no ratings cov text 63.2 vs recomputed 63.17306
+OK       Table 7 UBCMA, no ratings width text 0.421 vs recomputed 0.42103
+OK       Table 7 UBCMA, no ratings score text 2.35 vs recomputed 2.34518
 OK       Table S6 REML + HKSJ bias text 0.132 vs recomputed 0.13232
 OK       Table S6 REML + HKSJ rmse text 0.192 vs recomputed 0.19166
 OK       Table S6 REML + HKSJ cov text 60.0 vs recomputed 60.02083
@@ -166,6 +166,11 @@ OK       Table S6 p-uniform* (puniform) rmse text 0.184 vs recomputed 0.18445
 OK       Table S6 p-uniform* (puniform) cov text 81.7 vs recomputed 81.69121
 OK       Table S6 p-uniform* (puniform) width text 0.597 vs recomputed 0.59744
 OK       Table S6 p-uniform* (puniform) score text 1.14 vs recomputed 1.13972
+OK       Table S6 Limit meta-analysis (metasens) bias text 0.066 vs recomputed 0.06592
+OK       Table S6 Limit meta-analysis (metasens) rmse text 0.248 vs recomputed 0.24755
+OK       Table S6 Limit meta-analysis (metasens) cov text 84.7 vs recomputed 84.68381
+OK       Table S6 Limit meta-analysis (metasens) width text 0.735 vs recomputed 0.73507
+OK       Table S6 Limit meta-analysis (metasens) score text 1.28 vs recomputed 1.27978
 OK       Table S6 Henmi-Copas bias text 0.12 vs recomputed 0.12004
 OK       Table S6 Henmi-Copas rmse text 0.19 vs recomputed 0.18969
 OK       Table S6 Henmi-Copas cov text 63.4 vs recomputed 63.37500
@@ -201,127 +206,310 @@ OK       Table S7 Copas-Shi (metasens) rmse text 0.189 vs recomputed 0.18940
 OK       Table S7 Copas-Shi (metasens) cov text 53.6 vs recomputed 53.59824
 OK       Table S7 Copas-Shi (metasens) width text 0.29 vs recomputed 0.29006
 OK       Table S7 Copas-Shi (metasens) score text 2.19 vs recomputed 2.18874
-OK       Table 5 AS-auto, true ratings factor text 0.89 vs recomputed 0.89262
-OK       Table 5 AS-auto, true ratings col3 text 0.179 vs recomputed 0.17898
-OK       Table 5 AS-auto, true ratings col4 text 0.162 vs recomputed 0.16180
-OK       Table 5 AS-auto, true ratings col6 text 83.9 vs recomputed 83.92500
-OK       Table 5 AS-auto, true ratings col7 text 88.9 vs recomputed 88.91562
-OK       Table 5 AS-auto, true ratings col8 text 1.25 vs recomputed 1.25420
-OK       Table 5 AS-auto, true ratings col9 text 1.02 vs recomputed 1.01505
-OK       words: AS-auto, true ratings has larger RMSE than its shrunk REML 
-OK       Table 5 AS-auto, no ratings factor text 0.91 vs recomputed 0.90926
-OK       Table 5 AS-auto, no ratings col3 text 0.181 vs recomputed 0.18079
-OK       Table 5 AS-auto, no ratings col4 text 0.166 vs recomputed 0.16637
-OK       Table 5 AS-auto, no ratings col6 text 78.7 vs recomputed 78.73437
-OK       Table 5 AS-auto, no ratings col7 text 83.9 vs recomputed 83.92188
-OK       Table 5 AS-auto, no ratings col8 text 1.31 vs recomputed 1.31005
-OK       Table 5 AS-auto, no ratings col9 text 1.13 vs recomputed 1.13072
-OK       words: AS-auto, no ratings has larger RMSE than its shrunk REML 
-OK       Table 5 AS-ensemble factor text 0.83 vs recomputed 0.82608
-OK       Table 5 AS-ensemble col3 text 0.187 vs recomputed 0.18703
-OK       Table 5 AS-ensemble col4 text 0.145 vs recomputed 0.14494
-OK       Table 5 AS-ensemble col6 text 78.9 vs recomputed 78.90938
-OK       Table 5 AS-ensemble col7 text 91.1 vs recomputed 91.10833
-OK       Table 5 AS-ensemble col8 text 1.45 vs recomputed 1.45055
-OK       Table 5 AS-ensemble col9 text 0.84 vs recomputed 0.84322
-OK       words: AS-ensemble has larger RMSE than its shrunk REML 
-OK       Table 5 AS-calibrated factor text 0.83 vs recomputed 0.82608
-OK       Table 5 AS-calibrated col3 text 0.187 vs recomputed 0.18703
-OK       Table 5 AS-calibrated col4 text 0.145 vs recomputed 0.14494
-OK       Table 5 AS-calibrated col6 text 85.5 vs recomputed 85.54375
-OK       Table 5 AS-calibrated col7 text 94.9 vs recomputed 94.89583
-OK       Table 5 AS-calibrated col8 text 1.3 vs recomputed 1.29886
-OK       Table 5 AS-calibrated col9 text 0.86 vs recomputed 0.85731
-OK       words: AS-calibrated has larger RMSE than its shrunk REML 
-OK       Table 5 UBCMA, true ratings factor text 0.88 vs recomputed 0.88369
-OK       Table 5 UBCMA, true ratings col3 text 0.218 vs recomputed 0.21786
-OK       Table 5 UBCMA, true ratings col4 text 0.16 vs recomputed 0.16004
-OK       Table 5 UBCMA, true ratings col6 text 72.1 vs recomputed 72.06687
-OK       Table 5 UBCMA, true ratings col7 text 83.4 vs recomputed 83.38099
-OK       Table 5 UBCMA, true ratings col8 text 1.85 vs recomputed 1.85489
-OK       Table 5 UBCMA, true ratings col9 text 1.04 vs recomputed 1.03944
-OK       words: UBCMA, true ratings has larger RMSE than its shrunk REML 
-OK       Table 5 UBCMA, no ratings factor text 1.0 vs recomputed 0.99546
-OK       Table 5 UBCMA, no ratings col3 text 0.232 vs recomputed 0.23220
-OK       Table 5 UBCMA, no ratings col4 text 0.192 vs recomputed 0.19181
-OK       Table 5 UBCMA, no ratings col6 text 62.8 vs recomputed 62.82737
-OK       Table 5 UBCMA, no ratings col7 text 66.9 vs recomputed 66.91339
-OK       Table 5 UBCMA, no ratings col8 text 2.33 vs recomputed 2.33032
-OK       Table 5 UBCMA, no ratings col9 text 1.75 vs recomputed 1.74937
-OK       words: UBCMA, no ratings has larger RMSE than its shrunk REML 
-OK       Table 5 Trim and fill (fixed effect) factor text 0.83 vs recomputed 0.83143
-OK       Table 5 Trim and fill (fixed effect) col3 text 0.185 vs recomputed 0.18458
-OK       Table 5 Trim and fill (fixed effect) col4 text 0.146 vs recomputed 0.14620
-OK       Table 5 Trim and fill (fixed effect) col6 text 37.7 vs recomputed 37.71146
-OK       Table 5 Trim and fill (fixed effect) col7 text 46.4 vs recomputed 46.43438
-OK       Table 5 Trim and fill (fixed effect) col8 text 3.13 vs recomputed 3.13455
-OK       Table 5 Trim and fill (fixed effect) col9 text 2.17 vs recomputed 2.17060
+OK       Table 1 Trim and fill (fixed effect) data sets text 96000.0 vs recomputed 96000.00000
+OK       Table 1 Trim and fill (fixed effect) factor text 0.83 vs recomputed 0.83143
+OK       Table 1 Trim and fill (fixed effect) col2 text 37.7 vs recomputed 37.71146
+OK       Table 1 Trim and fill (fixed effect) col3 text 32.8 vs recomputed 32.81250
+OK       Table 1 Trim and fill (fixed effect) col4 text 46.4 vs recomputed 46.43438
+OK       Table 1 Trim and fill (fixed effect) col5 text 0.185 vs recomputed 0.18458
+OK       Table 1 Trim and fill (fixed effect) col6 text 0.193 vs recomputed 0.19306
+OK       Table 1 Trim and fill (fixed effect) col7 text 0.146 vs recomputed 0.14620
+OK       Table 1 Trim and fill (fixed effect) col9 text 3.13 vs recomputed 3.13455
+OK       Table 1 Trim and fill (fixed effect) col10 text 3.5 vs recomputed 3.50063
+OK       Table 1 Trim and fill (fixed effect) col11 text 2.17 vs recomputed 2.17060
 OK       words: Trim and fill (fixed effect) has larger RMSE than its shrunk REML 
-OK       Table 5 PET-PEESE factor text 0.68 vs recomputed 0.68458
-OK       Table 5 PET-PEESE col3 text 0.311 vs recomputed 0.31138
-OK       Table 5 PET-PEESE col4 text 0.12 vs recomputed 0.11969
-OK       Table 5 PET-PEESE col6 text 81.9 vs recomputed 81.88854
-OK       Table 5 PET-PEESE col7 text 94.2 vs recomputed 94.15625
-OK       Table 5 PET-PEESE col8 text 1.79 vs recomputed 1.78771
-OK       Table 5 PET-PEESE col9 text 1.05 vs recomputed 1.04666
-OK       words: PET-PEESE has larger RMSE than its shrunk REML 
-OK       Table 5 Henmi-Copas factor text 0.96 vs recomputed 0.95933
-OK       Table 5 Henmi-Copas col3 text 0.19 vs recomputed 0.18982
-OK       Table 5 Henmi-Copas col4 text 0.181 vs recomputed 0.18075
-OK       Table 5 Henmi-Copas col6 text 63.2 vs recomputed 63.23229
-OK       Table 5 Henmi-Copas col7 text 66.3 vs recomputed 66.31458
-OK       Table 5 Henmi-Copas col8 text 1.8 vs recomputed 1.79797
-OK       Table 5 Henmi-Copas col9 text 1.58 vs recomputed 1.57750
-OK       words: Henmi-Copas has larger RMSE than its shrunk REML 
-OK       Table 5 Step selection model (metafor) factor text 0.83 vs recomputed 0.83313
-OK       Table 5 Step selection model (metafor) col3 text 0.258 vs recomputed 0.25840
-OK       Table 5 Step selection model (metafor) col4 text 0.145 vs recomputed 0.14481
-OK       Table 5 Step selection model (metafor) col6 text 77.6 vs recomputed 77.64903
-OK       Table 5 Step selection model (metafor) col7 text 88.3 vs recomputed 88.25044
-OK       Table 5 Step selection model (metafor) col8 text 1.26 vs recomputed 1.25740
-OK       Table 5 Step selection model (metafor) col9 text 0.88 vs recomputed 0.87987
-OK       words: Step selection model (metafor) has larger RMSE than its shrunk REML 
-OK       Table 5 p-uniform* (puniform) factor text 0.85 vs recomputed 0.85263
-OK       Table 5 p-uniform* (puniform) col3 text 0.184 vs recomputed 0.18445
-OK       Table 5 p-uniform* (puniform) col4 text 0.149 vs recomputed 0.14900
-OK       Table 5 p-uniform* (puniform) col6 text 81.7 vs recomputed 81.69121
-OK       Table 5 p-uniform* (puniform) col7 text 91.5 vs recomputed 91.48372
-OK       Table 5 p-uniform* (puniform) col8 text 1.14 vs recomputed 1.13972
-OK       Table 5 p-uniform* (puniform) col9 text 0.82 vs recomputed 0.81624
-OK       words: p-uniform* (puniform) has larger RMSE than its shrunk REML 
-OK       Table 5 Trim and fill (REML, metafor) factor text 0.94 vs recomputed 0.93985
-OK       Table 5 Trim and fill (REML, metafor) col3 text 0.184 vs recomputed 0.18374
-OK       Table 5 Trim and fill (REML, metafor) col4 text 0.174 vs recomputed 0.17383
-OK       Table 5 Trim and fill (REML, metafor) col6 text 58.5 vs recomputed 58.52925
-OK       Table 5 Trim and fill (REML, metafor) col7 text 60.2 vs recomputed 60.17572
-OK       Table 5 Trim and fill (REML, metafor) col8 text 1.92 vs recomputed 1.92204
-OK       Table 5 Trim and fill (REML, metafor) col9 text 1.74 vs recomputed 1.73744
+OK       Table 1 Trim and fill (REML, metafor) data sets text 9595.0 vs recomputed 9595.00000
+OK       Table 1 Trim and fill (REML, metafor) factor text 0.94 vs recomputed 0.93985
+OK       Table 1 Trim and fill (REML, metafor) col2 text 58.5 vs recomputed 58.52925
+OK       Table 1 Trim and fill (REML, metafor) col3 text 54.2 vs recomputed 54.16256
+OK       Table 1 Trim and fill (REML, metafor) col4 text 60.2 vs recomputed 60.17572
+OK       Table 1 Trim and fill (REML, metafor) col5 text 0.184 vs recomputed 0.18374
+OK       Table 1 Trim and fill (REML, metafor) col6 text 0.192 vs recomputed 0.19167
+OK       Table 1 Trim and fill (REML, metafor) col7 text 0.174 vs recomputed 0.17383
+OK       Table 1 Trim and fill (REML, metafor) col9 text 1.92 vs recomputed 1.92204
+OK       Table 1 Trim and fill (REML, metafor) col10 text 2.15 vs recomputed 2.14531
+OK       Table 1 Trim and fill (REML, metafor) col11 text 1.74 vs recomputed 1.73744
 OK       words: Trim and fill (REML, metafor) has larger RMSE than its shrunk REML 
-OK       Table 5 Copas-Shi (metasens) factor text 0.97 vs recomputed 0.96869
-OK       Table 5 Copas-Shi (metasens) col3 text 0.189 vs recomputed 0.18940
-OK       Table 5 Copas-Shi (metasens) col4 text 0.182 vs recomputed 0.18155
-OK       Table 5 Copas-Shi (metasens) col6 text 53.6 vs recomputed 53.59824
-OK       Table 5 Copas-Shi (metasens) col7 text 55.4 vs recomputed 55.43614
-OK       Table 5 Copas-Shi (metasens) col8 text 2.19 vs recomputed 2.18874
-OK       Table 5 Copas-Shi (metasens) col9 text 2.01 vs recomputed 2.01012
+OK       Table 1 PET-PEESE data sets text 96000.0 vs recomputed 96000.00000
+OK       Table 1 PET-PEESE factor text 0.68 vs recomputed 0.68458
+OK       Table 1 PET-PEESE col2 text 81.9 vs recomputed 81.88854
+OK       Table 1 PET-PEESE col3 text 87.6 vs recomputed 87.59375
+OK       Table 1 PET-PEESE col4 text 94.2 vs recomputed 94.15625
+OK       Table 1 PET-PEESE col5 text 0.311 vs recomputed 0.31138
+OK       Table 1 PET-PEESE col6 text 0.193 vs recomputed 0.19306
+OK       Table 1 PET-PEESE col7 text 0.12 vs recomputed 0.11969
+OK       Table 1 PET-PEESE col9 text 1.79 vs recomputed 1.78771
+OK       Table 1 PET-PEESE col10 text 1.33 vs recomputed 1.33314
+OK       Table 1 PET-PEESE col11 text 1.05 vs recomputed 1.04666
+OK       words: PET-PEESE has larger RMSE than its shrunk REML 
+OK       Table 1 Henmi-Copas data sets text 96000.0 vs recomputed 96000.00000
+OK       Table 1 Henmi-Copas factor text 0.96 vs recomputed 0.95933
+OK       Table 1 Henmi-Copas col2 text 63.2 vs recomputed 63.23229
+OK       Table 1 Henmi-Copas col3 text 62.5 vs recomputed 62.50000
+OK       Table 1 Henmi-Copas col4 text 66.3 vs recomputed 66.31458
+OK       Table 1 Henmi-Copas col5 text 0.19 vs recomputed 0.18982
+OK       Table 1 Henmi-Copas col6 text 0.193 vs recomputed 0.19306
+OK       Table 1 Henmi-Copas col7 text 0.181 vs recomputed 0.18075
+OK       Table 1 Henmi-Copas col9 text 1.8 vs recomputed 1.79797
+OK       Table 1 Henmi-Copas col10 text 1.82 vs recomputed 1.82026
+OK       Table 1 Henmi-Copas col11 text 1.58 vs recomputed 1.57750
+OK       words: Henmi-Copas has larger RMSE than its shrunk REML 
+OK       Table 1 Step selection model (metafor) data sets text 9259.0 vs recomputed 9259.00000
+OK       Table 1 Step selection model (metafor) factor text 0.83 vs recomputed 0.83313
+OK       Table 1 Step selection model (metafor) col2 text 77.6 vs recomputed 77.64903
+OK       Table 1 Step selection model (metafor) col3 text 77.0 vs recomputed 76.95795
+OK       Table 1 Step selection model (metafor) col4 text 88.3 vs recomputed 88.25044
+OK       Table 1 Step selection model (metafor) col5 text 0.258 vs recomputed 0.25840
+OK       Table 1 Step selection model (metafor) col6 text 0.191 vs recomputed 0.19050
+OK       Table 1 Step selection model (metafor) col7 text 0.145 vs recomputed 0.14481
+OK       Table 1 Step selection model (metafor) col9 text 1.26 vs recomputed 1.25740
+OK       Table 1 Step selection model (metafor) col10 text 1.27 vs recomputed 1.26522
+OK       Table 1 Step selection model (metafor) col11 text 0.88 vs recomputed 0.87987
+OK       words: Step selection model (metafor) has larger RMSE than its shrunk REML 
+OK       Table 1 p-uniform* (puniform) data sets text 9061.0 vs recomputed 9061.00000
+OK       Table 1 p-uniform* (puniform) factor text 0.85 vs recomputed 0.85263
+OK       Table 1 p-uniform* (puniform) col2 text 81.7 vs recomputed 81.69121
+OK       Table 1 p-uniform* (puniform) col3 text 83.8 vs recomputed 83.77248
+OK       Table 1 p-uniform* (puniform) col4 text 91.5 vs recomputed 91.48372
+OK       Table 1 p-uniform* (puniform) col5 text 0.184 vs recomputed 0.18445
+OK       Table 1 p-uniform* (puniform) col6 text 0.19 vs recomputed 0.18971
+OK       Table 1 p-uniform* (puniform) col7 text 0.149 vs recomputed 0.14900
+OK       Table 1 p-uniform* (puniform) col9 text 1.14 vs recomputed 1.13972
+OK       Table 1 p-uniform* (puniform) col10 text 1.07 vs recomputed 1.06559
+OK       Table 1 p-uniform* (puniform) col11 text 0.82 vs recomputed 0.81624
+OK       words: p-uniform* (puniform) has larger RMSE than its shrunk REML 
+OK       Table 1 Limit meta-analysis (metasens) data sets text 9440.0 vs recomputed 9440.00000
+OK       Table 1 Limit meta-analysis (metasens) factor text 0.78 vs recomputed 0.78421
+OK       Table 1 Limit meta-analysis (metasens) col2 text 84.7 vs recomputed 84.68381
+OK       Table 1 Limit meta-analysis (metasens) col3 text 85.5 vs recomputed 85.53906
+OK       Table 1 Limit meta-analysis (metasens) col4 text 93.3 vs recomputed 93.25908
+OK       Table 1 Limit meta-analysis (metasens) col5 text 0.248 vs recomputed 0.24755
+OK       Table 1 Limit meta-analysis (metasens) col6 text 0.192 vs recomputed 0.19160
+OK       Table 1 Limit meta-analysis (metasens) col7 text 0.135 vs recomputed 0.13502
+OK       Table 1 Limit meta-analysis (metasens) col9 text 1.28 vs recomputed 1.27978
+OK       Table 1 Limit meta-analysis (metasens) col10 text 1.22 vs recomputed 1.22283
+OK       Table 1 Limit meta-analysis (metasens) col11 text 0.92 vs recomputed 0.91524
+OK       words: Limit meta-analysis (metasens) has larger RMSE than its shrunk REML 
+OK       Table 1 Copas-Shi (metasens) data sets text 2347.0 vs recomputed 2347.00000
+OK       Table 1 Copas-Shi (metasens) factor text 0.97 vs recomputed 0.96869
+OK       Table 1 Copas-Shi (metasens) col2 text 53.6 vs recomputed 53.59824
+OK       Table 1 Copas-Shi (metasens) col3 text 52.0 vs recomputed 52.04551
+OK       Table 1 Copas-Shi (metasens) col4 text 55.4 vs recomputed 55.43614
+OK       Table 1 Copas-Shi (metasens) col5 text 0.189 vs recomputed 0.18940
+OK       Table 1 Copas-Shi (metasens) col6 text 0.191 vs recomputed 0.19100
+OK       Table 1 Copas-Shi (metasens) col7 text 0.182 vs recomputed 0.18155
+OK       Table 1 Copas-Shi (metasens) col9 text 2.19 vs recomputed 2.18874
+OK       Table 1 Copas-Shi (metasens) col10 text 2.24 vs recomputed 2.23958
+OK       Table 1 Copas-Shi (metasens) col11 text 2.01 vs recomputed 2.01012
 OK       words: Copas-Shi (metasens) has larger RMSE than its shrunk REML 
-OK       Table 5 AS-auto, ratings 20% wrong factor text 0.89 vs recomputed 0.89364
-OK       Table 5 AS-auto, ratings 20% wrong col3 text 0.179 vs recomputed 0.17935
-OK       Table 5 AS-auto, ratings 20% wrong col4 text 0.161 vs recomputed 0.16101
-OK       Table 5 AS-auto, ratings 20% wrong col6 text 84.2 vs recomputed 84.16667
-OK       Table 5 AS-auto, ratings 20% wrong col7 text 89.5 vs recomputed 89.51042
-OK       Table 5 AS-auto, ratings 20% wrong col8 text 1.27 vs recomputed 1.27294
-OK       Table 5 AS-auto, ratings 20% wrong col9 text 1.02 vs recomputed 1.01841
-OK       words: AS-auto, ratings 20% wrong has larger RMSE than its shrunk REML 
-OK       Table 5 rows 14
+OK       Table 6 AS-auto, true ratings data sets text 96000.0 vs recomputed 96000.00000
+OK       Table 6 AS-auto, true ratings factor text 0.89 vs recomputed 0.89262
+OK       Table 6 AS-auto, true ratings col2 text 83.9 vs recomputed 83.92500
+OK       Table 6 AS-auto, true ratings col3 text 84.4 vs recomputed 84.38542
+OK       Table 6 AS-auto, true ratings col4 text 88.9 vs recomputed 88.91562
+OK       Table 6 AS-auto, true ratings col5 text 0.179 vs recomputed 0.17898
+OK       Table 6 AS-auto, true ratings col6 text 0.193 vs recomputed 0.19306
+OK       Table 6 AS-auto, true ratings col7 text 0.162 vs recomputed 0.16180
+OK       Table 6 AS-auto, true ratings col9 text 1.25 vs recomputed 1.25420
+OK       Table 6 AS-auto, true ratings col10 text 1.25 vs recomputed 1.25394
+OK       Table 6 AS-auto, true ratings col11 text 1.02 vs recomputed 1.01505
+OK       words: AS-auto, true ratings has larger RMSE than its shrunk REML 
+OK       Table 6 AS-auto, no ratings data sets text 96000.0 vs recomputed 96000.00000
+OK       Table 6 AS-auto, no ratings factor text 0.91 vs recomputed 0.90926
+OK       Table 6 AS-auto, no ratings col2 text 78.7 vs recomputed 78.73437
+OK       Table 6 AS-auto, no ratings col3 text 78.2 vs recomputed 78.19479
+OK       Table 6 AS-auto, no ratings col4 text 83.9 vs recomputed 83.92188
+OK       Table 6 AS-auto, no ratings col5 text 0.181 vs recomputed 0.18079
+OK       Table 6 AS-auto, no ratings col6 text 0.193 vs recomputed 0.19306
+OK       Table 6 AS-auto, no ratings col7 text 0.166 vs recomputed 0.16637
+OK       Table 6 AS-auto, no ratings col9 text 1.31 vs recomputed 1.31005
+OK       Table 6 AS-auto, no ratings col10 text 1.4 vs recomputed 1.40303
+OK       Table 6 AS-auto, no ratings col11 text 1.13 vs recomputed 1.13072
+OK       words: AS-auto, no ratings has larger RMSE than its shrunk REML 
+OK       Table 6 AS-ensemble data sets text 96000.0 vs recomputed 96000.00000
+OK       Table 6 AS-ensemble factor text 0.83 vs recomputed 0.82608
+OK       Table 6 AS-ensemble col2 text 78.9 vs recomputed 78.90938
+OK       Table 6 AS-ensemble col3 text 82.6 vs recomputed 82.58646
+OK       Table 6 AS-ensemble col4 text 91.1 vs recomputed 91.10833
+OK       Table 6 AS-ensemble col5 text 0.187 vs recomputed 0.18703
+OK       Table 6 AS-ensemble col6 text 0.193 vs recomputed 0.19306
+OK       Table 6 AS-ensemble col7 text 0.145 vs recomputed 0.14494
+OK       Table 6 AS-ensemble col9 text 1.45 vs recomputed 1.45055
+OK       Table 6 AS-ensemble col10 text 1.21 vs recomputed 1.21095
+OK       Table 6 AS-ensemble col11 text 0.84 vs recomputed 0.84322
+OK       words: AS-ensemble has larger RMSE than its shrunk REML 
+OK       Table 6 AS-calibrated data sets text 96000.0 vs recomputed 96000.00000
+OK       Table 6 AS-calibrated factor text 0.83 vs recomputed 0.82608
+OK       Table 6 AS-calibrated col2 text 85.5 vs recomputed 85.54375
+OK       Table 6 AS-calibrated col3 text 89.5 vs recomputed 89.45521
+OK       Table 6 AS-calibrated col4 text 94.9 vs recomputed 94.89583
+OK       Table 6 AS-calibrated col5 text 0.187 vs recomputed 0.18703
+OK       Table 6 AS-calibrated col6 text 0.193 vs recomputed 0.19306
+OK       Table 6 AS-calibrated col7 text 0.145 vs recomputed 0.14494
+OK       Table 6 AS-calibrated col9 text 1.3 vs recomputed 1.29886
+OK       Table 6 AS-calibrated col10 text 1.08 vs recomputed 1.07944
+OK       Table 6 AS-calibrated col11 text 0.86 vs recomputed 0.85731
+OK       words: AS-calibrated has larger RMSE than its shrunk REML 
+OK       Table 6 UBCMA, true ratings data sets text 88024.0 vs recomputed 88024.00000
+OK       Table 6 UBCMA, true ratings factor text 0.88 vs recomputed 0.88369
+OK       Table 6 UBCMA, true ratings col2 text 72.1 vs recomputed 72.06687
+OK       Table 6 UBCMA, true ratings col3 text 73.1 vs recomputed 73.09816
+OK       Table 6 UBCMA, true ratings col4 text 83.4 vs recomputed 83.38099
+OK       Table 6 UBCMA, true ratings col5 text 0.218 vs recomputed 0.21786
+OK       Table 6 UBCMA, true ratings col6 text 0.194 vs recomputed 0.19380
+OK       Table 6 UBCMA, true ratings col7 text 0.16 vs recomputed 0.16004
+OK       Table 6 UBCMA, true ratings col9 text 1.85 vs recomputed 1.85489
+OK       Table 6 UBCMA, true ratings col10 text 1.47 vs recomputed 1.47289
+OK       Table 6 UBCMA, true ratings col11 text 1.04 vs recomputed 1.03944
+OK       words: UBCMA, true ratings has larger RMSE than its shrunk REML 
+OK       Table 6 UBCMA, no ratings data sets text 93856.0 vs recomputed 93856.00000
+OK       Table 6 UBCMA, no ratings factor text 1.0 vs recomputed 0.99546
+OK       Table 6 UBCMA, no ratings col2 text 62.8 vs recomputed 62.82737
+OK       Table 6 UBCMA, no ratings col3 text 66.5 vs recomputed 66.48485
+OK       Table 6 UBCMA, no ratings col4 text 66.9 vs recomputed 66.91339
+OK       Table 6 UBCMA, no ratings col5 text 0.232 vs recomputed 0.23220
+OK       Table 6 UBCMA, no ratings col6 text 0.193 vs recomputed 0.19321
+OK       Table 6 UBCMA, no ratings col7 text 0.192 vs recomputed 0.19181
+OK       Table 6 UBCMA, no ratings col9 text 2.33 vs recomputed 2.33032
+OK       Table 6 UBCMA, no ratings col10 text 1.78 vs recomputed 1.77735
+OK       Table 6 UBCMA, no ratings col11 text 1.75 vs recomputed 1.74937
+OK       words: UBCMA, no ratings has larger RMSE than its shrunk REML 
+OK       Table 1 and Table 6 rows 14
+OK       words: only the two trim-and-fill forms cover 2 points more than widened REML {'trim_and_fill': (np.float64(4.898958333333361), np.float64(-8.722916666666642)), 'trimfill_re': (np.float64(4.366687710437702), np.float64(-1.6464646464646648)), 'pet_peese': (np.float64(-5.70520833333336), np.float64(-12.267708333333388)), 'henmi_copas': (np.float64(0.7322916666666686), np.float64(-3.0822916666666913)), 'selmodel': (np.float64(0.6910860255549949), np.float64(-10.601401220127997)), 'puni_star': (np.float64(-2.0812702824133282), np.float64(-9.792512985827173)), 'limitmeta': (np.float64(-0.8552547928533158), np.float64(-8.575266232349591)), 'copas_shi': (np.float64(1.5527322918627462), np.float64(-1.837903491436073))}
+OK       words: PET-PEESE and p-uniform* at least 2 points less than widened REML 
+OK       words: none covers 2 points more than shrunk-and-widened REML 
+OK       Table 2 AS-auto, true ratings factor text 0.92 vs recomputed 0.92377
+OK       Table 2 AS-auto, true ratings col3 text 0.179 vs recomputed 0.17898
+OK       Table 2 AS-auto, true ratings col4 text 0.17 vs recomputed 0.17044
+OK       Table 2 AS-auto, true ratings col6 text 83.9 vs recomputed 83.92500
+OK       Table 2 AS-auto, true ratings col7 text 83.4 vs recomputed 83.36042
+OK       Table 2 AS-auto, true ratings col8 text 1.25 vs recomputed 1.25420
+OK       Table 2 AS-auto, true ratings col9 text 1.01 vs recomputed 1.01420
+OK       words: Table 2 AS-auto, true ratings larger RMSE, not 2 points more coverage 
+OK       Table 2 AS-ensemble factor text 0.87 vs recomputed 0.86956
+OK       Table 2 AS-ensemble col3 text 0.187 vs recomputed 0.18703
+OK       Table 2 AS-ensemble col4 text 0.156 vs recomputed 0.15569
+OK       Table 2 AS-ensemble col6 text 78.9 vs recomputed 78.90938
+OK       Table 2 AS-ensemble col7 text 82.6 vs recomputed 82.62812
+OK       Table 2 AS-ensemble col8 text 1.45 vs recomputed 1.45055
+OK       Table 2 AS-ensemble col9 text 0.97 vs recomputed 0.96599
+OK       words: Table 2 AS-ensemble larger RMSE, not 2 points more coverage 
+OK       Table 2 AS-calibrated factor text 0.87 vs recomputed 0.86956
+OK       Table 2 AS-calibrated col3 text 0.187 vs recomputed 0.18703
+OK       Table 2 AS-calibrated col4 text 0.156 vs recomputed 0.15569
+OK       Table 2 AS-calibrated col6 text 85.5 vs recomputed 85.54375
+OK       Table 2 AS-calibrated col7 text 90.1 vs recomputed 90.05104
+OK       Table 2 AS-calibrated col8 text 1.3 vs recomputed 1.29886
+OK       Table 2 AS-calibrated col9 text 0.86 vs recomputed 0.85566
+OK       words: Table 2 AS-calibrated larger RMSE, not 2 points more coverage 
+OK       Table 2 UBCMA, true ratings factor text 0.85 vs recomputed 0.85490
+OK       Table 2 UBCMA, true ratings col3 text 0.218 vs recomputed 0.21786
+OK       Table 2 UBCMA, true ratings col4 text 0.153 vs recomputed 0.15255
+OK       Table 2 UBCMA, true ratings col6 text 72.1 vs recomputed 72.06687
+OK       Table 2 UBCMA, true ratings col7 text 80.0 vs recomputed 79.99836
+OK       Table 2 UBCMA, true ratings col8 text 1.85 vs recomputed 1.85489
+OK       Table 2 UBCMA, true ratings col9 text 1.01 vs recomputed 1.00917
+OK       words: Table 2 UBCMA, true ratings larger RMSE, not 2 points more coverage 
+OK       Table 2 Trim and fill (fixed effect) factor text 0.88 vs recomputed 0.87726
+OK       Table 2 Trim and fill (fixed effect) col3 text 0.185 vs recomputed 0.18458
+OK       Table 2 Trim and fill (fixed effect) col4 text 0.158 vs recomputed 0.15771
+OK       Table 2 Trim and fill (fixed effect) col6 text 37.7 vs recomputed 37.71146
+OK       Table 2 Trim and fill (fixed effect) col7 text 36.9 vs recomputed 36.91979
+OK       Table 2 Trim and fill (fixed effect) col8 text 3.13 vs recomputed 3.13455
+OK       Table 2 Trim and fill (fixed effect) col9 text 2.6 vs recomputed 2.59831
+OK       words: Table 2 Trim and fill (fixed effect) larger RMSE, not 2 points more coverage 
+OK       Table 2 PET-PEESE factor text 0.78 vs recomputed 0.77848
+OK       Table 2 PET-PEESE col3 text 0.311 vs recomputed 0.31138
+OK       Table 2 PET-PEESE col4 text 0.135 vs recomputed 0.13455
+OK       Table 2 PET-PEESE col6 text 81.9 vs recomputed 81.88854
+OK       Table 2 PET-PEESE col7 text 99.4 vs recomputed 99.43437
+OK       Table 2 PET-PEESE col8 text 1.79 vs recomputed 1.78771
+OK       Table 2 PET-PEESE col9 text 1.13 vs recomputed 1.12746
+OK       words: Table 2 PET-PEESE larger RMSE, not 2 points more coverage 
+OK       Table 2 Henmi-Copas factor text 0.97 vs recomputed 0.97238
+OK       Table 2 Henmi-Copas col3 text 0.19 vs recomputed 0.18982
+OK       Table 2 Henmi-Copas col4 text 0.185 vs recomputed 0.18465
+OK       Table 2 Henmi-Copas col6 text 63.2 vs recomputed 63.23229
+OK       Table 2 Henmi-Copas col7 text 65.8 vs recomputed 65.81562
+OK       Table 2 Henmi-Copas col8 text 1.8 vs recomputed 1.79797
+OK       Table 2 Henmi-Copas col9 text 1.62 vs recomputed 1.61526
+OK       words: Table 2 Henmi-Copas larger RMSE, not 2 points more coverage 
 OK       abstract contains recomputed AS coverage 83.9%
 OK       abstract contains recomputed REML coverage 59.6%
 OK       abstract contains recomputed widened coverage 84.4%
 OK       abstract contains recomputed AS rmse 0.179
 OK       abstract contains recomputed REML rmse 0.193
 OK       abstract contains recomputed shrunk rmse 0.170
-OK       abstract contains recomputed shrunk coverage 83.4%
 OK       abstract contains recomputed blind coverage 78.7%
+OK       reverse arm: 132 settings, 150 repeats each 
+OK       reverse arm: REML and AS-auto usable on every data set 
+OK       Table 9 REML + HKSJ rmse -0.5 text 0.171 vs recomputed 0.17091
+OK       Table 9 REML + HKSJ bias -0.5 text 0.1 vs recomputed 0.10023
+OK       Table 9 REML + HKSJ coverage -0.5 text 72.6 vs recomputed 72.62500
+OK       Table 9 REML + HKSJ rmse -0.3 text 0.184 vs recomputed 0.18363
+OK       Table 9 REML + HKSJ bias -0.3 text 0.111 vs recomputed 0.11084
+OK       Table 9 REML + HKSJ coverage -0.3 text 69.9 vs recomputed 69.90741
+OK       Table 9 REML + HKSJ rmse 0.8 text 0.138 vs recomputed 0.13762
+OK       Table 9 REML + HKSJ bias 0.8 text 0.083 vs recomputed 0.08274
+OK       Table 9 REML + HKSJ coverage 0.8 text 75.6 vs recomputed 75.61111
+OK       Table 9 REML, widened to AS-auto width rmse -0.5 text 0.171 vs recomputed 0.17091
+OK       Table 9 REML, widened to AS-auto width bias -0.5 text 0.1 vs recomputed 0.10023
+OK       Table 9 REML, widened to AS-auto width coverage -0.5 text 91.8 vs recomputed 91.79167
+OK       Table 9 REML, widened to AS-auto width rmse -0.3 text 0.184 vs recomputed 0.18363
+OK       Table 9 REML, widened to AS-auto width bias -0.3 text 0.111 vs recomputed 0.11084
+OK       Table 9 REML, widened to AS-auto width coverage -0.3 text 86.5 vs recomputed 86.53704
+OK       Table 9 REML, widened to AS-auto width rmse 0.8 text 0.138 vs recomputed 0.13762
+OK       Table 9 REML, widened to AS-auto width bias 0.8 text 0.083 vs recomputed 0.08274
+OK       Table 9 REML, widened to AS-auto width coverage 0.8 text 94.2 vs recomputed 94.18056
+OK       Table 9 REML, shrunk and widened rmse -0.5 text 0.183 vs recomputed 0.18286
+OK       Table 9 REML, shrunk and widened bias -0.5 text 0.131 vs recomputed 0.13071
+OK       Table 9 REML, shrunk and widened coverage -0.5 text 82.6 vs recomputed 82.63889
+OK       Table 9 REML, shrunk and widened rmse -0.3 text 0.184 vs recomputed 0.18434
+OK       Table 9 REML, shrunk and widened bias -0.3 text 0.125 vs recomputed 0.12526
+OK       Table 9 REML, shrunk and widened coverage -0.3 text 83.8 vs recomputed 83.83333
+OK       Table 9 REML, shrunk and widened rmse 0.8 text 0.103 vs recomputed 0.10276
+OK       Table 9 REML, shrunk and widened bias 0.8 text 0.015 vs recomputed 0.01546
+OK       Table 9 REML, shrunk and widened coverage 0.8 text 96.8 vs recomputed 96.84722
+OK       Table 9 AS-auto, true ratings rmse -0.5 text 0.173 vs recomputed 0.17336
+OK       Table 9 AS-auto, true ratings bias -0.5 text 0.082 vs recomputed 0.08229
+OK       Table 9 AS-auto, true ratings coverage -0.5 text 89.8 vs recomputed 89.79167
+OK       Table 9 AS-auto, true ratings rmse -0.3 text 0.185 vs recomputed 0.18547
+OK       Table 9 AS-auto, true ratings bias -0.3 text 0.09 vs recomputed 0.09003
+OK       Table 9 AS-auto, true ratings coverage -0.3 text 84.2 vs recomputed 84.18519
+OK       Table 9 AS-auto, true ratings rmse 0.8 text 0.133 vs recomputed 0.13281
+OK       Table 9 AS-auto, true ratings bias 0.8 text 0.052 vs recomputed 0.05174
+OK       Table 9 AS-auto, true ratings coverage 0.8 text 93.0 vs recomputed 93.00000
+OK       Table 9 Trim and fill (fixed effect) rmse -0.5 text 0.188 vs recomputed 0.18771
+OK       Table 9 Trim and fill (fixed effect) bias -0.5 text 0.063 vs recomputed 0.06338
+OK       Table 9 Trim and fill (fixed effect) coverage -0.5 text 43.7 vs recomputed 43.66667
+OK       Table 9 Trim and fill (fixed effect) rmse -0.3 text 0.198 vs recomputed 0.19794
+OK       Table 9 Trim and fill (fixed effect) bias -0.3 text 0.067 vs recomputed 0.06738
+OK       Table 9 Trim and fill (fixed effect) coverage -0.3 text 36.1 vs recomputed 36.07407
+OK       Table 9 Trim and fill (fixed effect) rmse 0.8 text 0.152 vs recomputed 0.15170
+OK       Table 9 Trim and fill (fixed effect) bias 0.8 text 0.031 vs recomputed 0.03135
+OK       Table 9 Trim and fill (fixed effect) coverage 0.8 text 45.9 vs recomputed 45.94444
+OK       Table 9 PET-PEESE rmse -0.5 text 0.34 vs recomputed 0.34033
+OK       Table 9 PET-PEESE bias -0.5 text 0.115 vs recomputed 0.11525
+OK       Table 9 PET-PEESE coverage -0.5 text 82.7 vs recomputed 82.69444
+OK       Table 9 PET-PEESE rmse -0.3 text 0.301 vs recomputed 0.30114
+OK       Table 9 PET-PEESE bias -0.3 text 0.103 vs recomputed 0.10285
+OK       Table 9 PET-PEESE coverage -0.3 text 80.5 vs recomputed 80.46296
+OK       Table 9 PET-PEESE rmse 0.8 text 0.307 vs recomputed 0.30712
+OK       Table 9 PET-PEESE bias 0.8 text -0.026 vs recomputed -0.02595
+OK       Table 9 PET-PEESE coverage 0.8 text 81.4 vs recomputed 81.41667
+OK       Table 9 Henmi-Copas rmse -0.5 text 0.181 vs recomputed 0.18121
+OK       Table 9 Henmi-Copas bias -0.5 text 0.096 vs recomputed 0.09553
+OK       Table 9 Henmi-Copas coverage -0.5 text 74.7 vs recomputed 74.70833
+OK       Table 9 Henmi-Copas rmse -0.3 text 0.191 vs recomputed 0.19137
+OK       Table 9 Henmi-Copas bias -0.3 text 0.103 vs recomputed 0.10268
+OK       Table 9 Henmi-Copas coverage -0.3 text 75.3 vs recomputed 75.27778
+OK       Table 9 Henmi-Copas rmse 0.8 text 0.142 vs recomputed 0.14194
+OK       Table 9 Henmi-Copas bias 0.8 text 0.072 vs recomputed 0.07168
+OK       Table 9 Henmi-Copas coverage 0.8 text 76.7 vs recomputed 76.69444
+OK       words: widened REML covers more than AS-auto at all three effects 
+OK       words: AS-auto RMSE within 0.005 of REML at each effect 
+OK       words: shrunk REML vs AS-auto RMSE larger at -0.5, about the same at -0.3, smaller at 0.8 
+OK       words: no other method at least 0.005 below its shrunk REML in the added arm min -0.0047
 OK       AS-auto RMSE below shrunk REML only at tau 0.05 [('tau', '0.05')]
 OK       factors 0.60-0.94 beat AS-auto, 0.96 does not 
 OK       development-fixed factors: same direction 
@@ -331,11 +519,12 @@ OK       20% wrong ratings lie between true and none (cov) {'adaptshrink_auto': 
 OK       20% wrong ratings give wider intervals than true ratings 
 OK       hash of DESIGN_AMENDMENT.md 
 OK       hash of RULES.txt 
+OK       hash of RULES_17dec.md 
 OK       same-width coverage gain text 2.9 vs recomputed 2.87292
 OK       same-width gain is material, interval score better 
 OK       per-setting widening matches AS-auto coverage 
 OK       p-curve RMSE text 0.318 vs recomputed 0.31842
-OK       p-curve and own failed estimators absent from Tables 1 and 5 
+OK       p-curve and own failed estimators absent from Tables 1, 3 and 6 
 OK       p_uniform_star: errors over 1 mostly with nearly every study significant 
 OK       p_uniform_star: most of the others had at most one significant study 0.995
 OK       vevea_hedges: errors over 1 mostly with nearly every study significant 
@@ -353,6 +542,84 @@ OK       Kvarven cited for 'three corrections'
 OK       AI use stated in Methods 
 OK       design file in code archive is identical 
 OK       no local paths in code/ []
-OK       abstract at most 350 words 330
+OK       abstract at most 350 words 350
 OK       no owner placeholders in the body 
-357 checks, 0 mismatches; 119 templated expressions
+OK       Methods: 'On all data sets' covers only methods run on all data sets 
+OK       own-code methods on all data sets, published software on subsets 
+OK       abstract states the subsets and that RoBMA was not evaluated 
+OK       abstract limits both claims to the main settings 
+OK       stopped RoBMA run: 10 data sets, first repeat of 10 settings 
+OK       stopped extension: 321 data sets, repeats 101-103 complete and 33 of repeat 104 
+OK       Cochrane interest declared 
+OK       availability does not claim that per-repeat results are supplied 
+OK       archive holds every per-repeat file 0 missing of 19081
+OK       archive holds no magnesium study rows 
+OK       true effect 0.5 occurs only with binary outcomes 
+OK       lowest shrinkage factor tried is 0.60 
+OK       trim-and-fill at -0.5 is closest to the 0.005 rule, text values 
+OK       Table S11 Trim and fill (fixed effect) col1 text 96000.0 vs recomputed 96000.00000
+OK       Table S11 Trim and fill (fixed effect) col2 text 0.107 vs recomputed 0.10732
+OK       Table S11 Trim and fill (fixed effect) col3 text 0.082 vs recomputed 0.08220
+OK       Table S11 Trim and fill (fixed effect) col4 text 0.102 vs recomputed 0.10227
+OK       Table S11 Trim and fill (fixed effect) col5 text 0.185 vs recomputed 0.18458
+OK       Table S11 Trim and fill (fixed effect) col6 text 0.179 vs recomputed 0.17898
+OK       words: AS-auto lower RMSE than Trim and fill (fixed effect) on the same data sets 
+OK       words: median absolute error, Trim and fill (fixed effect) below shrunk REML only if Copas-Shi 
+OK       Table S11 Trim and fill (REML, metafor) col1 text 9595.0 vs recomputed 9595.00000
+OK       Table S11 Trim and fill (REML, metafor) col2 text 0.11 vs recomputed 0.10987
+OK       Table S11 Trim and fill (REML, metafor) col3 text 0.106 vs recomputed 0.10560
+OK       Table S11 Trim and fill (REML, metafor) col4 text 0.102 vs recomputed 0.10192
+OK       Table S11 Trim and fill (REML, metafor) col5 text 0.184 vs recomputed 0.18374
+OK       Table S11 Trim and fill (REML, metafor) col6 text 0.178 vs recomputed 0.17850
+OK       words: AS-auto lower RMSE than Trim and fill (REML, metafor) on the same data sets 
+OK       words: median absolute error, Trim and fill (REML, metafor) below shrunk REML only if Copas-Shi 
+OK       Table S11 PET-PEESE col1 text 96000.0 vs recomputed 96000.00000
+OK       Table S11 PET-PEESE col2 text 0.151 vs recomputed 0.15105
+OK       Table S11 PET-PEESE col3 text 0.07 vs recomputed 0.06956
+OK       Table S11 PET-PEESE col4 text 0.102 vs recomputed 0.10227
+OK       Table S11 PET-PEESE col5 text 0.311 vs recomputed 0.31138
+OK       Table S11 PET-PEESE col6 text 0.179 vs recomputed 0.17898
+OK       words: AS-auto lower RMSE than PET-PEESE on the same data sets 
+OK       words: median absolute error, PET-PEESE below shrunk REML only if Copas-Shi 
+OK       Table S11 Henmi-Copas col1 text 96000.0 vs recomputed 96000.00000
+OK       Table S11 Henmi-Copas col2 text 0.113 vs recomputed 0.11334
+OK       Table S11 Henmi-Copas col3 text 0.11 vs recomputed 0.10977
+OK       Table S11 Henmi-Copas col4 text 0.102 vs recomputed 0.10227
+OK       Table S11 Henmi-Copas col5 text 0.19 vs recomputed 0.18982
+OK       Table S11 Henmi-Copas col6 text 0.179 vs recomputed 0.17898
+OK       words: AS-auto lower RMSE than Henmi-Copas on the same data sets 
+OK       words: median absolute error, Henmi-Copas below shrunk REML only if Copas-Shi 
+OK       Table S11 Step selection model (metafor) col1 text 9259.0 vs recomputed 9259.00000
+OK       Table S11 Step selection model (metafor) col2 text 0.104 vs recomputed 0.10438
+OK       Table S11 Step selection model (metafor) col3 text 0.082 vs recomputed 0.08242
+OK       Table S11 Step selection model (metafor) col4 text 0.101 vs recomputed 0.10111
+OK       Table S11 Step selection model (metafor) col5 text 0.258 vs recomputed 0.25840
+OK       Table S11 Step selection model (metafor) col6 text 0.178 vs recomputed 0.17782
+OK       words: AS-auto lower RMSE than Step selection model (metafor) on the same data sets 
+OK       words: median absolute error, Step selection model (metafor) below shrunk REML only if Copas-Shi 
+OK       Table S11 p-uniform* (puniform) col1 text 9061.0 vs recomputed 9061.00000
+OK       Table S11 p-uniform* (puniform) col2 text 0.105 vs recomputed 0.10496
+OK       Table S11 p-uniform* (puniform) col3 text 0.085 vs recomputed 0.08535
+OK       Table S11 p-uniform* (puniform) col4 text 0.101 vs recomputed 0.10093
+OK       Table S11 p-uniform* (puniform) col5 text 0.184 vs recomputed 0.18445
+OK       Table S11 p-uniform* (puniform) col6 text 0.178 vs recomputed 0.17764
+OK       words: AS-auto lower RMSE than p-uniform* (puniform) on the same data sets 
+OK       words: median absolute error, p-uniform* (puniform) below shrunk REML only if Copas-Shi 
+OK       Table S11 Limit meta-analysis (metasens) col1 text 9440.0 vs recomputed 9440.00000
+OK       Table S11 Limit meta-analysis (metasens) col2 text 0.121 vs recomputed 0.12055
+OK       Table S11 Limit meta-analysis (metasens) col3 text 0.076 vs recomputed 0.07592
+OK       Table S11 Limit meta-analysis (metasens) col4 text 0.103 vs recomputed 0.10286
+OK       Table S11 Limit meta-analysis (metasens) col5 text 0.248 vs recomputed 0.24755
+OK       Table S11 Limit meta-analysis (metasens) col6 text 0.178 vs recomputed 0.17843
+OK       words: AS-auto lower RMSE than Limit meta-analysis (metasens) on the same data sets 
+OK       words: median absolute error, Limit meta-analysis (metasens) below shrunk REML only if Copas-Shi 
+OK       Table S11 Copas-Shi (metasens) col1 text 2347.0 vs recomputed 2347.00000
+OK       Table S11 Copas-Shi (metasens) col2 text 0.112 vs recomputed 0.11213
+OK       Table S11 Copas-Shi (metasens) col3 text 0.113 vs recomputed 0.11263
+OK       Table S11 Copas-Shi (metasens) col4 text 0.102 vs recomputed 0.10231
+OK       Table S11 Copas-Shi (metasens) col5 text 0.189 vs recomputed 0.18940
+OK       Table S11 Copas-Shi (metasens) col6 text 0.178 vs recomputed 0.17776
+OK       words: AS-auto lower RMSE than Copas-Shi (metasens) on the same data sets 
+OK       words: median absolute error, Copas-Shi (metasens) below shrunk REML only if Copas-Shi 
+OK       words: p-uniform* interval score better than AS-auto on its data sets 
+624 checks, 0 mismatches; 150 templated expressions

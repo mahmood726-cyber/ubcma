@@ -1,0 +1,10 @@
+# Supplementary note S1. Order in which the analyses were done
+
+This note records process history so that the main text can be read by question. All statements are taken from the checks log (CHECKS.md) and the result files.
+
+1. Record-level analysis (first). The registry gap was computed counting each outcome analysis separately (771 class-level records from 168 trials). A simulation study with fixed correction sizes (400 replicates, seed 1) and a scrambled-weight control (40 permutations) were run in the same first body of work. No protocol was written.
+2. Checks of the first body of work (8 December 2026). The scrambled-weight control was re-run with permutation restricted to the eight classed treatments (300 replicates, 40 permutations, seed 1), because the first version also permuted benfluorex. The network was re-fitted with netmeta, which showed that the first version of the Python engine had been given two of the three contrasts of the three-arm trial. The heterogeneity figure printed in the first version was a fraction shown as a percentage.
+3. Post hoc additions (8 December 2026). Trial-level analysis (one value per trial and class), a minimum of 8 per group at trial level, a sulfonylurea sensitivity check, and the misspecification experiments with equal shrinkage as comparator (2,000 replicates, seed 20261208).
+4. Post hoc additions (10 December 2026). A trial-resampling interval for record-level and trial-level values (2,000 samples, seed 20261210; an earlier version of this code dropped resamples with an empty class cell, which discarded 915 of 2,000, and was replaced by omitting the class from that resample), and the estimated-size experiments (1,000 replicates, seed 20261211).
+5. Bootstrap seeds. Two bootstrap seeds were used at different stages (20261208 and 20261210). The manuscript reports all trial-resampling intervals from seed 20261210 only. The seed 20261208 slope interval is not reported.
+6. Results from the original extraction that could not be re-run (because the 12 April 2026 AACT snapshot was not archived) are not reported in the manuscript and no conclusion rests on them.

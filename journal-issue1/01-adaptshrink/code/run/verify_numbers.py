@@ -42,8 +42,9 @@ chk("supplement equals fresh render", new_supp == supp)
 n_expr = 0
 # ---- 2. typed numbers (design constants, software versions, identifiers)
 ALLOWED = set("""0 0.0 0.02 0.05 0.06 0.08 0.1 0.10 0.12 0.15 0.2 0.22 0.25 0.28 0.3 0.35 0.4 0.5 0.60 0.75 0.8 0.9
-0.94 0.96 1 1.96 2 2.5 3 4 4.30 5 6 8 9 10 12 12.7 16 20 24 25 36 40 54 58 60 64 80 88 95 96 100 144 199 300
-1000 2026 0.005 0.025 0.19 1.5 1.6 11 3.13.13 2.4.6 1.17.1 2.3.3 4.6.0 5.0.1 0.2.8 256""".split())
+0.94 0.96 1 1.96 2 2.5 3 4 4.30 5 6 8 9 10 12 12.7 16 17 20 24 25 36 40 54 58 60 64 80 88 95 96 100 144 199 300
+1000 2026 0.005 0.025 0.19 1.5 1.6 11 3.13.13 2.4.6 1.17.1 2.3.3 4.6.0 5.0.1 0.2.8 256 132 150 250
+101 103 104 321 33 4.0.0""".split())  # last line: stopped-run counts (checked against results/referee/stopped_17dec) and the RoBMA version
 for name in ("manuscript_source.md", "supplement_source.md"):
     src = (CODE / "paper" / name).read_text(encoding="utf-8")
     n_expr += len(re.findall(r"\{\{.+?\}\}", src))
@@ -79,12 +80,13 @@ M.update(auto_blind=arm("blind", "a"), ubcma_blind=arm("blind", "u"), auto_noisy
 r_pkg = pd.concat([pd.read_csv(f) for f in sorted((REF / "r_comparators").glob("r_*.csv"))])
 cop = pd.read_csv(REF / "copas_reps.csv").assign(method="copas_shi")
 truth = M["reml_hksj"][["cell", "rep", "true_mu"]]
-for m, g in pd.concat([r_pkg, cop]).groupby("method"):
+lim = pd.read_csv(REF / "limit_reps.csv").assign(method="limitmeta")
+for m, g in pd.concat([r_pkg, cop, lim]).groupby("method"):
     M[m] = g.drop(columns="method").merge(truth, on=["cell", "rep"])
 for k in ("auto_blind", "auto_noisy", "puni_star", "selmodel", "trimfill_re", "copas_shi"):
     chk(f"{k}: one row per data set", not M[k].duplicated(["cell", "rep"]).any(), f"{len(M[k])} rows")
 chk("data set counts", len(M["auto_blind"]) == 96000 and len(M["auto_noisy"]) == 9600 and len(M["puni_star"]) == 9600
-    and len(M["copas_shi"]) == 2400)
+    and len(M["copas_shi"]) == 2400 and len(M["limitmeta"]) == 9600)
 
 
 def ok_rows(f):
@@ -102,14 +104,14 @@ def stats(f):
     return dict(rmse=np.sqrt(g.sq), bias=g.err, cov=100 * g["cov"], width=g.w, score=g.sc)
 
 
-def devfactors():
+def devfactors(method="adaptshrink_auto"):
     rows = []
     for name in ("v1", "c2", "l2"):
         x = pd.read_csv(RES / "orig_grids_corrected" / f"{name}.csv")
         x["scen"] = name + x[["mu", "tau", "k", "mechanism", "strength", "outcome"]].astype(str).agg("|".join, axis=1)
-        rows.append(x[x.method.isin(["adaptshrink_auto", "reml_hksj"])])
+        rows.append(x[x.method.isin([method, "reml_hksj"])])
     x = ok_rows(pd.concat(rows))
-    a = x[x.method == "adaptshrink_auto"].set_index(["scen", "rep"])
+    a = x[x.method == method].set_index(["scen", "rep"])
     r = x[x.method == "reml_hksj"].set_index(["scen", "rep"])
     j = r.join(a, rsuffix="_a", how="inner")
     g = pd.DataFrame(dict(r=j.mu_hat, a=j.mu_hat_a, w=j.ci_high - j.ci_low, wa=j.ci_high_a - j.ci_low_a)) \
@@ -152,32 +154,94 @@ def table(text, label):
 
 
 num = lambda s: float(s.split("(")[0].replace(",", "").replace("+", ""))
-for text, label, reps in ((ms, "Table 1", 1000), (ms, "Table 4", 100), (supp, "Table S6", 100), (supp, "Table S7", 25)):
+for text, label, reps in ((ms, "Table 3", 1000), (ms, "Table 7", 100), (supp, "Table S6", 100), (supp, "Table S7", 25)):
     for row in table(text, label):
         e = byname[row[0]]
         s = stats(M[e][M[e].rep < reps])
         for col, key, tol in ((2, "bias", 0.0006), (3, "rmse", 0.0006), (4, "cov", 0.06), (5, "width", 0.0006), (6, "score", 0.006)):
             near(f"{label} {row[0]} {key}", num(row[col]), s[key], tol)
-n5 = 0
-for row in table(ms, "Table 5"):
+# checks against widened and against shrunk-and-widened REML (Table 1, established methods; Table 6, variants)
+n_checks, gain = 0, {}
+for label in ("Table 1", "Table 6"):
+    for row in table(ms, label):
+        e = byname[row[0]]
+        keys = ok_rows(M[e])[["cell", "rep"]]
+        k, twin = width_matched(e, True)
+        _, wide = width_matched(e, False)
+        a = stats(M[e].merge(twin[["cell", "rep"]], on=["cell", "rep"]))
+        b = stats(twin.merge(keys, on=["cell", "rep"]))
+        w = stats(wide.merge(keys, on=["cell", "rep"]))
+        r0 = stats(re_.merge(keys, on=["cell", "rep"]))
+        near(f"{label} {row[0]} data sets", num(row[1]), len(keys), 0.5)
+        near(f"{label} {row[0]} factor", num(row[12]), k, 0.006)
+        for col, val, tol in ((2, a["cov"], 0.06), (3, w["cov"], 0.06), (4, b["cov"], 0.06), (5, a["rmse"], 0.0006),
+                              (6, r0["rmse"], 0.0006), (7, b["rmse"], 0.0006), (9, a["score"], 0.006),
+                              (10, w["score"], 0.006), (11, b["score"], 0.006)):
+            near(f"{label} {row[0]} col{col}", num(row[col]), val, tol)
+        chk(f"words: {row[0]} has larger RMSE than its shrunk REML", a["rmse"] > b["rmse"])
+        if label == "Table 1":
+            gain[e] = (a["cov"] - w["cov"], a["cov"] - b["cov"])
+        n_checks += 1
+chk("Table 1 and Table 6 rows", n_checks == 14, str(n_checks))
+chk("words: only the two trim-and-fill forms cover 2 points more than widened REML",
+    {e for e, g in gain.items() if g[0] >= 2} == {"trim_and_fill", "trimfill_re"}, str(gain))
+chk("words: PET-PEESE and p-uniform* at least 2 points less than widened REML",
+    {e for e, g in gain.items() if g[0] <= -2} == {"pet_peese", "puni_star"})
+chk("words: none covers 2 points more than shrunk-and-widened REML", all(g[1] < 2 for g in gain.values()))
+# Table 2: both factors from the development simulations
+for row in table(ms, "Table 2"):
     e = byname[row[0]]
-    k, twin = width_matched(e, True)
+    dc, df_ = devfactors(e)
+    h = (re_.ci_high - re_.ci_low) / 2
+    t = re_.assign(mu_hat=dc * re_.mu_hat, ci_low=dc * re_.mu_hat - df_ * h, ci_high=dc * re_.mu_hat + df_ * h)
     keys = ok_rows(M[e])[["cell", "rep"]]
-    a, b = stats(M[e].merge(twin[["cell", "rep"]], on=["cell", "rep"])), stats(twin.merge(keys, on=["cell", "rep"]))
-    near(f"Table 5 {row[0]} factor", num(row[2]), k, 0.006)
+    a, b = stats(M[e]), stats(t.merge(keys, on=["cell", "rep"]))
+    near(f"Table 2 {row[0]} factor", num(row[2]), dc, 0.006)
     for col, val, tol in ((3, a["rmse"], 0.0006), (4, b["rmse"], 0.0006), (6, a["cov"], 0.06), (7, b["cov"], 0.06),
                           (8, a["score"], 0.006), (9, b["score"], 0.006)):
-        near(f"Table 5 {row[0]} col{col}", num(row[col]), val, tol)
-    chk(f"words: {row[0]} has larger RMSE than its shrunk REML", a["rmse"] > b["rmse"])
-    n5 += 1
-chk("Table 5 rows", n5 == 14, str(n5))
+        near(f"Table 2 {row[0]} col{col}", num(row[col]), val, tol)
+    chk(f"words: Table 2 {row[0]} larger RMSE, not 2 points more coverage", a["rmse"] > b["rmse"] and a["cov"] - b["cov"] < 2)
 S = {e: stats(M[e]) for e in ("adaptshrink_auto", "reml_hksj", "reml_matched", "shrunk_reml_dev", "auto_blind")}
 a = ms.split("## Abstract")[1].split("**Keywords")[0]
 for label, val, fmt in (("AS coverage", S["adaptshrink_auto"]["cov"], "{:.1f}%"), ("REML coverage", S["reml_hksj"]["cov"], "{:.1f}%"),
                         ("widened coverage", S["reml_matched"]["cov"], "{:.1f}%"), ("AS rmse", S["adaptshrink_auto"]["rmse"], "{:.3f}"),
                         ("REML rmse", S["reml_hksj"]["rmse"], "{:.3f}"), ("shrunk rmse", S["shrunk_reml_dev"]["rmse"], "{:.3f}"),
-                        ("shrunk coverage", S["shrunk_reml_dev"]["cov"], "{:.1f}%"), ("blind coverage", S["auto_blind"]["cov"], "{:.1f}%")):
+                        ("blind coverage", S["auto_blind"]["cov"], "{:.1f}%")):
     chk(f"abstract contains recomputed {label}", fmt.format(val) in a, fmt.format(val))
+
+# ---- arm with negative and large effects, recomputed from its per-repeat files
+import reverse_arm as RA  # noqa: E402
+RC = RA.grid()
+rv = pd.concat([pd.read_csv(f) for f in sorted((RES / "reverse").glob("cell_*/block_*.csv"))
+                if int(f.stem[6:]) < 150 // RA.BLOCK], ignore_index=True)
+chk("reverse arm: 132 settings, 150 repeats each", len(RC) == 132 and rv[["cell", "rep"]].drop_duplicates().shape[0] == 132 * 150)
+RVM = {m: g[["cell", "rep", "true_mu", "mu_hat", "ci_low", "ci_high", "converged"]] for m, g in rv.groupby("method")}
+rre = RVM["reml_hksj"].sort_values(["cell", "rep"]).reset_index(drop=True)
+ras = RVM["adaptshrink_auto"].sort_values(["cell", "rep"]).reset_index(drop=True)
+chk("reverse arm: REML and AS-auto usable on every data set", len(ok_rows(rre)) == len(rre) and len(ok_rows(ras)) == len(ras))
+half = (rre.ci_high - rre.ci_low) / 2
+ratio = (ras.ci_high - ras.ci_low).groupby(ras.cell).mean() / (rre.ci_high - rre.ci_low).groupby(rre.cell).mean()
+wh = half * rre.cell.map(ratio)
+RVM["reml_matched"] = rre.assign(ci_low=rre.mu_hat - wh, ci_high=rre.mu_hat + wh)
+RVM["shrunk_reml_dev"] = rre.assign(mu_hat=c * rre.mu_hat, ci_low=c * rre.mu_hat - f * half, ci_high=c * rre.mu_hat + f * half)
+rvs = {(lv, m): stats(g[g.cell.isin([i for i, x in enumerate(RC) if x["mu"] == lv])]) for m, g in RVM.items() for lv in (-0.5, -0.3, 0.8)}
+for row in table(ms, "Table 9"):
+    e = byname[row[0]] if row[0] in byname else {"REML, widened to AS-auto width": "reml_matched", "REML, shrunk and widened": "shrunk_reml_dev"}[row[0]]
+    for i, lv in enumerate((-0.5, -0.3, 0.8)):
+        near(f"Table 9 {row[0]} rmse {lv}", num(row[1 + i]), rvs[lv, e]["rmse"], 0.0006)
+        near(f"Table 9 {row[0]} bias {lv}", num(row[4 + i]), rvs[lv, e]["bias"], 0.0006)
+        near(f"Table 9 {row[0]} coverage {lv}", num(row[7 + i]), rvs[lv, e]["cov"], 0.06)
+chk("words: widened REML covers more than AS-auto at all three effects",
+    all(rvs[lv, "reml_matched"]["cov"] > rvs[lv, "adaptshrink_auto"]["cov"] for lv in (-0.5, -0.3, 0.8)))
+chk("words: AS-auto RMSE within 0.005 of REML at each effect",
+    all(abs(rvs[lv, "adaptshrink_auto"]["rmse"] - rvs[lv, "reml_hksj"]["rmse"]) <= 0.005 for lv in (-0.5, -0.3, 0.8)))
+chk("words: shrunk REML vs AS-auto RMSE larger at -0.5, about the same at -0.3, smaller at 0.8",
+    rvs[-0.5, "shrunk_reml_dev"]["rmse"] - rvs[-0.5, "adaptshrink_auto"]["rmse"] >= 0.005
+    and abs(rvs[-0.3, "shrunk_reml_dev"]["rmse"] - rvs[-0.3, "adaptshrink_auto"]["rmse"]) < 0.005
+    and rvs[0.8, "adaptshrink_auto"]["rmse"] - rvs[0.8, "shrunk_reml_dev"]["rmse"] >= 0.005)
+rp = pd.read_csv(REF / "reverse_paired.csv", dtype={"level": str})
+x = rp[(rp.benchmark == "dev_fixed") & (rp.level != "all") & (rp.method != "adaptshrink_auto")]
+chk("words: no other method at least 0.005 below its shrunk REML in the added arm", (x.d_rmse > -0.005).all(), f"min {x.d_rmse.min():.4f}")
 
 # ---- 4. statements in words
 st = pd.read_csv(REF / "strata.csv", dtype={"level": str})
@@ -200,7 +264,8 @@ for key in ("rmse", "cov"):
         str({k: round(float(v), 4) for k, v in s100.items()}))
 w100 = {e: stats(M[e][M[e].rep < 100])["width"] for e in ("adaptshrink_auto", "auto_noisy")}
 chk("20% wrong ratings give wider intervals than true ratings", w100["auto_noisy"] > w100["adaptshrink_auto"])
-for name, rel in (("DESIGN_AMENDMENT.md", "DESIGN_AMENDMENT.md"), ("RULES.txt", "code/results/referee/RULES.txt")):
+for name, rel in (("DESIGN_AMENDMENT.md", "DESIGN_AMENDMENT.md"), ("RULES.txt", "code/results/referee/RULES.txt"),
+                  ("RULES_17dec.md", "RULES_17dec.md")):
     chk(f"hash of {name}", hashlib.sha256((PAPER / rel).read_bytes()).hexdigest() in supp)
 # ---- 5. text added after the panel review of 12 December 2026
 same = re_.merge(ok_rows(M["adaptshrink_auto"])[["cell", "rep", "ci_low", "ci_high"]], on=["cell", "rep"], suffixes=("", "_m"))
@@ -214,8 +279,8 @@ chk("same-width gain is material, interval score better", gain >= 2 and as_s["sc
 chk("per-setting widening matches AS-auto coverage", S["reml_matched"]["cov"] >= S["adaptshrink_auto"]["cov"] - 2)
 pcur = M["p_curve"]
 near("p-curve RMSE", float(re.search(r"where it did give one was ([\d.]+)", ms).group(1)), stats(pcur)["rmse"], 0.0006)
-tables_1_5 = [row[0] for lab in ("Table 1", "Table 5") for row in table(ms, lab)]
-chk("p-curve and own failed estimators absent from Tables 1 and 5",
+tables_1_5 = [row[0] for lab in ("Table 1", "Table 3", "Table 6") for row in table(ms, lab)]
+chk("p-curve and own failed estimators absent from Tables 1, 3 and 6",
     not {PB.NAMES[x] for x in ("p_curve", "p_uniform_star", "vevea_hedges")} & set(tables_1_5))
 diag = pd.read_csv(REF / "broken_diagnosis.csv").set_index("set")
 for est in ("p_uniform_star", "vevea_hedges"):
@@ -256,16 +321,67 @@ body_cited = {int(x) for g in re.findall(r"\[([\d,]+)\]", ms.split("## Reference
 chk("every listed reference is cited in the main text", set(nums_) == body_cited, str(sorted(set(nums_) ^ body_cited)))
 kv = re.search(r"^(\d+)\. Kvarven", reflist, re.M).group(1)
 chk("Kvarven cited for 'three corrections'", re.search(r"three corrections did not substantively improve meta-analytic estimates \[%s\]" % kv, ms) is not None)
-chk("AI use stated in Methods", "An AI system (Claude, Anthropic)" in ms.split("## Methods")[1].split("## Results")[0])
+chk("AI use stated in Methods", "An AI system (Claude, Anthropic)" in ms.split("\n## Methods")[1].split("## Results")[0])
 chk("design file in code archive is identical", (PAPER / "DESIGN_AMENDMENT.md").read_bytes() == (CODE / "DESIGN_AMENDMENT.md").read_bytes())
 paths = [str(p.relative_to(CODE)) for p in CODE.rglob("*") if p.suffix in (".py", ".R", ".md", ".txt", ".json", ".csv")
          and p.stat().st_size < 2_000_000 and re.search(r"[CF]:[\\/]|/Users/", p.read_text(encoding="utf-8", errors="ignore"))
-         and p.name not in ("verify_numbers.py", "verify_numbers_pre_panel.py")]
+         and p.name != "verify_numbers.py" and "_pre_" not in p.name]   # _pre_ copies are not published
 chk("no local paths in code/", not paths, str(paths[:5]))
 words = len(a.split())
 chk("abstract at most 350 words", words <= 350, str(words))
 body = ms.split("## Introduction")[1].split("## Statements")[0]
 chk("no owner placeholders in the body", "OWNER" not in body)
+# ---- 6. added after the panel review of 17 December 2026 (round 2)
+methods_part = ms.split("\n## Methods")[1].split("## Results")[0]
+chk("Methods: 'On all data sets' covers only methods run on all data sets",
+    "three methods in our own code" in methods_part and "first 100 repeats of each setting only" in methods_part
+    and not re.search(r"On all data sets:[^.]*published software", methods_part))
+chk("own-code methods on all data sets, published software on subsets",
+    all(len(M[e]) == 96000 for e in ("trim_and_fill", "pet_peese", "henmi_copas"))
+    and all(len(M[e]) == 9600 for e in ("selmodel", "puni_star", "trimfill_re", "limitmeta")) and len(M["copas_shi"]) == 2400)
+chk("abstract states the subsets and that RoBMA was not evaluated", "run on 100 repeats of each setting (Copas-Shi on 25)" in a and "robust Bayesian meta-analysis was not evaluated" in a)
+chk("abstract limits both claims to the main settings", "In the main settings, no established method" in a and "In the main settings, AdaptShrink showed" in a)
+# stopped runs: counts in the text against the saved partial output
+_st = RES / "referee" / "stopped_17dec"
+_rb = pd.read_csv(_st / "robma_partial_0.csv")
+chk("stopped RoBMA run: 10 data sets, first repeat of 10 settings", len(_rb) == 10 and _rb.cell.nunique() == 10 and set(_rb.rep) == {0}
+    and "holds 10 data sets (the first repeat of 10 of the 96 settings)" in supp and "stopped after 10 data sets" in ms)
+_ex = pd.concat([pd.read_csv(f) for f in sorted(_st.glob("extension_r_*.csv"))])[["cell", "rep"]].drop_duplicates()
+_n = _ex.groupby("rep").size().to_dict()
+chk("stopped extension: 321 data sets, repeats 101-103 complete and 33 of repeat 104", len(_ex) == 321
+    and _n == {100: 96, 101: 96, 102: 96, 103: 33}
+    and "321 further data sets (repeats 101 to 103 of all 96 settings and 33 data sets of repeat 104)" in supp)
+chk("Cochrane interest declared", "works for Cochrane" in ms.split("**Competing interests:**")[1].split("\n")[0])
+chk("availability does not claim that per-repeat results are supplied", "per-repeat results and the scripts" not in ms)
+arch = PAPER / "archive_17dec" / "per_repeat_results.zip"
+import zipfile
+names = set(zipfile.ZipFile(arch).namelist()) if arch.exists() else set()
+need = {p_.relative_to(PAPER).as_posix() for sub in ("heldout", "heldout2", "reverse") for p_ in (RES / sub).rglob("*.csv")}
+chk("archive holds every per-repeat file", need and need <= names, f"{len(need - names)} missing of {len(need)}")
+chk("archive holds no magnesium study rows", not any("li2007" in x or "magnesium" in x for x in names))
+chk("true effect 0.5 occurs only with binary outcomes", {c_["outcome"] for c_ in CELLS if c_["mu"] == 0.5} == {"logor"}
+    and "occurred only with binary outcomes" in ms)
+chk("lowest shrinkage factor tried is 0.60", abs(sens.c.min() - 0.60) < 1e-9 and "0.60 (the lowest tried)" in ms)
+tf = x_rev = rp[(rp.benchmark == "dev_fixed") & (rp.level == "-0.5") & (rp.method != "adaptshrink_auto")]
+tfr = tf.set_index("method").loc["trim_and_fill"]
+chk("trim-and-fill at -0.5 is closest to the 0.005 rule, text values", tfr.d_rmse == tf.d_rmse.min()
+    and f"difference of {tfr.d_rmse:.4f}" in ms and f"covered {100 * tfr.d_cov:.1f} points more often than its shrunk REML" in ms)
+# median absolute error and same-data-set RMSE, recomputed here
+bm1 = bm[(bm.gen == "amended") & (bm.benchmark == "test_matched")].set_index("method")
+asr = ok_rows(M["adaptshrink_auto"])
+for row in table(supp, "Table S11"):
+    e = byname[row[0]]
+    j = ok_rows(M[e]).merge(asr[["cell", "rep", "mu_hat"]], on=["cell", "rep"], suffixes=("", "_as"))
+    j = j.merge(re_[["cell", "rep", "mu_hat"]].rename(columns={"mu_hat": "re"}), on=["cell", "rep"])
+    mse = lambda col: np.sqrt(((j[col] - j.true_mu) ** 2).groupby(j.cell).mean().mean())
+    vals = [len(j), (j.mu_hat - j.true_mu).abs().median(), (bm1.c[e] * j.re - j.true_mu).abs().median(),
+            (j.mu_hat_as - j.true_mu).abs().median(), mse("mu_hat"), mse("mu_hat_as")]
+    for col, val in enumerate(vals, 1):
+        near(f"Table S11 {row[0]} col{col}", num(row[col]), val, 0.5 if col == 1 else 0.0006)
+    chk(f"words: AS-auto lower RMSE than {row[0]} on the same data sets", vals[5] < vals[4])
+    chk(f"words: median absolute error, {row[0]} below shrunk REML only if Copas-Shi", (vals[1] < vals[2]) == (e == "copas_shi"))
+chk("words: p-uniform* interval score better than AS-auto on its data sets",
+    stats(M["puni_star"])["score"] < stats(M["adaptshrink_auto"].merge(ok_rows(M["puni_star"])[["cell", "rep"]], on=["cell", "rep"]))["score"])
 
 (RES / "verify_numbers.log").write_text("\n".join(out) + f"\n{len(out)} checks, {bad} mismatches; {n_expr} templated expressions\n", encoding="utf-8")
 print("\n".join(l for l in out if l.startswith("MISMATCH")))
