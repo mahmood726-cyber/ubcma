@@ -6,7 +6,7 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 
 ## 01-adaptshrink
 - **Status:** REVISED 12 Dec; AI review: accept / accept / minor, no blocking items; fresh independent AI review 22 Dec: minor revision (fixes applied, not re-reviewed; AI review is not peer review)
-- **Done:** Negative result: the method does not work well enough to use. Review fixes applied; 357 number checks, 0 mismatches. A Cochrane trial-level file is no longer distributed.
+- **Done:** Negative result: the method does not work well enough to use. Review fixes applied; 357 number checks, 0 mismatches were recorded on the author's machine, but the study 01 verifier cannot be re-run from this repository (RULES_17dec.md and the raw heldout2 results are not in it; only the hash of the rules file survives in the supplement). Treat that count as not independently reproduced. A Cochrane trial-level file is no longer distributed.
 - **Open:** Owner facts; check whether the published UBCMA article needs correction; archive with DOI; handling editor.
 
 ## 02-registry-nma

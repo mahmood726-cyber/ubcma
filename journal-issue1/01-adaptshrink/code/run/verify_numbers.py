@@ -19,7 +19,7 @@ sys.path[:0] = [str(CODE / "paper"), str(RUN)]
 import paper_build as PB  # noqa: E402
 import heldout  # noqa: E402
 
-out, bad = [], 0
+out, bad, unverifiable = [], 0, 0
 
 
 def chk(name, ok, detail=""):
@@ -266,7 +266,15 @@ w100 = {e: stats(M[e][M[e].rep < 100])["width"] for e in ("adaptshrink_auto", "a
 chk("20% wrong ratings give wider intervals than true ratings", w100["auto_noisy"] > w100["adaptshrink_auto"])
 for name, rel in (("DESIGN_AMENDMENT.md", "DESIGN_AMENDMENT.md"), ("RULES.txt", "code/results/referee/RULES.txt"),
                   ("RULES_17dec.md", "RULES_17dec.md")):
-    chk(f"hash of {name}", hashlib.sha256((PAPER / rel).read_bytes()).hexdigest() in supp)
+    f_ = PAPER / rel
+    if not f_.exists():
+        # The file is not in the repository; only its SHA-256 survives in the supplement. It is NOT
+        # recreated here (a recreated file would not match the recorded hash and would be invented).
+        # Reported as UNVERIFIABLE: neither a pass nor a mismatch, and it makes the exit code non-zero.
+        unverifiable += 1
+        out.append(f"UNVERIFIABLE hash of {name} (file absent from repository; hash recorded in supplement cannot be checked)")
+        continue
+    chk(f"hash of {name}", hashlib.sha256(f_.read_bytes()).hexdigest() in supp)
 # ---- 5. text added after the panel review of 12 December 2026
 same = re_.merge(ok_rows(M["adaptshrink_auto"])[["cell", "rep", "ci_low", "ci_high"]], on=["cell", "rep"], suffixes=("", "_m"))
 h_as = (same.ci_high_m - same.ci_low_m) / 2
@@ -383,7 +391,7 @@ for row in table(supp, "Table S11"):
 chk("words: p-uniform* interval score better than AS-auto on its data sets",
     stats(M["puni_star"])["score"] < stats(M["adaptshrink_auto"].merge(ok_rows(M["puni_star"])[["cell", "rep"]], on=["cell", "rep"]))["score"])
 
-(RES / "verify_numbers.log").write_text("\n".join(out) + f"\n{len(out)} checks, {bad} mismatches; {n_expr} templated expressions\n", encoding="utf-8")
+(RES / "verify_numbers.log").write_text("\n".join(out) + f"\n{len(out)} checks, {bad} mismatches, {unverifiable} unverifiable; {n_expr} templated expressions\n", encoding="utf-8")
 print("\n".join(l for l in out if l.startswith("MISMATCH")))
-print(f"{len(out)} checks, {bad} mismatches; {n_expr} templated expressions")
-sys.exit(1 if bad else 0)
+print(f"{len(out)} checks, {bad} mismatches, {unverifiable} unverifiable; {n_expr} templated expressions")
+sys.exit(1 if bad else (2 if unverifiable else 0))

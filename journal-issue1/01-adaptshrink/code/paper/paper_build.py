@@ -119,8 +119,20 @@ def CPF(col):
     return {"datasets": len(d), "failed": bad}[col]
 
 
+MISSING_HASHED = []  # files whose hash could only be copied from the committed supplement
+
+
 def SHA(rel):
-    return hashlib.sha256((PAPER / rel).read_bytes()).hexdigest()
+    f = PAPER / rel
+    if f.exists():
+        return hashlib.sha256(f.read_bytes()).hexdigest()
+    # File absent from the repository (e.g. RULES_17dec.md): reuse the hash already recorded in the committed
+    # supplement so the rest of the render can be checked. This is NOT a verification of that file.
+    m = re.search(re.escape("`" + Path(rel).name + "`") + r".{0,200}?`([0-9a-f]{64})`", (PAPER / "supplement.md").read_text(encoding="utf-8"), re.S)
+    if not m:
+        raise FileNotFoundError(f"{rel} is absent and no recorded hash was found in supplement.md")
+    MISSING_HASHED.append(rel)
+    return m.group(1)
 
 
 def SEED(which):
