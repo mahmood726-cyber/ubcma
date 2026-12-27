@@ -1,0 +1,56 @@
+{
+  "malaria": {
+    "N": 913,
+    "full": 257,
+    "full_pct": 28.1,
+    "strict": 124,
+    "strict_pct": 13.6,
+    "onlyweak": 140,
+    "reg": {
+      "group_values_only(WEAK)": 128,
+      "analysis_point": 36,
+      "analysis_pval_only": 10
+    },
+    "abs": {
+      "effect_with_ci": 86,
+      "effect_with_p": 13,
+      "means_sd": 3
+    }
+  },
+  "tb": {
+    "N": 705,
+    "full": 213,
+    "full_pct": 30.2,
+    "strict": 90,
+    "strict_pct": 12.8,
+    "onlyweak": 133,
+    "reg": {
+      "group_values_only(WEAK)": 106,
+      "analysis_point": 35,
+      "analysis_pval_only": 12
+    },
+    "abs": {
+      "effect_with_ci": 50,
+      "effect_with_p": 8,
+      "means_sd": 10
+    }
+  },
+  "t2d": {
+    "N": 600,
+    "full": 202,
+    "full_pct": 33.7,
+    "strict": 79,
+    "strict_pct": 13.2,
+    "onlyweak": 126,
+    "reg": {
+      "group_values_only(WEAK)": 74,
+      "analysis_point": 68,
+      "analysis_pval_only": 22
+    },
+    "abs": {
+      "means_sd": 47,
+      "effect_with_ci": 18,
+      "effect_with_p": 11
+    }
+  }
+}

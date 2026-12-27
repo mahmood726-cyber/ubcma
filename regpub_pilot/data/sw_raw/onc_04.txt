@@ -1,0 +1,15 @@
+[
+ {
+  "pmid": "33383646",
+  "abstain": true,
+  "paper_primary": [],
+  "paper_primary_span": "",
+  "registry_primary_disposition": [
+   {"registered": "Number and percentage of subjects with adverse events (AEs), serious adverse events (SAEs), and dose-limiting toxicities (DLTs)",
+    "status": "not_reported",
+    "note": "Excerpt is a preclinical Materials and Methods section (cell lines, xenograft/PDX mouse studies, immunofluorescence, statistics for animal experiments); no clinical trial primary outcome/endpoint is stated anywhere in the provided text."}
+  ],
+  "new_primary_promoted": false,
+  "confidence": "high"
+ }
+]

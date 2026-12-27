@@ -1,0 +1,715 @@
+{
+ "leg": "S4 open-full-text RIGHT-check (reconstructability figure X)",
+ "anchor_definition": {
+  "t2d": "metrics.json poolability: 202/600 = 33.7% (registry ∪ abstract usable)",
+  "onc": "metrics_onc.json poolability: 74/350 = 21.1%",
+  "note": "the 600 anchor IS the T2D sample; ONC is a separate 350 sample."
+ },
+ "FOUND": {
+  "total": 24,
+  "t2d": 15,
+  "onc": 9,
+  "definition": "OA full-text datapoint emitted (ft_usable)"
+ },
+ "RECOVERED_moves_anchor": {
+  "t2d_neither_add": 11,
+  "onc_neither_add": 6,
+  "excluded_already_poolable_t2d": 4,
+  "excluded_already_poolable_onc": 3,
+  "definition": "state==NEITHER before -> +1; ONE/BOTH already inside anchor, excluded"
+ },
+ "RIGHT_independent_gold": {
+  "gold_files_scanned": 141,
+  "distinct_gold_ncts": 943,
+  "distinct_gold_pmids": 3801,
+  "nct_overlap": [],
+  "pmid_overlap": [],
+  "right_confirmed_count": 0,
+  "verdict": "ZERO independent-gold overlap -> RIGHT cannot be confirmed for ANY recovered trial. X is GROSS-RECOVERED, RIGHT-UNCONFIRMED.",
+  "tag": "FLAGGED"
+ },
+ "WEAKER_source_span_faithfulness": {
+  "note": "DISTINCT weaker check: extracted point/CI MAGNITUDES present in captured span (sign validated separately by point-in-CI integrity, 0 violations). Proves no hallucination-vs-own-source; NOT external correctness.",
+  "verdicts": {
+   "magnitude_faithful": 16,
+   "raw_only": 8
+  },
+  "reading": "16/16 point-bearing recoveries magnitude-faithful; 8 raw-group-number recoveries (means/SD or proportions) are the span by construction; 0 mismatches."
+ },
+ "WEAKER_registry_cross_source": {
+  "note": "registry results section as a cross-SOURCE anchor for the 2 trials that have one. Registry != independent Cochrane gold; estimand/population may differ.",
+  "n_with_registry_effect": 2,
+  "consistent": [
+   "NCT03555994"
+  ],
+  "detail": [
+   {
+    "nct": "NCT01708902",
+    "verdict": "ci_overlap_only"
+   },
+   {
+    "nct": "NCT03555994",
+    "verdict": "consistent"
+   }
+  ]
+ },
+ "X_TABLE": {
+  "denominator_A0_abstract_235_t2d": {
+   "denom": 235,
+   "baseline_pct": 39.6,
+   "X_gross": 46.0,
+   "X_right_confirmed": 39.6,
+   "note": "the mission's exact 235-abstract denominator (T2D only)",
+   "tag": "FLAGGED (gross-recovered; RIGHT-unconfirmed, 0 gold overlap)"
+  },
+  "denominator_A_abstract_339": {
+   "denom": 339,
+   "baseline_pct": 34.8,
+   "plus_S4_fulltext_gross_pct": 41.9,
+   "plus_R2R3": 41.9,
+   "X_gross": 41.9,
+   "X_right_confirmed": 34.8,
+   "tag": "FLAGGED (gross-recovered; RIGHT-unconfirmed, 0 gold overlap)"
+  },
+  "denominator_B_anchor_600_t2d": {
+   "denom": 600,
+   "baseline_pct": 33.7,
+   "plus_S4_fulltext_gross_pct": 35.5,
+   "plus_R2R3": 35.5,
+   "X_gross": 35.5,
+   "X_right_confirmed": 33.7,
+   "tag": "FLAGGED (gross-recovered; RIGHT-unconfirmed, 0 gold overlap)"
+  },
+  "denominator_B_anchor_350_onc": {
+   "denom": 350,
+   "baseline_pct": 21.1,
+   "X_gross": 22.9,
+   "X_right_confirmed": 21.1,
+   "tag": "FLAGGED (gross-recovered; RIGHT-unconfirmed)"
+  }
+ },
+ "R2R3_carried": {
+  "delta_pp": 0.0,
+  "source": "out/reconstruct_delta.json (127 movable trials, 0 gold-checked pp)"
+ },
+ "anchor_accounting": {
+  "t2d": {
+   "denom": 600,
+   "baseline_poolable": 202,
+   "baseline_pct": 33.7,
+   "recovered_found": 15,
+   "recovered_neither_add": 11,
+   "recovered_already_poolable_excluded": 4,
+   "gross_poolable": 213,
+   "gross_pct": 35.5,
+   "gross_lift_pp": 1.8
+  },
+  "onc": {
+   "denom": 350,
+   "baseline_poolable": 74,
+   "baseline_pct": 21.1,
+   "recovered_found": 9,
+   "recovered_neither_add": 6,
+   "recovered_already_poolable_excluded": 3,
+   "gross_poolable": 80,
+   "gross_pct": 22.9,
+   "gross_lift_pp": 1.7
+  }
+ },
+ "availability_ceiling": {
+  "note": "OA availability caps everything. From fulltext_lift_report fetch_status: T2D 31 no_oa_fulltext + 35 fetch_miss of 142 gap; ONC 14 + 22 of 79.",
+  "oa_fulltext_cap_pct_of_corpus": 11.8
+ },
+ "per_trial": [
+  {
+   "nct": "NCT01335763",
+   "pmid": "26270946",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "mean_difference",
+   "point": 1.8,
+   "ci": [
+    1.4,
+    2
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 11
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT02603510",
+   "pmid": "29359575",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "mean_difference",
+   "point": 7.9,
+   "ci": [
+    -1.9,
+    17.73
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 4
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT02627287",
+   "pmid": "29369493",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "group_means",
+   "point": null,
+   "ci": [
+    null,
+    null
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "raw_only",
+    "checks": {},
+    "n_span_numbers": 9
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT02520050",
+   "pmid": "29626933",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "group_means",
+   "point": null,
+   "ci": [
+    null,
+    null
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "raw_only",
+    "checks": {},
+    "n_span_numbers": 11
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT01708902",
+   "pmid": "32328953",
+   "area": "t2d",
+   "anchor_state_before": "BOTH",
+   "adds_to_anchor": false,
+   "effect_type": "mean_difference",
+   "point": -0.53,
+   "ci": [
+    -0.69,
+    -0.37
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 9
+   },
+   "registry_cross_source": {
+    "verdict": "ci_overlap_only",
+    "detail": {
+     "ci_overlap": true,
+     "oa_ci_contains_reg_pt": false,
+     "reg_ci_contains_oa_pt": false
+    },
+    "oa": {
+     "point": -0.53,
+     "ci": [
+      -0.69,
+      -0.37
+     ]
+    },
+    "registry": {
+     "point": -0.22,
+     "ci": [
+      -0.45,
+      0.01
+     ],
+     "measure": "The Change From Baseline in HbA1c After 24 Weeks of Treatment in Main Group"
+    },
+    "note": "cross-SOURCE registry check (NOT Cochrane gold); estimand may differ"
+   }
+  },
+  {
+   "nct": "NCT02564211",
+   "pmid": "34033212",
+   "area": "t2d",
+   "anchor_state_before": "ONE",
+   "adds_to_anchor": false,
+   "effect_type": "mean_difference",
+   "point": -15.0,
+   "ci": [
+    -30.5,
+    1.2
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 7
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT03531177",
+   "pmid": "34518159",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "mean_difference",
+   "point": -2.8,
+   "ci": [
+    -9.5,
+    3.9
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 5
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT05279911",
+   "pmid": "37102010",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "group_means",
+   "point": null,
+   "ci": [
+    null,
+    null
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "raw_only",
+    "checks": {},
+    "n_span_numbers": 5
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT03555994",
+   "pmid": "38066113",
+   "area": "t2d",
+   "anchor_state_before": "ONE",
+   "adds_to_anchor": false,
+   "effect_type": "mean_difference",
+   "point": -129.68,
+   "ci": [
+    -213.72,
+    -45.63
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 10
+   },
+   "registry_cross_source": {
+    "verdict": "consistent",
+    "detail": {
+     "ci_overlap": true,
+     "oa_ci_contains_reg_pt": true,
+     "reg_ci_contains_oa_pt": true
+    },
+    "oa": {
+     "point": -129.68,
+     "ci": [
+      -213.72,
+      -45.63
+     ]
+    },
+    "registry": {
+     "point": -105.7,
+     "ci": [
+      -178.8,
+      -32.6
+     ],
+     "measure": "Change in Hepatic Glycogen Concentration Adjusted for Liver Volume as Measured by MRS at T = 4 Hours Post Standardised Morning Meal From Baseline (Day -1) to the End of 28 Days of Treatment (Part A Only)"
+    },
+    "note": "cross-SOURCE registry check (NOT Cochrane gold); estimand may differ"
+   }
+  },
+  {
+   "nct": "NCT05459285",
+   "pmid": "38651744",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "group_means",
+   "point": null,
+   "ci": [
+    null,
+    null
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "raw_only",
+    "checks": {},
+    "n_span_numbers": 8
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT03782259",
+   "pmid": "38849829",
+   "area": "t2d",
+   "anchor_state_before": "ONE",
+   "adds_to_anchor": false,
+   "effect_type": "group_means",
+   "point": null,
+   "ci": [
+    null,
+    null
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "raw_only",
+    "checks": {},
+    "n_span_numbers": 17
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT04403789",
+   "pmid": "41094396",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "mean_difference",
+   "point": -5.9,
+   "ci": [
+    -14.8,
+    3.1
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 11
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT07089979",
+   "pmid": "41551204",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "mean_difference",
+   "point": -0.717,
+   "ci": [
+    -1.081,
+    -0.353
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 5
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT07195188",
+   "pmid": "41911162",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "mean_difference",
+   "point": -22.94,
+   "ci": [
+    -28.61,
+    -17.27
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 7
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT03790787",
+   "pmid": "42014686",
+   "area": "t2d",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": null,
+   "point": 98.43,
+   "ci": [
+    84.07,
+    115.25
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 4
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT01123902",
+   "pmid": "20958972",
+   "area": "onc",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "group_means",
+   "point": null,
+   "ci": [
+    null,
+    null
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "raw_only",
+    "checks": {},
+    "n_span_numbers": 6
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT02236195",
+   "pmid": "30570744",
+   "area": "onc",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "proportion",
+   "point": 11,
+   "ci": [
+    0.3,
+    48
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 7
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT01497873",
+   "pmid": "33191408",
+   "area": "onc",
+   "anchor_state_before": "ONE",
+   "adds_to_anchor": false,
+   "effect_type": "group_means",
+   "point": null,
+   "ci": [
+    null,
+    null
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "raw_only",
+    "checks": {},
+    "n_span_numbers": 6
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT02977845",
+   "pmid": "33847150",
+   "area": "onc",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "mean_difference",
+   "point": -1.93,
+   "ci": [
+    -5.31,
+    1.46
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 13
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT03332173",
+   "pmid": "34253577",
+   "area": "onc",
+   "anchor_state_before": "ONE",
+   "adds_to_anchor": false,
+   "effect_type": "proportion",
+   "point": 69.8,
+   "ci": [
+    53.87,
+    82.82
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 5
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT03403075",
+   "pmid": "36534365",
+   "area": "onc",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "proportion",
+   "point": 90,
+   "ci": [
+    84,
+    94
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 5
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT05252780",
+   "pmid": "36855214",
+   "area": "onc",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "mean_difference",
+   "point": 13.01,
+   "ci": [
+    3.33,
+    22.69
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 13
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT02981342",
+   "pmid": "37840530",
+   "area": "onc",
+   "anchor_state_before": "ONE",
+   "adds_to_anchor": false,
+   "effect_type": "proportion",
+   "point": null,
+   "ci": [
+    null,
+    null
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "raw_only",
+    "checks": {},
+    "n_span_numbers": 6
+   },
+   "registry_cross_source": null
+  },
+  {
+   "nct": "NCT06219902",
+   "pmid": "40569207",
+   "area": "onc",
+   "anchor_state_before": "NEITHER",
+   "adds_to_anchor": true,
+   "effect_type": "mean_difference",
+   "point": -0.582,
+   "ci": [
+    -1.346,
+    -0.183
+   ],
+   "in_independent_gold": false,
+   "faithfulness": {
+    "verdict": "magnitude_faithful",
+    "checks": {
+     "point_in_span": true,
+     "ci_lo_in_span": true,
+     "ci_hi_in_span": true
+    },
+    "n_span_numbers": 7
+   },
+   "registry_cross_source": null
+  }
+ ]
+}

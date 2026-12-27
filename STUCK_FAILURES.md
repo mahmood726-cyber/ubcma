@@ -9369,3 +9369,27 @@
 
 - **Source:** lessons.md#code-quality
 - **When:** 2026-07-09T12:59:58.353847+00:00
+
+## [BLOCK] P0-hardcoded-local-path
+- **Location:** `regpub_pilot/src/reconstruct_X.py:24`
+- **Detail:** pattern matched: C:/Projects/rct-extractor-v2/**/*gold*.{jsonl,json} -- independent Cochrane-derived gold
+- **Fix hint:** Replace absolute paths with relative paths, config-driven roots, or environment variables. Use candidate-root discovery for data snapshots.
+
+- **Source:** lessons.md#code-quality
+- **When:** 2026-08-26T09:15:57.636053+00:00
+
+## [BLOCK] P0-hardcoded-local-path
+- **Location:** `regpub_pilot/src/reconstruct_X.py:33`
+- **Detail:** pattern matched: GOLD_ROOT = "C:/Projects/rct-extractor-v2"
+- **Fix hint:** Replace absolute paths with relative paths, config-driven roots, or environment variables. Use candidate-root discovery for data snapshots.
+
+- **Source:** lessons.md#code-quality
+- **When:** 2026-08-26T09:15:57.636094+00:00
+
+## [BLOCK] P0-hardcoded-local-path
+- **Location:** `regpub_pilot/ARM_B_REGISTERED_PRIMARY.md:4`
+- **Detail:** pattern matched: (`C:\Projects\cochrane-vs-registry\`: `comparisons.json`, `links.json`, `aact.duckdb`) — Arm A is
+- **Fix hint:** Replace absolute paths with relative paths, config-driven roots, or environment variables. Use candidate-root discovery for data snapshots.
+
+- **Source:** lessons.md#code-quality
+- **When:** 2026-08-26T09:16:01.183991+00:00

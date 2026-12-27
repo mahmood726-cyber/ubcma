@@ -1,0 +1,68 @@
+{
+  "malaria": {
+    "area": "malaria",
+    "N_trials": 913,
+    "poolable_base": 257,
+    "poolable_base_pct": 28.1,
+    "n_with_index_pmid": 648,
+    "n_neither": 656,
+    "n_neither_with_pmid": 432,
+    "oa_all_with_pmid": {
+      "label": "all_with_pmid",
+      "n_queried": 500,
+      "capped_from": 648,
+      "found_in_epmc": 500,
+      "open_access": 318,
+      "open_access_pct": 63.6,
+      "in_epmc_fulltext": 390,
+      "in_epmc_pct": 78.0,
+      "has_pmcid": 390
+    },
+    "oa_neither_with_pmid": {
+      "label": "neither_unpoolable_with_pmid",
+      "n_queried": 432,
+      "capped_from": null,
+      "found_in_epmc": 432,
+      "open_access": 283,
+      "open_access_pct": 65.5,
+      "in_epmc_fulltext": 342,
+      "in_epmc_pct": 79.2,
+      "has_pmcid": 342
+    },
+    "oa_lift_ceiling_pts": 37.5,
+    "oa_lift_ceiling_note": "upper bound: NEITHER trials with a PMID that have parseable EPMC full text; actual lift requires the effect to be extractable and RIGHT \u2014 not measured here"
+  },
+  "tb": {
+    "area": "tb",
+    "N_trials": 705,
+    "poolable_base": 213,
+    "poolable_base_pct": 30.2,
+    "n_with_index_pmid": 487,
+    "n_neither": 492,
+    "n_neither_with_pmid": 319,
+    "oa_all_with_pmid": {
+      "label": "all_with_pmid",
+      "n_queried": 487,
+      "capped_from": null,
+      "found_in_epmc": 487,
+      "open_access": 195,
+      "open_access_pct": 40.0,
+      "in_epmc_fulltext": 310,
+      "in_epmc_pct": 63.7,
+      "has_pmcid": 310
+    },
+    "oa_neither_with_pmid": {
+      "label": "neither_unpoolable_with_pmid",
+      "n_queried": 319,
+      "capped_from": null,
+      "found_in_epmc": 319,
+      "open_access": 128,
+      "open_access_pct": 40.1,
+      "in_epmc_fulltext": 194,
+      "in_epmc_pct": 60.8,
+      "has_pmcid": 194
+    },
+    "oa_lift_ceiling_pts": 27.5,
+    "oa_lift_ceiling_note": "upper bound: NEITHER trials with a PMID that have parseable EPMC full text; actual lift requires the effect to be extractable and RIGHT \u2014 not measured here"
+  }
+}
